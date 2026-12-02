@@ -140,7 +140,9 @@ about 12% more MAE than the same model at its own best setting.
 
 - **Publish the table sorted by observed-only mean, with coverage shown per
   model.** No imputation for the master ordering — it is the most faithful
-  ranker and it is honest about what is missing.
+  ranker and it is honest about what is missing. Shipped in `build_site.py` as
+  the `Evals measured` column on the all-models tab, counting the curated
+  benchmarks above that a model has a non-zero score for.
 - **Use Bradley-Terry strength to build "which models should I try"
   shortlists**, where it buys the best top-10 hit rate (7.0/10 vs 3.8/10 for the
   mean) at the best cell accuracy.

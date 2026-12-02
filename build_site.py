@@ -20,6 +20,21 @@ TEMPLATE = ROOT / "site_template.html"
 FREE_MODELS = ROOT / "data" / "verified_free_models.json"
 INDEX_CSV = ROOT / "data" / "artificial_analysis_intelligence_index_full.csv"
 
+# Curated capability benchmarks, used to count how much evidence sits behind a
+# model's Index. The list is the same one experiments/imputation_eval.py fits on
+# (see docs/specs/imputation-methods.md); keep the two in sync if it changes.
+# Prices, parameter counts, throughput and Elo columns are excluded because they
+# are not on the same 0-100 performance scale as a benchmark score.
+COVERAGE_BENCHMARKS = (
+    "hle", "gpqa", "critpt", "lcr", "ifbench", "tau2", "terminalbenchHard",
+    "mmluPro", "livecodebench", "gdpval", "mmmuPro",
+    "automationBenchPartialScore", "gdpPdfAllPass", "terminalBench40",
+    "terminalBench41", "aime25", "scicode", "terminalBench21", "tauBanking",
+    "math500", "hleDiamond", "omniscience", "terminalBenchScience",
+    "frontierCode20", "globalMmluLiteScore", "frontierCode", "analystAgent",
+    "enterpriseOpsGym", "harveyLab", "itbenchSre", "frontierphysics",
+)
+
 # Task families behind the "is it smart enough for every kind of task" check.
 # The Index is an average, so a model can rank well and still be weak at one
 # kind of task. The weakest measured family is a useful floor, so it gets its
@@ -458,6 +473,41 @@ def add_task_columns(block: dict) -> None:
             derived.append(col)
 
 
+def add_coverage_column(block: dict) -> None:
+    """Count how many curated benchmarks a model actually has a score for.
+
+    A model scoring 60 on three evals is weaker evidence than the same 60 on
+    twenty, and the site ranks on the observed-only Index, so the count is the
+    disclosure that makes that ordering honest. AA writes 0.0 for "not run" on
+    some evals, so zeros are treated as missing (as `_task_profiles` already
+    does); a genuine 0.0 is indistinguishable from a skip, which makes the count
+    a lower bound rather than an overstatement.
+    """
+    if not INDEX_CSV.exists():
+        return
+    counts = {}
+    with open(INDEX_CSV, newline="", encoding="utf-8") as fh:
+        for row in csv.DictReader(fh):
+            slug = row.get("slug")
+            if not slug:
+                continue
+            counts[slug] = sum(1 for name in COVERAGE_BENCHMARKS
+                               if (pct := _pct(row.get(name))) is not None and pct > 0)
+    for row in block["rows"]:
+        count = counts.get(row.get("slug"))
+        if count is not None:
+            row["bench_count"] = count
+    columns = block["columns"]
+    if "bench_count" not in columns:
+        at = columns.index("intelligenceIndex") + 1 if "intelligenceIndex" in columns else len(columns)
+        columns.insert(at, "bench_count")
+    block["labels"].setdefault("bench_count", "Evals measured")
+    block["highlights"].setdefault("bench_count", "higher")
+    derived = block.setdefault("col_groups", {}).setdefault("derived", [])
+    if "bench_count" not in derived:
+        derived.append("bench_count")
+
+
 def enrich_main_tabs(payload: dict) -> dict:
     """Add pareto frontiers / has_free_api / free_access to the site tabs.
 
@@ -476,6 +526,7 @@ def enrich_main_tabs(payload: dict) -> dict:
         add_combo_columns(block, spec)
         if tid == "models_full":
             add_task_columns(block)
+            add_coverage_column(block)
         if tid not in MAIN_TABS:
             continue
         for row in block["rows"]:
