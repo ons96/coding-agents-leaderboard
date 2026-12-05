@@ -8,6 +8,14 @@ selected by nested cross-validation, not guessed.
 Harness: `experiments/imputation_eval.py` (stdlib only, no network).
 Raw numbers: `experiments/results/imputation_eval.json`.
 
+Note: the tables below are the 2026-11-29 snapshot (734 models, 37.9% coverage)
+and are what the committed JSON contains. Re-running the same command on the
+2026-12-02 data refresh (738 models, 37.9% coverage, 622 rank-eligible) leaves
+the verdict unchanged: the best penalty is still `0 | 0`, tuned two-way MAE
+0.4154 vs BT 0.4022, and observed-only mean still ranks the full table best
+(0.9726 vs 0.8961 for the tuned two-way). Only BT's margin over the tuned arm
+moves, from 3.4% to 3.2%.
+
 ## Why this matters here
 
 The leaderboard matrix is mostly empty. Of the 734 models with at least three
