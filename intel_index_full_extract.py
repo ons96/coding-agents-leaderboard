@@ -4,8 +4,15 @@ Method (reverse-engineered from AA Next.js chunks):
 1. Fetch page HTML, find encrypted-dataset manifest: {"path":"/data/<hash>.txt","key":"<64hex>"}
 2. GET the .txt blob (AES-256-GCM, high entropy)
 3. IV = SHA256(key_bytes)[:12]  (NOT prepended — derived; see chunk 71794 l.O hook)
-4. AES-256-GCM decrypt -> gzip -> JSON {"models":[...630 scored...], "fallbackPriceByModelSlug":{...}}
+4. AES-256-GCM decrypt -> gzip -> JSON. The payload is either
+   {"models":[...], ...} (until 2026-12) or a bare list of model dicts
+   (2026-12 onward); both are accepted.
 5. Flatten to CSV (all fields; sparse evals left empty).
+
+The manifest moved on 2026-12-08: the intelligence-index page stopped carrying
+it and /leaderboards/models carries it instead. That page's payload also drops
+`slug` (ids are UUIDs), so slugs already published for a model with the same
+name are reused and new models get a derived one.
 
 Usage: python3 aa-intel-full-extract.py [--page-url URL] [--out csv_path]
 Deps: stdlib + `cryptography` (pip install cryptography).
@@ -14,17 +21,78 @@ import csv
 import gzip
 import hashlib
 import json
+import os
 import re
 import sys
+import unicodedata
 import urllib.request
 
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0 Safari/537.36"}
-DEFAULT_URL = "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
+DEFAULT_URL = "https://artificialanalysis.ai/leaderboards/models"
+# Where the manifest used to live, kept as a fallback in case AA moves it back.
+LEGACY_URL = "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
 
 
 def get(url: str) -> bytes:
     req = urllib.request.Request(url, headers=UA)
     return urllib.request.urlopen(req, timeout=60).read()
+
+
+def _slugify(name: str) -> str:
+    """Best-effort slug: AA no longer ships one, and CSV consumers key on it."""
+    text = unicodedata.normalize("NFKD", str(name or "")).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def models_from_payload(data):
+    """Return the model list from either payload shape AA has shipped."""
+    if isinstance(data, list):
+        return [r for r in data if isinstance(r, dict)]
+    if isinstance(data, dict):
+        for key in ("models", "data", "rows"):
+            value = data.get(key)
+            if isinstance(value, list):
+                return [r for r in value if isinstance(r, dict)]
+    return []
+
+
+def assign_slugs(models, known=None):
+    """Give every model a unique slug, reusing published ones where possible.
+
+    The 2026-12 payload identifies models by UUID only. Reusing the slug already
+    published for the same name keeps existing links and the free-models
+    dashboard stable; anything new is derived from the name. Pure function so it
+    can be tested without the network.
+    """
+    known = known or {}
+    seen = set()
+    for row in models:
+        name = row.get("name") or row.get("shortName") or ""
+        slug = known.get(name) or row.get("slug") or _slugify(name) or str(row.get("id") or "")
+        base, n = slug, 2
+        while slug in seen:
+            slug = f"{base}-{n}"
+            n += 1
+        seen.add(slug)
+        row["slug"] = slug
+        if not row.get("creator") and row.get("modelCreatorName"):
+            row["creator"] = row["modelCreatorName"]
+    return models
+
+
+def load_known_slugs(path) -> dict:
+    """name -> slug from the CSV already on disk, so slugs survive a refetch."""
+    known = {}
+    if not path or not os.path.exists(path):
+        return known
+    try:
+        with open(path, newline="", encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                if row.get("name") and row.get("slug"):
+                    known[str(row["name"])] = str(row["slug"])
+    except (OSError, csv.Error):
+        return {}
+    return known
 
 
 # AA Intelligence Index v5.0.1: (weight, tasks excluding repeats).
@@ -119,7 +187,10 @@ def main() -> None:
     iv = hashlib.sha256(key).digest()[:12]
     raw = gzip.decompress(AESGCM(key).decrypt(iv, blob, None))
     data = json.loads(raw)
-    models = data["models"]
+    models = models_from_payload(data)
+    if not models:
+        sys.exit("ERROR: decrypted payload carried no model rows (shape changed again?)")
+    assign_slugs(models, load_known_slugs(out))
     print(f"models: {len(models)} ({sum(1 for r in models if r.get('intelligenceIndex') is not None)} scored)", file=sys.stderr)
 
     cols = ["id", "slug", "name", "shortName", "creator", "releaseDate", "sizeClass",
@@ -142,6 +213,12 @@ def main() -> None:
         w.writeheader()
         for r in models:
             est = est_metrics(r)
+            # The 2026-12 payload ships measured per-task cost/time directly and
+            # no longer ships canonical token counts to estimate them from.
+            if est["cost"] == "" and r.get("intelligenceIndexCostPerTask") is not None:
+                est["cost"] = round(float(r["intelligenceIndexCostPerTask"]), 4)
+            if est["time"] == "" and r.get("intelligenceIndexTimePerTask") is not None:
+                est["time"] = round(float(r["intelligenceIndexTimePerTask"]) / 60, 2)
             row = {k: ("" if v is None else (json.dumps(v) if isinstance(v, (dict, list)) else v))
                    for k, v in r.items()}
             row["est_cost_per_task_usd"] = est["cost"]
