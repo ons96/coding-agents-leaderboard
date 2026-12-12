@@ -181,21 +181,56 @@ def run(config: dict | None = None) -> dict:
     # Full intelligence index (630 models) extraction
     # This runs the separate intelligence extractor and tab builder
     # to ensure the site includes the full intelligence index dataset.
-    import subprocess
-    import sys
-
     extract_script = Path(__file__).parent.parent / "intel_index_full_extract.py"
     tab_builder = Path(__file__).parent.parent / "build_index_tab.py"
     out_csv = Path(config["output_dir"]) / "artificial_analysis_intelligence_index_full.csv"
 
     if extract_script.exists() and tab_builder.exists():
         logger.info("Running full intelligence index extractor...")
-        subprocess.run([sys.executable, str(extract_script), "--out", str(out_csv)], check=True)
-        logger.info("Building models_full tab...")
-        subprocess.run([sys.executable, str(tab_builder)], check=True)
+        if refresh_intel_index(extract_script, tab_builder, out_csv):
+            logger.info("models_full tab rebuilt from fresh data")
+        else:
+            logger.warning(
+                "models_full tab is stale: the extractor could not read its upstream; "
+                "the rest of the site was still built"
+            )
     else:
         logger.warning("Full intelligence index scripts not found; skipping full index tab")
     return meta
+
+
+def refresh_intel_index(extract_script: Path, tab_builder: Path, out_csv: Path, runner=None) -> bool:
+    """Refresh the full intelligence-index CSV and rebuild its tab.
+
+    The upstream (artificialanalysis.ai) stopped publishing the encrypted
+    dataset this extractor decrypts, so the extractor can fail at any time for
+    reasons this repo cannot fix. That source feeds one optional tab, so a
+    failure here keeps the last good CSV and lets the agents leaderboard, the
+    site build and the Pages deploy finish. Returns True when the data is fresh.
+    """
+    import subprocess
+    import sys
+
+    runner = runner or subprocess.run
+    try:
+        runner([sys.executable, str(extract_script), "--out", str(out_csv)], check=True)
+    except (subprocess.CalledProcessError, OSError) as exc:
+        logger.warning(
+            "Intelligence-index extractor failed (%s); keeping the last good %s",
+            exc, out_csv.name,
+        )
+        # The tab still has to be rebuilt from the CSV on disk, otherwise the
+        # models_full tab disappears from the site payload entirely and every
+        # consumer of it breaks, which is worse than stale numbers.
+        if not out_csv.exists():
+            logger.warning("No previous %s to fall back on; skipping the tab", out_csv.name)
+            return False
+        logger.info("Rebuilding models_full tab from the last good CSV...")
+        runner([sys.executable, str(tab_builder)], check=True)
+        return False
+    logger.info("Building models_full tab...")
+    runner([sys.executable, str(tab_builder)], check=True)
+    return True
 
 
 def _merge_search_api_tab(path: Path, parsed: dict) -> None:

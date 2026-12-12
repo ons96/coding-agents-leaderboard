@@ -56,6 +56,63 @@ def _extract_initial_models(html: str) -> list[dict]:
     return []
 
 
+def _number(value) -> Optional[float]:
+    """Coerce a metric to float: 1.5, "1.5", "$1.50" -> 1.5; "n/a" -> None."""
+    if isinstance(value, bool) or value is None:
+        return None
+    if isinstance(value, (int, float)):
+        return float(value)
+    if isinstance(value, str):
+        try:
+            return float(value.replace("$", "").replace(",", "").strip())
+        except ValueError:
+            return None
+    return None
+
+
+def _metric_parts(value) -> tuple:
+    """Split a cost-like metric into (total, input, output, reasoning).
+
+    AA has shipped three shapes for ``costPerTask`` and friends:
+      nested  {"cost": {"total": 1.5, "input": 1.0, ...}}
+      flat    {"total": 1.5, "input": 1.0, ...}
+      scalar  "$1.50" or 1.5, which is the total and nothing else
+    A scalar used to raise AttributeError and kill the whole daily scrape.
+    """
+    if isinstance(value, dict):
+        inner = value.get("cost") if isinstance(value.get("cost"), dict) else value
+        return (
+            _number(inner.get("total")),
+            _number(inner.get("input")),
+            _number(inner.get("output")),
+            _number(inner.get("reasoning")),
+        )
+    scalar = _number(value)
+    return scalar, None, None, None
+
+
+def _token_parts(value) -> tuple:
+    """Split a token metric into (output, answer, reasoning), same shapes."""
+    if isinstance(value, dict):
+        inner = value.get("cost") if isinstance(value.get("cost"), dict) else value
+        return (
+            _number(inner.get("output")),
+            _number(inner.get("answer")),
+            _number(inner.get("reasoning")),
+        )
+    scalar = _number(value)
+    return scalar, None, None
+
+
+def _creator_field(value, field: str):
+    """``creator`` is normally a dict, but tolerate a bare string."""
+    if isinstance(value, dict):
+        return value.get(field)
+    if isinstance(value, str) and field == "name":
+        return value
+    return None
+
+
 def parse_models(html: str) -> list[dict]:
     """Parse the raw HTML into a flat list of normalized model records.
 
@@ -71,8 +128,9 @@ def parse_models(html: str) -> list[dict]:
     for row in raw:
         # Intelligence index might not have these nested objects.
         # We use .get() with empty dict fallback.
-        cost = row.get("costPerTask") or {}
-        tokens = row.get("outputTokensPerTask") or {}
+        cost_total, cost_input, cost_output, cost_reasoning = _metric_parts(row.get("costPerTask"))
+        tok_output, tok_answer, tok_reasoning = _token_parts(row.get("outputTokensPerTask"))
+        eval_total, _, _, _ = _metric_parts(row.get("evalCost"))
 
         # Intelligence index might use 'intelligenceIndex' directly or in a different field.
         # We attempt to normalize.
@@ -82,22 +140,22 @@ def parse_models(html: str) -> list[dict]:
                 "slug": row.get("slug"),
                 "model": row.get("name"),
                 "short_name": row.get("shortName"),
-                "creator": (row.get("creator") or {}).get("name"),
-                "creator_slug": (row.get("creator") or {}).get("slug"),
+                "creator": _creator_field(row.get("creator"), "name"),
+                "creator_slug": _creator_field(row.get("creator"), "slug"),
                 "intelligence_index": row.get("intelligenceIndex"),
                 "headline_value": row.get("headlineValue"),
                 "is_reasoning": row.get("isReasoning"),
                 "release_date": row.get("releaseDate"),
                 "size_class": row.get("sizeClass"),
                 "is_open_weights": row.get("isOpenWeights"),
-                "cost_per_task_usd": cost.get("total"),
-                "cost_input_usd": cost.get("input"),
-                "cost_output_usd": cost.get("output"),
-                "cost_reasoning_usd": cost.get("reasoning"),
-                "output_tokens": tokens.get("output"),
-                "answer_tokens": tokens.get("answer"),
-                "reasoning_tokens": tokens.get("reasoning"),
-                "eval_cost_usd": (row.get("evalCost") or {}).get("total"),
+                "cost_per_task_usd": cost_total,
+                "cost_input_usd": cost_input,
+                "cost_output_usd": cost_output,
+                "cost_reasoning_usd": cost_reasoning,
+                "output_tokens": tok_output,
+                "answer_tokens": tok_answer,
+                "reasoning_tokens": tok_reasoning,
+                "eval_cost_usd": eval_total,
                 "avg_execution_time_sec": row.get("timePerTaskSeconds"),
             }
         )

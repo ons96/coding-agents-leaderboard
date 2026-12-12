@@ -57,7 +57,18 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run intelligence-index extractor (630 models)
+        id: intel
+        # Optional source: artificialanalysis.ai moved the encrypted dataset and
+        # the extractor cannot read it any more. A dead upstream must not stop
+        # the coding-agents scrape or the Pages deploy, so keep the last good
+        # CSV and let the rest of the job run. The next step says so loudly.
+        continue-on-error: true
         run: python intel_index_full_extract.py --out data/artificial_analysis_intelligence_index_full.csv
+
+      - name: Report a failed intelligence-index refresh
+        if: steps.intel.outcome == 'failure'
+        run: |
+          echo "::warning title=intel index refresh failed::intel_index_full_extract.py could not read its upstream (manifest not found in the AA page). Keeping the last good data/artificial_analysis_intelligence_index_full.csv and continuing; the models_full tab is now stale until the extractor is repaired."
 
       - name: Run scraper
         run: |
