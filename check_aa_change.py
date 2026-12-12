@@ -38,7 +38,10 @@ HASH_FILE = ROOT / "data" / "aa_source_hashes.json"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124.0.0.0 Safari/537.36"}
 
 CODING_AGENTS_URL = "https://artificialanalysis.ai/agents/coding-agents"
-INTEL_INDEX_URL = "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
+# The intelligence-index page stopped carrying the encrypted-dataset manifest on
+# 2026-12-08; /leaderboards/models carries it now, so this is the page whose
+# payload actually moves when the data changes.
+INTEL_INDEX_URL = "https://artificialanalysis.ai/leaderboards/models"
 SEARCH_API_URL = "https://artificialanalysis.ai/agents/search-api"
 
 
