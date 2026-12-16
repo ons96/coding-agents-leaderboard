@@ -10,6 +10,18 @@ from .formatter import save_agentic_outputs, save_outputs
 from .logger import setup_logger
 from .scraper import fetch_html, parse_agents
 from .api_scraper import all_provider_url, discover_provider_ids, parse_search_api_page, SEARCH_COLUMNS
+from .media_scraper import (
+    DECISION_COLUMNS,
+    IMAGE_COLUMNS,
+    STT_COLUMNS,
+    TTS_COLUMNS,
+    VIDEO_COLUMNS,
+    parse_decision_page,
+    parse_image_page,
+    parse_stt_page,
+    parse_tts_page,
+    parse_video_page,
+)
 
 logger = setup_logger()
 
@@ -69,6 +81,8 @@ def run(config: dict | None = None) -> dict:
     config = config or load_config()
     site_path = Path(config["output_dir"]) / "site_data.json"
     prior_search_tab = _load_search_api_tab(site_path)
+    prior_media_tabs = {tid: t for tid in ("decision_models", "stt", "tts", "image", "video")
+                        if (t := _load_tab(site_path, tid))}
     url = config["target_url"]
     logger.info(f"Fetching {url}")
     html = fetch_html(
@@ -178,6 +192,47 @@ def run(config: dict | None = None) -> dict:
             logger.warning("Search APIs fetch failed; retaining last-known-good data")
     if prior_search_tab and not _load_search_api_tab(site_path):
         _restore_search_api_tab(site_path, prior_search_tab)
+    # Decision / STT / arena tabs (TTS, image, video): same best-effort +
+    # last-known-good pattern as Search APIs. CSVs land in data/; tabs merge
+    # into the unified payload.
+    media_specs = [
+        ("decision_models", "Decision Models", config.get("decision_target_url"),
+         config.get("decision_output_csv_name"), parse_decision_page, DECISION_COLUMNS, _decision_block),
+        ("stt", "Speech-to-Text", config.get("stt_target_url"),
+         config.get("stt_output_csv_name"), parse_stt_page, STT_COLUMNS, _stt_block),
+        ("tts", "Text-to-Speech", config.get("tts_target_url"),
+         config.get("tts_output_csv_name"), parse_tts_page, TTS_COLUMNS,
+         lambda rows, meta: _arena_block(rows, meta, TTS_COLUMNS, "price_per_1m_characters")),
+        ("image", "Image Models", config.get("image_target_url"),
+         config.get("image_output_csv_name"), parse_image_page, IMAGE_COLUMNS,
+         lambda rows, meta: _arena_block(rows, meta, IMAGE_COLUMNS, "price_per_1k_images")),
+        ("video", "Video Models", config.get("video_target_url"),
+         config.get("video_output_csv_name"), parse_video_page, VIDEO_COLUMNS,
+         lambda rows, meta: _arena_block(rows, meta, VIDEO_COLUMNS, "price_per_minute")),
+    ]
+    for tab_id, label, m_url, csv_name, parser, columns, block_fn in media_specs:
+        if not m_url:
+            continue
+        logger.info(f"Fetching {m_url}")
+        m_html = fetch_html(m_url, timeout=config["request_timeout_seconds"],
+                            retries=config["request_retries"], backoff=config["request_backoff_seconds"],
+                            user_agent=config["user_agent"])
+        if not m_html:
+            logger.warning("%s fetch failed; retaining last-known-good data", label)
+            continue
+        try:
+            parsed = parser(m_html, m_url)
+            rows = parsed["rows"]
+            if csv_name:
+                pd.DataFrame(rows, columns=columns).to_csv(
+                    Path(config["output_dir"]) / csv_name, index=False)
+            _merge_tab(site_path, tab_id, label, block_fn(rows, parsed["meta"]))
+            logger.info("%s tab updated with %d rows", label, len(rows))
+        except (ValueError, TypeError) as exc:
+            logger.warning("%s scrape rejected; retaining last-known-good data: %s", label, exc)
+    for tab_id, prior in prior_media_tabs.items():
+        if not _load_tab(site_path, tab_id):
+            _restore_tab(site_path, prior)
     # Full intelligence index (630 models) extraction
     # This runs the separate intelligence extractor and tab builder
     # to ensure the site includes the full intelligence index dataset.
@@ -231,6 +286,95 @@ def refresh_intel_index(extract_script: Path, tab_builder: Path, out_csv: Path, 
     logger.info("Building models_full tab...")
     runner([sys.executable, str(tab_builder)], check=True)
     return True
+
+
+def _load_tab(path: Path, tab_id: str):
+    import json
+    if not path.exists():
+        return None
+    try:
+        return next((t for t in json.loads(path.read_text()).get("tabs", [])
+                     if t.get("id") == tab_id), None)
+    except (OSError, ValueError, TypeError):
+        return None
+
+
+def _merge_tab(path: Path, tab_id: str, label: str, block: dict) -> None:
+    import json
+    payload = json.loads(path.read_text())
+    tabs = [t for t in payload.get("tabs", []) if t.get("id") != tab_id]
+    tabs.append({"id": tab_id, "label": label, "data": block})
+    path.write_text(json.dumps({"tabs": tabs}, indent=2))
+
+
+def _restore_tab(path: Path, tab: dict) -> None:
+    import json
+    payload = json.loads(path.read_text())
+    tabs = [t for t in payload.get("tabs", []) if t.get("id") != tab.get("id")]
+    tabs.append(tab)
+    path.write_text(json.dumps({"tabs": tabs}, indent=2))
+
+
+def _decision_block(rows: list, meta: dict) -> dict:
+    labels = {"model": "Model", "name": "Name", "host": "Host", "creator": "Creator", "kind": "Kind",
+              "decision_index": "Decision Index", "accuracy_index": "Accuracy Index",
+              "cost_per_task_usd": "$/Task", "avg_execution_time_sec": "Time/Task (s)",
+              "document_decision": "Document", "evalsafe_onet": "EvalSafe ONET", "when2call": "When2Call",
+              "omniscience": "Omniscience", "hle": "HLE", "invariance": "Invariance",
+              "score_per_cost": "Score/$", "score_per_minute": "Score/Min"}
+    highlights = {"decision_index": "higher", "accuracy_index": "higher",
+                  "cost_per_task_usd": "lower", "avg_execution_time_sec": "lower",
+                  "document_decision": "higher", "evalsafe_onet": "higher", "when2call": "higher",
+                  "omniscience": "higher", "hle": "higher", "invariance": "higher",
+                  "score_per_cost": "higher", "score_per_minute": "higher"}
+    return {"columns": DECISION_COLUMNS, "labels": labels, "highlights": highlights,
+            "col_groups": {"identity": ["model", "host", "creator", "kind"],
+                           "quality": ["decision_index", "accuracy_index", "document_decision",
+                                       "evalsafe_onet", "when2call", "omniscience", "hle", "invariance"],
+                           "cost_speed": ["cost_per_task_usd", "avg_execution_time_sec",
+                                          "score_per_cost", "score_per_minute"]},
+            "group_order": ["identity", "quality", "cost_speed"],
+            "group_labels": {"identity": "Model", "quality": "Quality", "cost_speed": "Cost & Speed"},
+            "meta": meta, "rows": rows}
+
+
+def _stt_block(rows: list, meta: dict) -> dict:
+    labels = {"model": "Model", "creator": "Creator", "host": "Host",
+              "wer_percent": "WER %", "score_index": "Quality (100-WER)",
+              "speed_factor": "Speed Factor", "price_per_1k_minutes": "$/1k Min",
+              "cost_per_audio_hour_usd": "$/Audio-Hour", "time_per_audio_hour_sec": "Sec/Audio-Hour",
+              "score_per_cost": "Score/$", "score_per_minute": "Score/Min"}
+    highlights = {"wer_percent": "lower", "score_index": "higher", "speed_factor": "higher",
+                  "price_per_1k_minutes": "lower", "cost_per_audio_hour_usd": "lower",
+                  "time_per_audio_hour_sec": "lower", "score_per_cost": "higher",
+                  "score_per_minute": "higher"}
+    return {"columns": STT_COLUMNS, "labels": labels, "highlights": highlights,
+            "col_groups": {"identity": ["model", "creator", "host"],
+                           "quality": ["wer_percent", "score_index", "speed_factor"],
+                           "cost_speed": ["price_per_1k_minutes", "cost_per_audio_hour_usd",
+                                          "time_per_audio_hour_sec", "score_per_cost", "score_per_minute"]},
+            "group_order": ["identity", "quality", "cost_speed"],
+            "group_labels": {"identity": "Model", "quality": "Quality", "cost_speed": "Cost & Speed"},
+            "meta": meta, "rows": rows}
+
+
+def _arena_block(rows: list, meta: dict, columns: list, price_col: str) -> dict:
+    labels = {"model": "Model", "creator": "Creator", "elo": "Elo",
+              "ci_lower": "CI Low", "ci_upper": "CI High", "appearances": "Appearances",
+              "release_date": "Released", "price_per_1m_characters": "$/1M Chars",
+              "price_per_1k_images": "$/1k Images", "price_per_minute": "$/Min",
+              "voice_count": "Voices", "open_weights": "Open Weights",
+              "is_current": "Current", "open_weights_url": "Open Weights"}
+    highlights = {"elo": "higher", "appearances": "higher", price_col: "lower"}
+    extras = [c for c in columns if c not in ("model", "creator", "elo", "ci_lower", "ci_upper",
+                                              "appearances", "release_date", price_col)]
+    return {"columns": columns, "labels": labels, "highlights": highlights,
+            "col_groups": {"identity": ["model", "creator"],
+                           "quality": ["elo", "ci_lower", "ci_upper", "appearances"],
+                           "cost_speed": ["release_date", price_col] + extras},
+            "group_order": ["identity", "quality", "cost_speed"],
+            "group_labels": {"identity": "Model", "quality": "Elo Rating", "cost_speed": "Price & Info"},
+            "meta": meta, "rows": rows}
 
 
 def _merge_search_api_tab(path: Path, parsed: dict) -> None:

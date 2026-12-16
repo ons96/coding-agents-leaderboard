@@ -131,6 +131,55 @@ TAB_PRESENTATION = {
         "sort_buttons": [("Index / Time", "search_index_per_second"), ("Best value", "score_per_all"), ("Search Index", "artificial_analysis_search_index"), ("Time/Task", "time_per_task_seconds"), ("Search Cost", "search_cost_usd_per_1000_tasks")],
         "default_sort": "search_index_per_second",
     },
+    "decision_models": {
+        "title": "Decision Models Leaderboard", "nav_label": "Decision Models", "entity": "decision contestants",
+        "txt_cols": ["model", "host", "creator", "kind"], "sticky_col": "model",
+        "filter_id": "creator-filter", "filter_field": "creator",
+        "filter_placeholder": "Search model, creator, host...",
+        "footer_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index",
+        "sort_buttons": [("Decision Index", "decision_index"), ("Best value", "score_per_all"), ("Time/Task", "avg_execution_time_sec"), ("Score/$", "score_per_cost"), ("Score/min", "score_per_minute")],
+        "default_sort": "decision_index",
+    },
+    "stt": {
+        "title": "Speech-to-Text Leaderboard (Non-Streaming)",
+        "nav_label": "Speech-to-Text", "entity": "speech-to-text hosts",
+        "txt_cols": ["model", "creator", "host"], "sticky_col": "model",
+        "filter_id": "creator-filter", "filter_field": "creator",
+        "filter_placeholder": "Search model, creator, host...",
+        "footer_url": "https://artificialanalysis.ai/speech-to-text/non-streaming",
+        "sort_buttons": [("Quality (100-WER)", "score_index"), ("Best value", "score_per_all"), ("WER %", "wer_percent"), ("Speed", "speed_factor"), ("Cost/Audio-Hour", "cost_per_audio_hour_usd")],
+        "default_sort": "score_index",
+    },
+    "tts": {
+        "title": "Text-to-Speech Leaderboard (Provider Voice)",
+        "nav_label": "Text-to-Speech", "entity": "TTS voices",
+        "txt_cols": ["model", "creator"], "sticky_col": "model",
+        "filter_id": "creator-filter", "filter_field": "creator",
+        "filter_placeholder": "Search model, creator...",
+        "footer_url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
+        "sort_buttons": [("Elo", "elo"), ("Price", "price_per_1m_characters"), ("Samples", "appearances")],
+        "default_sort": "elo",
+    },
+    "image": {
+        "title": "Image Models Leaderboard (Text-to-Image)",
+        "nav_label": "Image Models", "entity": "image models",
+        "txt_cols": ["model", "creator"], "sticky_col": "model",
+        "filter_id": "creator-filter", "filter_field": "creator",
+        "filter_placeholder": "Search model, creator...",
+        "footer_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+        "sort_buttons": [("Elo", "elo"), ("Price", "price_per_1k_images"), ("Samples", "appearances")],
+        "default_sort": "elo",
+    },
+    "video": {
+        "title": "Video Models Leaderboard (Text-to-Video)",
+        "nav_label": "Video Models", "entity": "video models",
+        "txt_cols": ["model", "creator"], "sticky_col": "model",
+        "filter_id": "creator-filter", "filter_field": "creator",
+        "filter_placeholder": "Search model, creator...",
+        "footer_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+        "sort_buttons": [("Elo", "elo"), ("Price", "price_per_minute"), ("Samples", "appearances")],
+        "default_sort": "elo",
+    },
 }
 
 
@@ -180,6 +229,22 @@ FRONTIER_SPEC = {
         # Those cost fields are per 1000 tasks; the site works per task.
         "cost_scale": 1000,
         "complete": ("artificial_analysis_search_index", "search_index_per_second"),
+    },
+    "decision_models": {
+        "score": "decision_index",
+        "time": "avg_execution_time_sec",
+        "time_unit": "sec",
+        "cost": "cost_per_task_usd",
+        "complete": ("decision_index", "score_per_minute"),
+    },
+    "stt": {
+        # Per audio-hour, not per task: cost = $/audio-hour, time = seconds
+        # needed to process one audio-hour (3600 / speed factor).
+        "score": "score_index",
+        "time": "time_per_audio_hour_sec",
+        "time_unit": "sec",
+        "cost": "cost_per_audio_hour_usd",
+        "complete": ("score_index", "score_per_minute"),
     },
 }
 MAIN_TABS = ("agents", "models", "models_full")
