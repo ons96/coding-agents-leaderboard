@@ -61,6 +61,7 @@ TAB_PRESENTATION = {
         "footer_url": "https://artificialanalysis.ai/agents/coding-agents",
         "sort_buttons": [
             ("Score/min", "score_per_minute"),
+            ("Best value", "score_per_all"),
             ("Time/Task", "avg_execution_time_sec"),
             ("Cost vs Score", "score_per_cost"),
             ("Token Efficiency", "token_efficiency"),
@@ -79,6 +80,7 @@ TAB_PRESENTATION = {
         "footer_url": "https://artificialanalysis.ai/models/capabilities/agentic",
         "sort_buttons": [
             ("Score/min", "score_per_minute"),
+            ("Best value", "score_per_all"),
             ("Time/Task", "avg_execution_time_sec"),
             ("Score/$", "score_per_cost"),
             ("Output Tok/s", "tokens_per_sec"),
@@ -97,6 +99,7 @@ TAB_PRESENTATION = {
         "footer_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
         "sort_buttons": [
             ("Score/min", "score_per_minute"),
+            ("Best value", "score_per_all"),
             ("Time/Task", "est_time_per_task_min"),
             ("Weakest family", "weak_task_pct"),
             ("Score/$", "score_per_cost"),
@@ -125,7 +128,7 @@ TAB_PRESENTATION = {
         "filter_id": "provider-filter", "filter_field": "provider",
         "filter_placeholder": "Search providers and products...",
         "footer_url": "https://artificialanalysis.ai/agents/search-api",
-        "sort_buttons": [("Index / Time", "search_index_per_second"), ("Search Index", "artificial_analysis_search_index"), ("Time/Task", "time_per_task_seconds"), ("Search Cost", "search_cost_usd_per_1000_tasks")],
+        "sort_buttons": [("Index / Time", "search_index_per_second"), ("Best value", "score_per_all"), ("Search Index", "artificial_analysis_search_index"), ("Time/Task", "time_per_task_seconds"), ("Search Cost", "search_cost_usd_per_1000_tasks")],
         "default_sort": "search_index_per_second",
     },
 }
@@ -357,14 +360,51 @@ def add_frontier_columns(block: dict, spec: dict, with_cost: bool = True) -> dic
     return block
 
 
+# Default worth of an hour spent waiting, in USD. The browser columns below
+# recompute live at whatever rate the reader types; value_rank is frozen at
+# this rate at build time so the table ships with a best-first ordering.
+DEFAULT_TIME_WORTH = 15.0
+VALUE_RANK_COL = "value_rank"
+
 COMBO_LABELS = {
     "cost_per_min": "Cost/min ($)",
     "cost_plus_time": "Cost+time/Task ($)",
     "score_per_all": "Score per $+time",
+    VALUE_RANK_COL: f"Value rank (@ ${DEFAULT_TIME_WORTH:g}/hr)",
 }
 COMBO_HIGHLIGHTS = {"cost_per_min": "lower", "cost_plus_time": "lower",
-                    "score_per_all": "higher"}
+                    "score_per_all": "higher", VALUE_RANK_COL: "lower"}
 _COMBO_COLS = ("cost_per_min", "cost_plus_time", "score_per_all")
+_ALL_COMBO_COLS = _COMBO_COLS + (VALUE_RANK_COL,)
+
+
+def _assign_value_rank(rows: list, spec: dict) -> None:
+    """Rank rows 1..N by score / (cost + waiting priced at DEFAULT_TIME_WORTH).
+
+    Frozen at build time so the shipped table has a best-first ordering;
+    the browser columns recompute live at the reader's own rate, currency
+    and period. Rows missing score, cost or time, or with a non-positive
+    blended value, stay unranked (None) and sort last.
+    """
+    ranked = []
+    for i, row in enumerate(rows):
+        score = _num(row, spec["score"])
+        minutes = _num(row, spec["time"])
+        cost = _cost_value(row, spec["cost"])
+        if score is None or minutes is None or cost is None:
+            continue
+        if spec.get("time_unit", "sec") != "min":
+            minutes = minutes / 60
+        cost = cost / spec.get("cost_scale", 1)
+        blended = cost + minutes * DEFAULT_TIME_WORTH / 60
+        if blended <= 0:
+            continue
+        ranked.append((score / blended, i))
+    ranked.sort(key=lambda item: (-item[0], item[1]))
+    for row in rows:
+        row[VALUE_RANK_COL] = None
+    for rank, (_value, i) in enumerate(ranked, start=1):
+        rows[i][VALUE_RANK_COL] = rank
 
 
 def add_combo_columns(block: dict, spec: dict) -> None:
@@ -377,10 +417,13 @@ def add_combo_columns(block: dict, spec: dict) -> None:
     score_per_all  -- score divided by that blended cost, the one column that
                       weighs quality, money and time together. At a rate of 0
                       it falls back to plain score per dollar.
+    value_rank     -- that same quotient frozen at the $15/hr default, as a
+                      best-first rank (1 = best best value at the default).
     """
     if not (spec.get("cost") and spec.get("time") and spec.get("score")):
         return block
-    cols = list(_COMBO_COLS)
+    _assign_value_rank(block.get("rows", []), spec)
+    cols = list(_ALL_COMBO_COLS)
     block["columns"] = [c for c in block["columns"] if c not in cols]
     anchor = next((a for a in ("score_per_cost", "cost_per_score",
                                _sort_field(spec, "cost"), _sort_field(spec, "time"),
@@ -673,10 +716,25 @@ def _render(tab_id: str, block: dict, payload: dict, free_notice: str = "") -> P
     free_controls = ('<button id="free-toggle" aria-pressed="false">'
                      "Free API only</button>") if has_free else ""
     combos = block.get("combos")
+    # Time value box: amount + CAD/USD + hourly/annual. Converted to USD/hr in
+    # the browser (FX field is editable; default CAD per USD). 2080 paid hours
+    # per year is the labelled assumption behind the annual conversion.
     time_rate_control = ('<label class="rate">Time worth'
-                         '<input id="time-rate" type="number" min="0" step="10" '
-                         'value="60" aria-label="Your time in dollars per hour">'
-                         "<span>$/hr</span></label>") if combos else ""
+                         '<input id="time-rate" type="number" min="0" step="any" '
+                         f'value="{DEFAULT_TIME_WORTH:g}" '
+                         'aria-label="What an hour of your waiting time is worth">'
+                         '<select id="time-ccy" aria-label="Currency of your time value">'
+                         '<option value="CAD" selected>CAD</option>'
+                         '<option value="USD">USD</option></select>'
+                         '<select id="time-period" aria-label="Hourly or annual">'
+                         '<option value="hour" selected>per hour</option>'
+                         '<option value="year">per year</option></select>'
+                         '<span id="time-usd" aria-live="polite"></span>'
+                         '<label class="rate fx">CAD/USD '
+                         '<input id="time-fx" type="number" min="0.01" step="any" '
+                         'value="1.40" '
+                         'aria-label="Canadian dollars per one US dollar">'
+                         '</label></label>') if combos else ""
 
     replace = {
         "__TITLE__": pres["title"],
