@@ -1,0 +1,16 @@
+model,creator,elo,ci_lower,ci_upper,appearances,release_date,price_per_minute,is_current,open_weights_url
+HappyWan,Alibaba,1245.21,1231.21,1259.21,3884,2026-12-07,24.0,True,
+Wan 3.0,Alibaba,1216.65,1207.65,1225.65,12559,2026-08-19,12.0,True,
+Bach 1.0 Pro,Video Rebirth,1209.88,1199.88,1219.88,7193,2026-12-11,14.4,True,
+Gemini Omni Flash 1.2,Google,1178.08,1168.08,1188.08,8446,2026-11-05,6.26,True,
+FLUX 3.1 (Quality),Black Forest Labs,1169.12,1156.12,1182.12,3642,2026-12-09,13.8,True,
+Dreamina Seedance 2.5,ByteDance Seed,1168.33,1159.33,1177.33,10496,2026-07-31,40.82,True,
+Hyperflow H3,Video Rebirth,1164.4,1155.4,1173.4,9414,2026-09-17,18.0,True,https://huggingface.co/videorebirth/hyperflow
+Gemini Omni Flash 1.1,Google,1154.47,1145.47,1163.47,11500,2026-08-28,9.64,True,
+MiniMax H3 (768p),MiniMax,1152.17,1143.17,1161.17,12313,2026-07-30,9.6,True,https://huggingface.co/MiniMaxAI/MiniMax-H3
+HappyHorse-1.0,Alibaba-ATH,1097.99,1090.99,1104.99,27096,2026-04-07,27.04,True,
+Wan 2.7,Alibaba,1081.83,1074.83,1088.83,23798,2026-04-25,16.9,True,
+Pika H3 Flex,Pika Art,1074.45,1063.45,1085.45,6447,2026-10-29,4.5,True,https://huggingface.co/Pika-Labs/Pika-H3-Flex
+Dreamina Seedance 2.0,ByteDance Seed,1064.4,1055.4,1073.4,12227,2026-03-18,27.42,True,
+Aleph 2.0,Runway,1014.11,1006.11,1022.11,24236,2026-05-21,16.8,True,
+Kling 3.0 Omni 1080p (Pro),KlingAI,1000.0,1000.0,1000.0,22144,2026-02-04,10.91,True,
