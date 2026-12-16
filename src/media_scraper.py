@@ -323,3 +323,227 @@ def parse_video_page(html, source_url):
     return _parse_arena(html, source_url, VIDEO_COLUMNS, "price_per_minute",
                         "pricePerMinute",
                         {"is_current": "isCurrent", "open_weights_url": "openWeightsUrl"})
+
+
+def parse_image_editing_page(html, source_url):
+    return _parse_arena(html, source_url, IMAGE_COLUMNS, "price_per_1k_images",
+                        "pricePer1kImages",
+                        {"is_current": "isCurrent", "open_weights_url": "openWeightsUrl"})
+
+
+def parse_image_to_video_page(html, source_url):
+    return _parse_arena(html, source_url, VIDEO_COLUMNS, "price_per_minute",
+                        "pricePerMinute",
+                        {"is_current": "isCurrent", "open_weights_url": "openWeightsUrl"})
+
+
+def parse_video_editing_page(html, source_url):
+    return _parse_arena(html, source_url, VIDEO_COLUMNS, "price_per_minute",
+                        "pricePerMinute",
+                        {"is_current": "isCurrent", "open_weights_url": "openWeightsUrl"})
+
+
+def parse_tts_controlled_page(html, source_url):
+    return _parse_arena(html, source_url, TTS_COLUMNS, "price_per_1m_characters",
+                        "pricePer1mCharacters",
+                        {"voice_count": "voiceCount", "open_weights": "openWeights"})
+
+
+# --------------------------------------------------------------------------- #
+# STT streaming (hostModels array, defaultSelectedStreaming subset only)
+# --------------------------------------------------------------------------- #
+
+STT_STREAMING_COLUMNS = [
+    "model", "creator", "host",
+    "wer_percent", "score_index", "latency_sec", "price_per_1k_minutes",
+    "cost_per_audio_hour_usd", "score_per_cost", "score_per_minute",
+]
+
+
+def parse_stt_streaming_page(html, source_url):
+    """Parse the STT streaming page (hostModels, defaultSelectedStreaming)."""
+    hosts = _array_at(_decoded_blob(html), "hostModels")
+    if not hosts:
+        raise ValueError("STT streaming hostModels array not found")
+    rows = []
+    seen = set()
+    for h in hosts:
+        if not isinstance(h, dict) or not h.get("defaultSelectedStreaming"):
+            continue
+        model = h.get("model") or {}
+        host = h.get("host") or {}
+        mid = model.get("id") or h.get("id")
+        wer = h.get("aaWerStreamingIndex")
+        if not mid or mid in seen or not _is_num(wer):
+            continue
+        seen.add(mid)
+        price1k = h.get("pricePer1kMinutes")
+        latency = h.get("timeToFinalTranscriptSeconds")
+        wer_pct = wer * 100
+        score = 100 - wer_pct
+        cost_hour = price1k * 60 / 1000 if _is_num(price1k) else None
+        rows.append({
+            "model": model.get("shortName") or h.get("displayName") or h.get("name"),
+            "creator": host.get("name"),
+            "host": host.get("name"),
+            "wer_percent": wer_pct,
+            "score_index": score,
+            "latency_sec": latency if _is_num(latency) else None,
+            "price_per_1k_minutes": price1k,
+            "cost_per_audio_hour_usd": cost_hour,
+            "score_per_cost": score / cost_hour if cost_hour else None,
+            "score_per_minute": score / latency if _is_num(latency) and latency else None,
+        })
+    if len(rows) < MIN_ROWS:
+        raise ValueError(f"STT streaming rows {len(rows)} below minimum {MIN_ROWS}")
+    rows.sort(key=lambda r: -r["score_index"])
+    return {"rows": rows, "meta": _meta(source_url, len(rows))}
+
+
+# --------------------------------------------------------------------------- #
+# STT diarization (panel rows inside the non-streaming STT page: WDER chart)
+# --------------------------------------------------------------------------- #
+
+STT_DIARIZATION_COLUMNS = [
+    "model", "creator", "wder_percent", "score_index",
+    "ci_lower_percent", "ci_upper_percent", "price_per_1k_minutes",
+    "cost_per_audio_hour_usd", "score_per_cost",
+]
+
+
+def parse_stt_diarization_page(html, source_url):
+    """Parse the Diarization Index panel (WDER error-bar chart rows).
+
+    The diarization board has no standalone URL; its rows live in a chart
+    panel inside the non-streaming STT page: ``{"rows": [{model, value,
+    lower, upper}]}`` where value is pooled WDER (fraction, lower better).
+    """
+    blob = _decoded_blob(html)
+    dec = json.JSONDecoder()
+    candidates = []
+    for m in re.finditer(r'"rows":\[', blob):
+        try:
+            arr, _ = dec.raw_decode(blob[m.end() - 1:])
+        except (ValueError, TypeError):
+            continue
+        if not isinstance(arr, list) or len(arr) < MIN_ROWS:
+            continue
+        first = arr[0]
+        if not isinstance(first, dict) or "value" not in first or "lower" not in first:
+            continue
+        model = first.get("model")
+        if not isinstance(model, dict) or "id" not in model:
+            continue
+        candidates.append(arr)
+    if not candidates:
+        raise ValueError("STT diarization rows array not found")
+    raw = max(candidates, key=len)
+    rows = []
+    seen = set()
+    for r in raw:
+        if not isinstance(r, dict):
+            continue
+        model = r.get("model") or {}
+        mid = model.get("id")
+        val = r.get("value")
+        if not mid or mid in seen or not _is_num(val):
+            continue
+        seen.add(mid)
+        wder_pct = val * 100
+        score = 100 - wder_pct
+        price1k = model.get("pricePer1kMinutes")
+        cost_hour = price1k * 60 / 1000 if _is_num(price1k) else None
+        rows.append({
+            "model": model.get("name") or mid,
+            "creator": model.get("creator"),
+            "wder_percent": wder_pct,
+            "score_index": score,
+            "ci_lower_percent": r["lower"] * 100 if _is_num(r.get("lower")) else None,
+            "ci_upper_percent": r["upper"] * 100 if _is_num(r.get("upper")) else None,
+            "price_per_1k_minutes": price1k,
+            "cost_per_audio_hour_usd": cost_hour,
+            "score_per_cost": score / cost_hour if cost_hour else None,
+        })
+    if len(rows) < MIN_ROWS:
+        raise ValueError(f"STT diarization rows {len(rows)} below minimum {MIN_ROWS}")
+    rows.sort(key=lambda r: r["wder_percent"])
+    return {"rows": rows, "meta": _meta(source_url, len(rows))}
+
+
+# --------------------------------------------------------------------------- #
+# Cyber Index (model array found by scanning for scoreByEvaluation rows)
+# --------------------------------------------------------------------------- #
+
+CYBER_COLUMNS = [
+    "model", "creator", "cyber_index", "intelligence_index",
+    "cwe_bench", "deepsecbench", "cybergym", "refusal_rate",
+    "cost_per_task_usd", "eval_time", "score_per_cost",
+]
+
+_CYBER_EVALS = {
+    "cwe_bench": "cwe-bench-aa",
+    "deepsecbench": "deepsecbench-aa",
+    "cybergym": "cybergym-e2e-aa",
+}
+
+
+def parse_cyber_page(html, source_url):
+    """Parse the Cyber Index page (scan for the scoreByEvaluation model array).
+
+    ``eval_time`` is published verbatim as ``evalTimePerTask``; AA's chart
+    axis labels it minutes while the values read like seconds, so the column
+    is shown as published without a unit claim and never feeds
+    score_per_minute / cost+time combos.
+    """
+    blob = _decoded_blob(html)
+    dec = json.JSONDecoder()
+    best = None
+    for m in re.finditer(r"\[\{", blob):
+        try:
+            arr, _ = dec.raw_decode(blob[m.start():])
+        except (ValueError, TypeError):
+            continue
+        if not isinstance(arr, list) or len(arr) < MIN_ROWS:
+            continue
+        first = arr[0]
+        if not isinstance(first, dict):
+            continue
+        if "scoreByEvaluation" not in first or "name" not in first or "score" not in first:
+            continue
+        if best is None or len(arr) > len(best):
+            best = arr
+    if best is None:
+        raise ValueError("cyber model array not found")
+    rows = []
+    seen = set()
+    for c in best:
+        if not isinstance(c, dict):
+            continue
+        mid = c.get("id")
+        score = c.get("score")
+        if not mid or mid in seen or not _is_num(score):
+            continue
+        seen.add(mid)
+        by_eval = c.get("scoreByEvaluation") or {}
+        cost_by_eval = c.get("costPerTaskByEvaluation") or {}
+        costs = [cost_by_eval[k] for k in _CYBER_EVALS.values() if _is_num(cost_by_eval.get(k))]
+        total_cost = sum(costs) if costs else None
+        creator = c.get("creator")
+        row = {
+            "model": c.get("name"),
+            "creator": creator.get("name") if isinstance(creator, dict) else creator,
+            "cyber_index": score,
+            "intelligence_index": c.get("intelligenceIndex") if _is_num(c.get("intelligenceIndex")) else None,
+            "refusal_rate": c.get("refusalRate") if _is_num(c.get("refusalRate")) else None,
+            "cost_per_task_usd": total_cost,
+            "eval_time": c.get("evalTimePerTask") if _is_num(c.get("evalTimePerTask")) else None,
+            "score_per_cost": score / total_cost if total_cost else None,
+        }
+        for col, key in _CYBER_EVALS.items():
+            v = by_eval.get(key)
+            row[col] = v * 100 if _is_num(v) else None
+        rows.append(row)
+    if len(rows) < MIN_ROWS:
+        raise ValueError(f"cyber rows {len(rows)} below minimum {MIN_ROWS}")
+    rows.sort(key=lambda r: -r["cyber_index"])
+    return {"rows": rows, "meta": _meta(source_url, len(rows))}

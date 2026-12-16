@@ -3,10 +3,17 @@ import unittest
 import json
 from src.media_scraper import (
     MIN_ROWS,
+    parse_cyber_page,
     parse_decision_page,
+    parse_image_editing_page,
     parse_image_page,
+    parse_image_to_video_page,
+    parse_stt_diarization_page,
     parse_stt_page,
+    parse_stt_streaming_page,
+    parse_tts_controlled_page,
     parse_tts_page,
+    parse_video_editing_page,
     parse_video_page,
 )
 
@@ -131,6 +138,108 @@ class ArenaParserTests(unittest.TestCase):
     def test_missing_elo_rejected(self):
         with self.assertRaises(ValueError):
             parse_image_page("<html></html>", "x")
+
+    def test_image_editing_price_column(self):
+        rows = _arena(price_key="pricePer1kImages", extra={"isCurrent": True})
+        html = _blob_html({"x": rows}) + _table_html([("Model 0", 100)])
+        self.assertEqual(parse_image_editing_page(html, "x")["rows"][0]["price_per_1k_images"], 5.0)
+
+    def test_image_to_video_price_column(self):
+        rows = _arena(price_key="pricePerMinute")
+        html = _blob_html({"x": rows}) + _table_html([("Model 0", 100)])
+        self.assertEqual(parse_image_to_video_page(html, "x")["rows"][0]["price_per_minute"], 5.0)
+
+    def test_video_editing_price_column(self):
+        rows = _arena(price_key="pricePerMinute")
+        html = _blob_html({"x": rows}) + _table_html([("Model 0", 100)])
+        self.assertEqual(parse_video_editing_page(html, "x")["rows"][0]["price_per_minute"], 5.0)
+
+    def test_tts_controlled_price_column(self):
+        rows = _arena(extra={"voiceCount": 4})
+        html = _blob_html({"x": rows}) + _table_html([("Model 0", 100)])
+        r0 = parse_tts_controlled_page(html, "x")["rows"][0]
+        self.assertEqual(r0["price_per_1m_characters"], 5.0)
+        self.assertEqual(r0["voice_count"], 4)
+
+
+def _stt_streaming(n=12):
+    return [{"id": f"h{i}", "name": f"Host {i}", "defaultSelectedStreaming": True,
+             "aaWerStreamingIndex": 0.05, "pricePer1kMinutes": 60,
+             "timeToFinalTranscriptSeconds": 2.0,
+             "host": {"id": f"host{i}", "name": f"Host {i}"},
+             "model": {"id": f"m{i}", "name": f"Model {i}", "shortName": f"Model {i}"}}
+            for i in range(n)]
+
+
+def _diarization(n=12):
+    return [{"model": {"id": f"m{i}", "name": f"Model {i}", "creator": "Creator",
+                       "pricePer1kMinutes": 60},
+             "value": 0.05 + i * 0.001, "lower": 0.04, "upper": 0.06}
+            for i in range(n)]
+
+
+def _cyber(n=12):
+    return [{"id": f"c{i}", "name": f"Model {i}", "score": 50 - i,
+             "creator": {"id": "x", "name": "Creator"},
+             "intelligenceIndex": 60 - i, "refusalRate": 0.1,
+             "scoreByEvaluation": {"cwe-bench-aa": 0.5, "deepsecbench-aa": 0.4,
+                                   "cybergym-e2e-aa": 0.3},
+             "costPerTaskByEvaluation": {"cwe-bench-aa": 1.0, "deepsecbench-aa": 2.0,
+                                         "cybergym-e2e-aa": 3.0},
+             "evalTimePerTask": 999}
+            for i in range(n)]
+
+
+class StreamingParserTests(unittest.TestCase):
+    def test_default_selected_and_derived(self):
+        hosts = _stt_streaming()
+        hosts.append({"id": "z", "defaultSelectedStreaming": False,
+                      "aaWerStreamingIndex": 0.01,
+                      "model": {"id": "zm", "name": "Z"}, "host": {"name": "Z"}})
+        result = parse_stt_streaming_page(_blob_html({"hostModels": hosts}), "x")
+        r0 = result["rows"][0]
+        self.assertEqual(len(result["rows"]), 12)
+        self.assertEqual(r0["wer_percent"], 5.0)
+        self.assertEqual(r0["score_index"], 95.0)
+        self.assertEqual(r0["latency_sec"], 2.0)
+        self.assertEqual(r0["cost_per_audio_hour_usd"], 3.6)
+
+    def test_missing_array_rejected(self):
+        with self.assertRaises(ValueError):
+            parse_stt_streaming_page(_blob_html({"other": []}), "x")
+
+
+class DiarizationParserTests(unittest.TestCase):
+    def test_rows_array_and_derived(self):
+        rows = _diarization()
+        result = parse_stt_diarization_page(_blob_html({"rows": rows}), "x")
+        r0 = result["rows"][0]
+        self.assertEqual(len(result["rows"]), 12)
+        self.assertAlmostEqual(r0["wder_percent"], 5.0)
+        self.assertAlmostEqual(r0["score_index"], 95.0)
+        self.assertAlmostEqual(r0["ci_lower_percent"], 4.0)
+        self.assertEqual(r0["cost_per_audio_hour_usd"], 3.6)
+        self.assertEqual(r0["creator"], "Creator")
+
+    def test_missing_rows_rejected(self):
+        with self.assertRaises(ValueError):
+            parse_stt_diarization_page(_blob_html({"other": []}), "x")
+
+
+class CyberParserTests(unittest.TestCase):
+    def test_cost_sum_and_verbatim_time(self):
+        result = parse_cyber_page(_blob_html({"x": _cyber()}), "x")
+        r0 = result["rows"][0]
+        self.assertEqual(len(result["rows"]), 12)
+        self.assertEqual(r0["model"], "Model 0")
+        self.assertEqual(r0["cwe_bench"], 50.0)
+        self.assertEqual(r0["cost_per_task_usd"], 6.0)
+        self.assertEqual(r0["eval_time"], 999)
+        self.assertAlmostEqual(r0["score_per_cost"], 50 / 6.0)
+
+    def test_missing_array_rejected(self):
+        with self.assertRaises(ValueError):
+            parse_cyber_page("<html></html>", "x")
 
 
 if __name__ == "__main__":

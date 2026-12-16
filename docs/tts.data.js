@@ -5,6 +5,6 @@ const HIGHLIGHTS={"elo": "higher", "appearances": "higher", "price_per_1m_charac
 const COL_GROUPS={"identity": ["model", "creator"], "quality": ["elo", "ci_lower", "ci_upper", "appearances"], "cost_speed": ["release_date", "price_per_1m_characters", "voice_count", "open_weights"]};
 const GROUP_ORDER=["identity", "quality", "cost_speed"];
 const GROUP_LABELS={"identity": "Model", "quality": "Elo Rating", "cost_speed": "Price & Info"};
-const META={"url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice", "scrape_date": "2026-12-16T03:23:16.434932+00:00", "row_count": 110};
+const META={"url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice", "scrape_date": "2026-12-16T03:42:25.875683+00:00", "row_count": 110};
 const FRONTIER=null;
 const COMBOS=null;

@@ -11,15 +11,25 @@ from .logger import setup_logger
 from .scraper import fetch_html, parse_agents
 from .api_scraper import all_provider_url, discover_provider_ids, parse_search_api_page, SEARCH_COLUMNS
 from .media_scraper import (
+    CYBER_COLUMNS,
     DECISION_COLUMNS,
     IMAGE_COLUMNS,
     STT_COLUMNS,
+    STT_DIARIZATION_COLUMNS,
+    STT_STREAMING_COLUMNS,
     TTS_COLUMNS,
     VIDEO_COLUMNS,
+    parse_cyber_page,
     parse_decision_page,
+    parse_image_editing_page,
     parse_image_page,
+    parse_image_to_video_page,
+    parse_stt_diarization_page,
     parse_stt_page,
+    parse_stt_streaming_page,
+    parse_tts_controlled_page,
     parse_tts_page,
+    parse_video_editing_page,
     parse_video_page,
 )
 
@@ -81,7 +91,10 @@ def run(config: dict | None = None) -> dict:
     config = config or load_config()
     site_path = Path(config["output_dir"]) / "site_data.json"
     prior_search_tab = _load_search_api_tab(site_path)
-    prior_media_tabs = {tid: t for tid in ("decision_models", "stt", "tts", "image", "video")
+    prior_media_tabs = {tid: t for tid in ("decision_models", "stt", "tts", "image", "video",
+                                          "cyber_models", "stt_streaming", "stt_diarization",
+                                          "tts_controlled", "image_editing", "image_to_video",
+                                          "video_editing")
                         if (t := _load_tab(site_path, tid))}
     url = config["target_url"]
     logger.info(f"Fetching {url}")
@@ -208,6 +221,24 @@ def run(config: dict | None = None) -> dict:
          lambda rows, meta: _arena_block(rows, meta, IMAGE_COLUMNS, "price_per_1k_images")),
         ("video", "Video Models", config.get("video_target_url"),
          config.get("video_output_csv_name"), parse_video_page, VIDEO_COLUMNS,
+         lambda rows, meta: _arena_block(rows, meta, VIDEO_COLUMNS, "price_per_minute")),
+        ("cyber_models", "Cyber Index", config.get("cyber_target_url"),
+         config.get("cyber_output_csv_name"), parse_cyber_page, CYBER_COLUMNS, _cyber_block),
+        ("stt_streaming", "STT Streaming", config.get("stt_streaming_target_url"),
+         config.get("stt_streaming_output_csv_name"), parse_stt_streaming_page, STT_STREAMING_COLUMNS, _stt_streaming_block),
+        ("stt_diarization", "STT Diarization", config.get("stt_diarization_target_url"),
+         config.get("stt_diarization_output_csv_name"), parse_stt_diarization_page, STT_DIARIZATION_COLUMNS, _stt_diarization_block),
+        ("tts_controlled", "TTS Controlled Voice", config.get("tts_controlled_target_url"),
+         config.get("tts_controlled_output_csv_name"), parse_tts_controlled_page, TTS_COLUMNS,
+         lambda rows, meta: _arena_block(rows, meta, TTS_COLUMNS, "price_per_1m_characters")),
+        ("image_editing", "Image Editing", config.get("image_editing_target_url"),
+         config.get("image_editing_output_csv_name"), parse_image_editing_page, IMAGE_COLUMNS,
+         lambda rows, meta: _arena_block(rows, meta, IMAGE_COLUMNS, "price_per_1k_images")),
+        ("image_to_video", "Image-to-Video", config.get("image_to_video_target_url"),
+         config.get("image_to_video_output_csv_name"), parse_image_to_video_page, VIDEO_COLUMNS,
+         lambda rows, meta: _arena_block(rows, meta, VIDEO_COLUMNS, "price_per_minute")),
+        ("video_editing", "Video Editing", config.get("video_editing_target_url"),
+         config.get("video_editing_output_csv_name"), parse_video_editing_page, VIDEO_COLUMNS,
          lambda rows, meta: _arena_block(rows, meta, VIDEO_COLUMNS, "price_per_minute")),
     ]
     for tab_id, label, m_url, csv_name, parser, columns, block_fn in media_specs:
@@ -353,6 +384,62 @@ def _stt_block(rows: list, meta: dict) -> dict:
                            "quality": ["wer_percent", "score_index", "speed_factor"],
                            "cost_speed": ["price_per_1k_minutes", "cost_per_audio_hour_usd",
                                           "time_per_audio_hour_sec", "score_per_cost", "score_per_minute"]},
+            "group_order": ["identity", "quality", "cost_speed"],
+            "group_labels": {"identity": "Model", "quality": "Quality", "cost_speed": "Cost & Speed"},
+            "meta": meta, "rows": rows}
+
+
+def _stt_streaming_block(rows: list, meta: dict) -> dict:
+    labels = {"model": "Model", "creator": "Creator", "host": "Host",
+              "wer_percent": "WER %", "score_index": "Quality (100-WER)",
+              "latency_sec": "Latency (s)", "price_per_1k_minutes": "$/1k Min",
+              "cost_per_audio_hour_usd": "$/Audio-Hour",
+              "score_per_cost": "Score/$", "score_per_minute": "Score/Latency-s"}
+    highlights = {"wer_percent": "lower", "score_index": "higher", "latency_sec": "lower",
+                  "price_per_1k_minutes": "lower", "cost_per_audio_hour_usd": "lower",
+                  "score_per_cost": "higher", "score_per_minute": "higher"}
+    return {"columns": STT_STREAMING_COLUMNS, "labels": labels, "highlights": highlights,
+            "col_groups": {"identity": ["model", "creator", "host"],
+                           "quality": ["wer_percent", "score_index", "latency_sec"],
+                           "cost_speed": ["price_per_1k_minutes", "cost_per_audio_hour_usd",
+                                          "score_per_cost", "score_per_minute"]},
+            "group_order": ["identity", "quality", "cost_speed"],
+            "group_labels": {"identity": "Model", "quality": "Quality", "cost_speed": "Cost & Speed"},
+            "meta": meta, "rows": rows}
+
+
+def _stt_diarization_block(rows: list, meta: dict) -> dict:
+    labels = {"model": "Model", "creator": "Creator",
+              "wder_percent": "WDER %", "score_index": "Quality (100-WDER)",
+              "ci_lower_percent": "CI Low %", "ci_upper_percent": "CI High %",
+              "price_per_1k_minutes": "$/1k Min", "cost_per_audio_hour_usd": "$/Audio-Hour",
+              "score_per_cost": "Score/$"}
+    highlights = {"wder_percent": "lower", "score_index": "higher",
+                  "price_per_1k_minutes": "lower", "cost_per_audio_hour_usd": "lower",
+                  "score_per_cost": "higher"}
+    return {"columns": STT_DIARIZATION_COLUMNS, "labels": labels, "highlights": highlights,
+            "col_groups": {"identity": ["model", "creator"],
+                           "quality": ["wder_percent", "score_index", "ci_lower_percent", "ci_upper_percent"],
+                           "cost_speed": ["price_per_1k_minutes", "cost_per_audio_hour_usd", "score_per_cost"]},
+            "group_order": ["identity", "quality", "cost_speed"],
+            "group_labels": {"identity": "Model", "quality": "Quality", "cost_speed": "Cost & Speed"},
+            "meta": meta, "rows": rows}
+
+
+def _cyber_block(rows: list, meta: dict) -> dict:
+    labels = {"model": "Model", "creator": "Creator",
+              "cyber_index": "Cyber Index", "intelligence_index": "Intelligence Index",
+              "cwe_bench": "CWE-Bench %", "deepsecbench": "DeepSecBench %", "cybergym": "CyberGym %",
+              "refusal_rate": "Refusal Rate", "cost_per_task_usd": "$/Task (all sub-evals)",
+              "eval_time": "Eval Time (as published)", "score_per_cost": "Score/$"}
+    highlights = {"cyber_index": "higher", "intelligence_index": "higher",
+                  "cwe_bench": "higher", "deepsecbench": "higher", "cybergym": "higher",
+                  "refusal_rate": "lower", "cost_per_task_usd": "lower", "score_per_cost": "higher"}
+    return {"columns": CYBER_COLUMNS, "labels": labels, "highlights": highlights,
+            "col_groups": {"identity": ["model", "creator"],
+                           "quality": ["cyber_index", "intelligence_index", "cwe_bench",
+                                       "deepsecbench", "cybergym", "refusal_rate"],
+                           "cost_speed": ["cost_per_task_usd", "eval_time", "score_per_cost"]},
             "group_order": ["identity", "quality", "cost_speed"],
             "group_labels": {"identity": "Model", "quality": "Quality", "cost_speed": "Cost & Speed"},
             "meta": meta, "rows": rows}

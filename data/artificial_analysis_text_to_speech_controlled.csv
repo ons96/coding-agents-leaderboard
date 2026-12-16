@@ -1,0 +1,58 @@
+model,creator,elo,ci_lower,ci_upper,appearances,release_date,price_per_1m_characters,voice_count,open_weights
+QwenAudio4-TTS-Preview,Alibaba,1260.65,1243.65,1277.65,2059,2026-12-11,19.31,,False
+Seed TTS 3.0,ByteDance Seed,1214.0,1197.0,1231.0,1816,2026-12-01,20.0,,False
+Qwen-Audio-3.1-TTS-Plus,Alibaba,1212.81,1197.81,1227.81,2334,2026-10-21,19.31,,False
+HeyGen Voice,HeyGen,1187.43,1176.43,1198.43,3849,2026-10-09,30.0,,False
+HeyGen Voice Turbo,HeyGen,1186.55,1173.55,1199.55,3573,2026-10-21,4.0,,False
+Qwen-Audio-3.1-TTS-Flash,Alibaba,1184.72,1169.72,1199.72,2303,2026-09-18,1.56,,False
+Simba 3.5,SpeechifyAI,1183.01,1169.01,1197.01,3030,2026-11-03,6.58,,False
+Fish Audio S3 Pro,Fish Audio,1176.07,1161.07,1191.07,1911,2026-12-02,15.0,,False
+Sonic 3.6,Cartesia,1159.76,1149.76,1169.76,5119,2026-08-17,49.0,,False
+Eleven v4 Turbo,ElevenLabs,1157.8,1147.8,1167.8,4316,2026-09-28,40.0,,False
+Eleven v4,ElevenLabs,1157.06,1146.06,1168.06,4241,2026-09-28,80.0,,False
+Realtime TTS-2,Inworld,1147.1,1136.1,1158.1,4731,2026-08-31,20.83,,False
+StepAudio 3 TTS,StepFun,1136.65,1122.65,1150.65,2472,2026-11-19,14.0,,False
+Qwen-Audio-3.0-TTS-Plus,Alibaba,1130.64,1119.64,1141.64,4404,2026-09-15,19.31,,False
+Sonic 3.5,Cartesia,1119.84,1109.84,1129.84,6970,2026-05-04,49.0,,False
+Lightning V3.1 Pro (Oct 2026),Smallest.ai,1101.47,1088.47,1114.47,3011,2026-10-28,19.5,,False
+AssemblyAI-TTS-1,AssemblyAI,1085.35,1072.35,1098.35,2888,2026-10-28,15.0,,False
+Simba 3.2,SpeechifyAI,1081.31,1070.31,1092.31,4352,2026-07-01,6.58,,False
+StepAudio 2.5 TTS,StepFun,1076.4,1066.4,1086.4,5190,2026-04-30,85.0,,False
+Eleven v3,ElevenLabs,1074.36,1064.36,1084.36,5728,2026-02-02,100.0,,False
+Voxtral 3 TTS,Mistral,1073.3,1061.3,1085.3,3057,2026-10-20,13.0,,False
+Ming-3.0-tts,Ant Group,1072.67,1060.67,1084.67,3216,2026-10-19,,,True
+Fish Audio Drama 3,Fish Audio,1070.9,1057.9,1083.9,2905,2026-10-29,15.0,,True
+SpaceXAI TTS,SpaceXAI,1067.92,1057.92,1077.92,4720,2026-03-16,15.0,,False
+Realtime TTS-2 Flash,Inworld,1066.44,1056.44,1076.44,4545,2026-08-25,10.42,,False
+v3 Conversational,ElevenLabs,1066.06,1055.06,1077.06,4057,2026-08-19,50.0,,False
+Fish Audio Drama 3 Preview,Fish Audio,1060.93,1049.93,1071.93,3403,2026-10-14,15.0,,True
+Pearl TTS v2 Flash,NLPearl,1059.56,1043.56,1075.56,1762,2026-12-07,,,False
+Gemini 3.8 Flash-Lite TTS,Google,1057.96,1046.96,1068.96,4363,2026-09-23,11.03,,False
+Gradium TTS (Sep 2026),Gradium,1053.74,1042.74,1064.74,3495,2026-09-22,47.78,,False
+Gemini 3.8 Flash TTS,Google,1053.15,1042.15,1064.15,4185,2026-09-23,16.49,,False
+Simba 3.0,SpeechifyAI,1038.52,1027.52,1049.52,4313,2026-02-19,6.58,,False
+Speech 2.8 HD,MiniMax,1029.01,1018.01,1040.01,4637,2026-02-14,100.0,,False
+Speech 2.8 Turbo,MiniMax,1025.24,1015.24,1035.24,5102,2026-02-14,60.0,,False
+Breeze TTS 2,BreezeBlue,1016.45,1005.45,1027.45,3603,2026-08-23,34.0,,True
+Gradium TTS (Aug 2026),Gradium,1014.26,1003.26,1025.26,3525,2026-08-31,47.78,,False
+Fish Audio S2 Pro,Fish Audio,1009.58,999.58,1019.58,5774,2026-03-10,15.0,,True
+OpenAudio S1 Mini,Fish Audio,1009.46,997.46,1021.46,3540,2025-06-03,15.0,,True
+Fish Audio S2.1 Pro (Oct 2026),Fish Audio,1006.08,994.08,1018.08,2886,2026-10-14,15.0,,False
+Multilingual v2,ElevenLabs,1004.6,993.6,1015.6,4691,2023-08-22,100.0,,False
+Voxtral TTS,Mistral,1003.17,992.17,1014.17,3779,2026-03-26,16.0,,True
+OpenAudio S1,Fish Audio,1000.0,1000.0,1000.0,8024,2025-06-03,15.0,,False
+Fish Audio S1,Fish Audio,986.97,974.97,998.97,4007,2025-10-20,15.0,,False
+Flash v2.5,ElevenLabs,983.16,972.16,994.16,4591,2024-12-18,50.0,,False
+Turbo v2.5,ElevenLabs,976.38,964.38,988.38,3298,2024-07-19,50.0,,False
+Kugel 3,KugelAudio,967.51,956.51,978.51,4743,2026-06-06,,,False
+Higgs Audio V3 TTS,Boson AI,962.86,950.86,974.86,3200,2026-06-04,15.0,,True
+Soniox TTS Real-Time v2,Soniox,957.18,945.18,969.18,2912,2026-08-12,14.23,,False
+Sonic 3,Cartesia,955.18,943.18,967.18,3217,2025-10-29,49.0,,False
+SILMA TTS v2,SILMA AI,948.31,932.31,964.31,1297,2026-10-03,20.0,,False
+Magpie TTS Zeroshot,NVIDIA,941.59,924.59,958.59,1060,2026-07-27,,,True
+Chatterbox,Resemble AI,934.74,921.74,947.74,3089,2025-05-28,25.0,,True
+Noiz TTS,Noiz,925.65,912.65,938.65,2837,2025-11-12,,,False
+Raon SpeechLM,Krafton,924.2,911.2,937.2,2827,2026-04-08,,,False
+Lightning v3.1,Smallest.ai,883.73,870.73,896.73,2875,2026-03-24,25.0,,False
+XTTS v2,Coqui,835.21,820.21,850.21,2908,2023-11-08,40.44,,True
+OpenVoice v2,OpenVoice,820.65,804.65,836.65,2483,2024-04-01,8.33,,True

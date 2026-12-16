@@ -47,6 +47,20 @@ def load_config(path: Path | None = None) -> dict:
     config.setdefault("image_output_csv_name", "artificial_analysis_image_models.csv")
     config.setdefault("video_target_url", "https://artificialanalysis.ai/video/leaderboard/text-to-video")
     config.setdefault("video_output_csv_name", "artificial_analysis_video_models.csv")
+    config.setdefault("cyber_target_url", "https://artificialanalysis.ai/evaluations/artificial-analysis-cyber-index")
+    config.setdefault("cyber_output_csv_name", "artificial_analysis_cyber_models.csv")
+    config.setdefault("stt_streaming_target_url", "https://artificialanalysis.ai/speech-to-text/streaming")
+    config.setdefault("stt_streaming_output_csv_name", "artificial_analysis_speech_to_text_streaming.csv")
+    config.setdefault("stt_diarization_target_url", "https://artificialanalysis.ai/speech-to-text/non-streaming")
+    config.setdefault("stt_diarization_output_csv_name", "artificial_analysis_speech_to_text_diarization.csv")
+    config.setdefault("tts_controlled_target_url", "https://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice")
+    config.setdefault("tts_controlled_output_csv_name", "artificial_analysis_text_to_speech_controlled.csv")
+    config.setdefault("image_editing_target_url", "https://artificialanalysis.ai/image/leaderboard/editing")
+    config.setdefault("image_editing_output_csv_name", "artificial_analysis_image_editing.csv")
+    config.setdefault("image_to_video_target_url", "https://artificialanalysis.ai/video/leaderboard/image-to-video")
+    config.setdefault("image_to_video_output_csv_name", "artificial_analysis_image_to_video.csv")
+    config.setdefault("video_editing_target_url", "https://artificialanalysis.ai/video/leaderboard/video-editing")
+    config.setdefault("video_editing_output_csv_name", "artificial_analysis_video_editing.csv")
     config.setdefault("search_api_target_url", "https://artificialanalysis.ai/agents/search-api")
 
     env_map = {
@@ -67,6 +81,20 @@ def load_config(path: Path | None = None) -> dict:
         "image_output_csv_name": "AA_IMAGE_CSV",
         "video_target_url": "AA_VIDEO_URL",
         "video_output_csv_name": "AA_VIDEO_CSV",
+        "cyber_target_url": "AA_CYBER_URL",
+        "cyber_output_csv_name": "AA_CYBER_CSV",
+        "stt_streaming_target_url": "AA_STT_STREAMING_URL",
+        "stt_streaming_output_csv_name": "AA_STT_STREAMING_CSV",
+        "stt_diarization_target_url": "AA_STT_DIARIZATION_URL",
+        "stt_diarization_output_csv_name": "AA_STT_DIARIZATION_CSV",
+        "tts_controlled_target_url": "AA_TTS_CONTROLLED_URL",
+        "tts_controlled_output_csv_name": "AA_TTS_CONTROLLED_CSV",
+        "image_editing_target_url": "AA_IMAGE_EDITING_URL",
+        "image_editing_output_csv_name": "AA_IMAGE_EDITING_CSV",
+        "image_to_video_target_url": "AA_IMAGE_TO_VIDEO_URL",
+        "image_to_video_output_csv_name": "AA_IMAGE_TO_VIDEO_CSV",
+        "video_editing_target_url": "AA_VIDEO_EDITING_URL",
+        "video_editing_output_csv_name": "AA_VIDEO_EDITING_CSV",
         "search_api_target_url": "AA_SEARCH_API_URL",
     }
     for key, env_var in env_map.items():
