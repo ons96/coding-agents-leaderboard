@@ -26,6 +26,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;f
 .group-toggles{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
 .controls .rate{display:flex;align-items:center;gap:4px;font-size:12px;color:#495057;white-space:nowrap}
 .controls .rate input{width:64px;padding:4px 6px}
+.controls .rate select{padding:4px 6px;font-size:12px}
+.controls .rate.fx input{width:56px}
 /* The table pane is the only scroller: it fills what the header, controls and
    pager leave over, and the header row pins to its top. */
 /* One scroller for everything above the pager: the page header and the filter
@@ -97,11 +99,11 @@ thead th,tbody td{padding-left:6px;padding-right:6px}
 <input type="text" id="search" placeholder="Search harness, model, creator...">
 <select id="harness-filter"><option value="">All</option></select>
 <button id="btn-reset">Reset</button>
-<button id="sb-0" class="sort-btn">Score/min</button><button id="sb-1" class="sort-btn">Time/Task</button><button id="sb-2" class="sort-btn">Cost vs Score</button><button id="sb-3" class="sort-btn">Token Efficiency</button>
+<button id="sb-0" class="sort-btn">Score/min</button><button id="sb-1" class="sort-btn">Best value</button><button id="sb-2" class="sort-btn">Time/Task</button><button id="sb-3" class="sort-btn">Cost vs Score</button><button id="sb-4" class="sort-btn">Token Efficiency</button>
 <select id="frontier" title="Hide incomplete or dominated rows"><option value="all">All rows</option><option value="complete">Complete data only</option><option value="pareto_time">Pareto: fastest per Index</option><option value="pareto_cost">Pareto: fastest + cheapest per Index</option><option value="pareto_cheap">Pareto: cheapest per Index</option></select><input type="number" id="min-score" step="any" placeholder="Min Index" title="Hide rows below this Index">
 <button id="free-toggle" aria-pressed="false">Free API only</button>
 <div class="group-toggles" id="group-toggles"></div>
-<label class="rate">Time worth<input id="time-rate" type="number" min="0" step="10" value="60" aria-label="Your time in dollars per hour"><span>$/hr</span></label>
+<label class="rate">Time worth<input id="time-rate" type="number" min="0" step="any" value="15" aria-label="What an hour of your waiting time is worth"><select id="time-ccy" aria-label="Currency of your time value"><option value="CAD" selected>CAD</option><option value="USD">USD</option></select><select id="time-period" aria-label="Hourly or annual"><option value="hour" selected>per hour</option><option value="year">per year</option></select><span id="time-usd" aria-live="polite"></span><label class="rate fx">CAD/USD <input id="time-fx" type="number" min="0.01" step="any" value="1.40" aria-label="Canadian dollars per one US dollar"></label></label>
 </div>
 </div>
 <div class="table-wrap">
@@ -113,7 +115,7 @@ thead th,tbody td{padding-left:6px;padding-right:6px}
 Data from <a href="https://artificialanalysis.ai/agents/coding-agents">artificialanalysis.ai</a> |
 Updated: <span id="update-date">-</span>
 </div>
-<script src="agents.data.js?v=38c24cba"></script>
+<script src="agents.data.js?v=0cc84831"></script>
 <script>
 const PS=100;
 let filtered=[...TABLE_DATA],sortCol="score_per_minute",sortDir=1,hiddenGroups=new Set(),page=0;
@@ -121,14 +123,17 @@ const TXT_COLS=new Set(["harness", "model", "creator", "provider"]);
 const FILTER_FIELD="harness";
 const SORT_ACTIONS=[
 ["sb-0", "score_per_minute"],
-["sb-1", "avg_execution_time_sec"],
-["sb-2", "score_per_cost"],
-["sb-3", "token_efficiency"]
+["sb-1", "score_per_all"],
+["sb-2", "avg_execution_time_sec"],
+["sb-3", "score_per_cost"],
+["sb-4", "token_efficiency"]
 ];
 const BOOL_COLS=new Set(["pareto","pareto_cost","pareto_cheap","has_free_api"]);
 const COMBO_COLS=new Set(["cost_per_min","cost_plus_time","score_per_all"]);
 const STICKY_COL="model";
-let freeOnly=false,frontierMode="all",minScore=null,timeRate=60;
+let freeOnly=false,frontierMode="all",minScore=null,timeRate=15;
+// Paid hours per year behind the per-year conversion (40h x 52wk).
+const HOURS_PER_YEAR=2080;
 
 function init(){
   const scrapeDay=META.scrape_date?META.scrape_date.slice(0,10):"";
@@ -195,20 +200,54 @@ function init(){
   }
   const rateEl=document.getElementById("time-rate");
   if(rateEl){
+    const ccyEl=document.getElementById("time-ccy");
+    const periodEl=document.getElementById("time-period");
+    const fxEl=document.getElementById("time-fx");
+    const usdEl=document.getElementById("time-usd");
+    // v2 key: amount + currency + period + FX. The old "timeRate" key held
+    // the retired $60/hr default; it is not migrated, so the shipped $15
+    // default takes effect on first load here.
+    let savedCfg=null;
     try{
-      const saved=localStorage.getItem("timeRate");
-      if(saved!==null&&saved!=="")rateEl.value=saved;
+      const raw=localStorage.getItem("timeValue.v2");
+      if(raw)savedCfg=JSON.parse(raw);
     }catch(e){}
+    if(savedCfg){
+      if(savedCfg.amount!==undefined&&savedCfg.amount!=="")rateEl.value=savedCfg.amount;
+      if(ccyEl&&savedCfg.ccy)ccyEl.value=savedCfg.ccy;
+      if(periodEl&&savedCfg.period)periodEl.value=savedCfg.period;
+      if(fxEl&&savedCfg.fx!==undefined&&savedCfg.fx!=="")fxEl.value=savedCfg.fx;
+    }
     const parseRate=()=>{
-      const v=parseFloat(rateEl.value);
-      timeRate=Number.isFinite(v)&&v>=0?v:0;
+      const amt=parseFloat(rateEl.value);
+      let v=Number.isFinite(amt)&&amt>=0?amt:0;
+      if(periodEl&&periodEl.value==="year")v/=HOURS_PER_YEAR;
+      if(ccyEl&&ccyEl.value==="CAD"){
+        const fx=fxEl?parseFloat(fxEl.value):NaN;
+        v/=(Number.isFinite(fx)&&fx>0)?fx:1.40;
+      }
+      timeRate=v;
+      if(usdEl)usdEl.textContent="= $"+timeRate.toFixed(2)+"/hr USD";
+      return v;
     };
     parseRate();
-    rateEl.addEventListener("input",debounce(()=>{
+    const saveRate=()=>{
       parseRate();
-      try{localStorage.setItem("timeRate",rateEl.value)}catch(e){}
+      try{
+        localStorage.setItem("timeValue.v2",JSON.stringify({
+          amount:rateEl.value,
+          ccy:ccyEl?ccyEl.value:"CAD",
+          period:periodEl?periodEl.value:"hour",
+          fx:fxEl?fxEl.value:"1.40"
+        }));
+      }catch(e){}
       filterAndRender();
-    },250));
+    };
+    const onRate=debounce(saveRate,250);
+    rateEl.addEventListener("input",onRate);
+    if(ccyEl)ccyEl.addEventListener("change",saveRate);
+    if(periodEl)periodEl.addEventListener("change",saveRate);
+    if(fxEl)fxEl.addEventListener("input",onRate);
   }
   filterAndRender();
 }

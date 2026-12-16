@@ -114,22 +114,36 @@ added to `data/verified_free_models.json` first.
 
 ## Cost, time and score together
 
-Three columns combine the two ratios (they appear on every tab that publishes
-both cost and time, right after Score/$):
+Three live columns combine the two ratios (they appear on every tab that publishes
+both cost and time, right after Score/$), plus one frozen rank:
 
 | Column | Formula | Reads as |
 |---|---|---|
 | `Cost/min ($)` (`cost_per_min`) | cost per task / minutes per task | what a minute of the model running costs; a cheap-but-slow model shows up here |
 | `Cost+time/Task ($)` (`cost_plus_time`) | cost per task + minutes x `Time worth` / 60 | what a task really costs once waiting is priced in |
 | `Score per $+time` (`score_per_all`) | Index / `Cost+time/Task` | the single number that weighs quality, money and time together |
+| `Value rank (@ $15/hr)` (`value_rank`) | rank of `Score per $+time` at the default 15 $/hr, best first | the best-first ordering shipped with the table; click the header to sort |
 
 `Cost/min` needs no assumption. The other two do, so the **Time worth** box in
-the filters carries the rate (dollars per hour, default 60, saved in the
-browser) and both columns recompute as you type. Set it to 0 and
-`Cost+time/Task` equals cost per task, so `Score per $+time` falls back to
-Score/$. Raise it to price a slow model's latency properly: at 60 $/hr a
-40-minute task carries about $40 of waiting on top of its token cost, which is
-usually the reason a cheap model stops looking cheap.
+the filters carries the rate and both columns recompute as you type. Enter an
+amount in CAD or USD, per hour or per year, and the box shows the converted
+USD/hr it is using. Annual amounts are divided by 2080 paid hours (40 h x
+52 weeks); CAD amounts are divided by the editable CAD/USD field (default
+1.40, check the current rate — it is not fetched live). Everything is saved
+in the browser (`timeValue.v2`). The shipped default is 15 USD/hr, which is
+what the frozen `Value rank` column uses; use the **Best value** sort button
+to rank at your own rate instead.
+
+Which rate? Not your wage by default — the value of an hour spent *waiting*
+for the agent. If waiting blocks paid or client work, use that effective
+rate. If the agent runs while you do other things, only the checking-in time
+counts, so the rate is lower. For your own projects, use what you would pay
+to buy back an hour. $15/hr is the sensible default until a job says
+otherwise. Set the box to 0 and `Cost+time/Task` equals cost per task, so
+`Score per $+time` falls back to Score/$. Raise it to price a slow model's
+latency properly: at 15 $/hr a 40-minute task carries about $10 of waiting on
+top of its token cost, which is usually the reason a cheap model stops
+looking cheap (at 60 $/hr it would be about $40).
 
 The `Pareto (fast+cheap+Index)` flag is the assumption-free version of the same
 question: it keeps rows no other row beats on cost, time and Index at once.

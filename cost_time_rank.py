@@ -50,6 +50,10 @@ ROOT = Path(__file__).resolve().parent
 CODING_CSV = ROOT / "data" / "artificial_analysis_coding_agents.csv"
 INTEL_CSV = ROOT / "data" / "artificial_analysis_intelligence_index_full.csv"
 
+# Default worth of an hour waiting, USD. Matches build_site.DEFAULT_TIME_WORTH
+# and the site's Time worth box; override with --time-worth.
+DEFAULT_TIME_WORTH = 15.0
+
 # Reuse free_frontier's slug matching so "callable" means the same here as
 # on the site frontier tool. Import is same-directory stdlib-free of deps.
 sys.path.insert(0, str(ROOT))
@@ -224,8 +228,8 @@ def main(argv=None) -> int:
                     help="input CSV (default: the repo's own for --source)")
     ap.add_argument("--min-index", type=float, default=0.0,
                     help="quality gate: drop rows below this score")
-    ap.add_argument("--time-worth", type=float, default=60.0,
-                    help="dollars per hour your waiting time is worth (site default 60)")
+    ap.add_argument("--time-worth", type=float, default=DEFAULT_TIME_WORTH,
+                    help="dollars per hour your waiting time is worth (site default 15)")
     ap.add_argument("--top", type=int, default=25)
     ap.add_argument("--config", type=Path, default=None,
                     help="opencode-style config JSON with a top-level provider object")
