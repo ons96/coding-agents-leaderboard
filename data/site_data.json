@@ -110,7 +110,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/agents/coding-agents?agents=claude-code-fable-5-1-max-with-fallback%2Ccodex-gpt-5-5-xhigh%2Ckimi-code-cli-kimi-k3%2Cclaude-code-opus-4-8-xhigh%2Ccodex-gpt-5-5-medium%2Cclaude-code-opus-5-low%2Cclaude-code-glm-5-2%2Cmuse-code-muse-spark-1-3-max%2Ccodex-gpt-5-6-terra-low%2Ccodex-deepseek-v4-flash-0731-max%2Ccodex-gpt-5-6-terra-none%2Ccodex-gpt-5-6-luna-high%2Cclaude-code-opus-5-xhigh%2Cclaude-code-qwen3-7-plus-thinking%2Ccodex-gpt-5-6-luna-none%2Cclaude-code-opus-4-8-high%2Cdevin-cli-swe-1-7-lightning-max%2Ccursor-cli-opus-4-7-medium%2Copencode-gemini-3-6-flash-high%2Cclaude-code-fable-5-low-with-fallback%2Copencode-muse-spark-1-2-xhigh%2Cantigravity-sdk-gemini-3-8-flash-high%2Copencode-opus-4-7-medium%2Cclaude-code-opus-4-8-low%2Copencode-gemini-3-8-flash-high%2Cclaude-code-fable-5-xhigh-with-fallback%2Cgrok-build-grok-4-5-high%2Ccodex-gpt-5-6-sol-none%2Ccodex-gpt-5-6-sol-xhigh%2Cclaude-code-qwen3-8-max%2Ccodex-gpt-5-6-luna-low%2Ccodex-gpt-5-6-terra-medium%2Cclaude-code-fable-5-medium-with-fallback%2Ccodex-gpt-5-6-terra-xhigh%2Ccodex-gpt-5-6-sol-high%2Ccodex-gpt-6-astra-max%2Cclaude-code-opus-4-8-max%2Cclaude-code-opus-4-8-medium%2Cclaude-code-opus-5-none%2Ccodex-gpt-5-6-sol-low%2Cclaude-code-opus-4-7-medium%2Cclaude-code-fable-5-max-with-fallback%2Ccodex-gpt-5-6-terra-max%2Ccodex-gpt-5-6-sol-max%2Cclaude-code-kimi-k2-6%2Cmuse-code-muse-spark-1-3-xhigh%2Ccodex-gpt-5-6-luna-max%2Ccodex-gpt-5-6-luna-xhigh%2Ccodex-gpt-5-6-terra-max%2Ccursor-cli-composer-2-5-fast%2Cclaude-code-deepseek-v4-pro-high%2Cclaude-code-opus-5-high%2Ccursor-cli-composer-2-5%2Cgemini-cli-gemini-3-1-pro-high%2Cclaude-code-fable-5-high-with-fallback%2Ccodex-deepseek-v4-pro-0813-max%2Ccodex-gpt-5-6-terra-high%2Cclaude-code-opus-4-7-max%2Cclaude-code-opus-5-medium%2Cmuse-code-muse-spark-1-2-xhigh",
-          "scrape_date": "2026-12-16T03:42:23.092203+00:00",
+          "scrape_date": "2026-12-16T17:00:20.300937+00:00",
           "row_count": 79,
           "column_count": 16
         },
@@ -2064,7 +2064,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index?models=claude-fable-5-1%2Cclaude-opus-5%2Cclaude-fable-5-1-xhigh%2Cclaude-opus-5-xhigh%2Cclaude-fable-5%2Cclaude-opus-5-high%2Cclaude-fable-5-1-high%2Cclaude-fable-5-1-medium%2Cclaude-opus-5-medium%2Cclaude-fable-5-1-low%2Cclaude-opus-4-8%2Cclaude-sonnet-5%2Cclaude-opus-4-7%2Cclaude-opus-5-low%2Cclaude-sonnet-4-6-adaptive%2Cclaude-opus-4-6-adaptive%2Cclaude-opus-4-7-non-reasoning%2Cclaude-opus-4-5-thinking%2Cclaude-sonnet-5-non-reasoning%2Cclaude-opus-4-6%2Cclaude-4-5-sonnet-thinking%2Cclaude-sonnet-4-6%2Cclaude-opus-4-5%2Cclaude-sonnet-4-6-non-reasoning-low-effort%2Cclaude-4-1-opus-thinking%2Cclaude-4-opus-thinking%2Cclaude-4-5-sonnet%2Cclaude-4-5-haiku-reasoning%2Cclaude-4-sonnet-thinking%2Cclaude-4-1-opus%2Cclaude-3-7-sonnet-thinking%2Cclaude-4-opus%2Cclaude-4-sonnet%2Cclaude-4-5-haiku%2Cclaude-3-7-sonnet%2Cclaude-3-5-haiku%2Cclaude-3-opus%2Cclaude-35-sonnet%2Cclaude-35-sonnet-june-24%2Cclaude-3-haiku%2Cclaude-instant%2Cclaude-21%2Cclaude-3-sonnet%2Cclaude-2%2Cgpt-6-astra%2Cgpt-6-astra-xhigh%2Cgpt-6-astra-high%2Cgpt-6-astra-medium%2Cgpt-5-6-sol%2Cgpt-5-6-sol-xhigh%2Cgpt-6-astra-low%2Cgpt-5-6-sol-high%2Cgpt-6-astra-non-reasoning%2Cgpt-5-6-terra%2Cgpt-5-6-sol-medium%2Cgpt-5-5%2Cgpt-5-6-terra-xhigh%2Cgpt-5-5-high%2Cgpt-5-6-luna%2Cgpt-5-4%2Cgpt-5-5-medium%2Cgpt-5-6-luna-xhigh%2Cgpt-5-6-terra-high%2Cgpt-5-6-sol-low%2Cgpt-5-6-luna-high%2Cgpt-5-6-terra-medium%2Cgpt-5-3-codex%2Cgpt-5-5-low%2Cgpt-5-2%2Cgpt-5-2-codex%2Cgpt-5-6-sol-non-reasoning%2Cgpt-5-6-terra-low%2Cgpt-5-4-low%2Cgpt-5-4-mini%2Cgpt-5-4-nano%2Cgpt-5-2-medium%2Cgpt-5-6-luna-medium%2Cgpt-5-codex%2Cgpt-5-1%2Cgpt-5-1-codex%2Cgpt-5-5-non-reasoning%2Cgpt-5%2Cgpt-5-medium%2Cgpt-5-5-instant-05-26%2Cgpt-5-6-terra-non-reasoning%2Cgpt-5-6-luna-low%2Co3-pro%2Cgpt-5-low%2Cgpt-5-mini-medium%2Cgpt-5-1-codex-mini%2Co3%2Cgpt-5-4-nano-medium%2Cgpt-5-4-mini-medium%2Cgpt-5-5-instant-06-26%2Cgpt-5-4-non-reasoning%2Cgpt-5-2-non-reasoning%2Cgpt-5-6-luna-non-reasoning%2Co4-mini%2Cgpt-5-mini%2Co1%2Cgpt-oss-120b%2Cgpt-5-1-non-reasoning%2Cgpt-5-nano%2Cgpt-4-1%2Cgpt-5-nano-medium%2Co3-mini%2Co1-pro%2Cgpt-5-4-nano-non-reasoning%2Cgpt-5-minimal%2Co1-preview%2Cgpt-5-4-mini-non-reasoning%2Co3-mini-high%2Cgpt-5-chatgpt%2Cgpt-oss-20b%2Cgpt-oss-120b-low%2Cgpt-4-1-mini%2Cgpt-oss-20b-low%2Cgpt-5-mini-minimal%2Co1-mini%2Cgpt-4-5%2Cgpt-4o-chatgpt-03-25%2Cgpt-4o%2Cgpt-4-1-nano%2Cgpt-4o-2024-08-06%2Cgpt-4o-2024-05-13%2Cgpt-4o-chatgpt%2Cgpt-5-nano-minimal%2Cgpt-4-turbo%2Cgpt-4%2Cgpt-4o-mini%2Cgpt-35-turbo%2Cmuse-spark-1-3%2Cmuse-spark-1-3-xhigh%2Cmuse-spark-1-2%2Cmuse-spark-1-1%2Cmuse-spark%2Cmuse-glimmer%2Cllama-4-maverick%2Cllama-4-scout%2Cllama-3-3-instruct-70b%2Cllama-3-1-instruct-405b%2Cllama-3-1-instruct-8b%2Cllama-3-1-instruct-70b%2Cllama-2-chat-70b%2Cllama-3-2-instruct-11b-vision%2Cllama-2-chat-13b%2Cllama-3-2-instruct-3b%2Cllama-3-2-instruct-1b%2Cllama-3-instruct-8b%2Cllama-3-2-instruct-90b-vision%2Cllama-3-instruct-70b%2Cllama-65b%2Cllama-2-chat-7b%2Cgrok-4-6%2Cgrok-4-6-xhigh%2Cgrok-4-6-medium%2Cgrok-4-5%2Cgrok-4-6-low%2Cgrok-build-0-1-06-16%2Cgrok-4-20%2Cgrok-4-20-0309%2Cgrok-4-3%2Cgrok-4-3-medium%2Cgrok-4-3-low%2Cgrok-4%2Cgrok-4-1-fast-reasoning%2Cgrok-4-fast-reasoning%2Cgrok-4-3-non-reasoning%2Cgrok-3-mini-reasoning%2Cgrok-4-20-0309-non-reasoning%2Cgrok-4-20-non-reasoning%2Cgrok-code-fast-1%2Cgrok-3%2Cgrok-4-1-fast%2Cgrok-4-fast%2Cgrok-3-reasoning%2Cgrok-2-1212%2Cgrok-beta%2Cgrok-1%2Ckimi-k3%2Ckimi-k3-low%2Ckimi-k2-6%2Ckimi-k2-7-code%2Ckimi-k2-6-non-reasoning%2Ckimi-k2-5%2Ckimi-k2-thinking%2Ckimi-k2-5-non-reasoning%2Ckimi-k2-0905%2Ckimi-k2%2Ckimi-linear-48b-a3b-instruct%2Cglm-5-3%2Cglm-5-3-flash%2Cglm-5-2%2Cglm-5%2Cglm-5-1%2Cglm-5-turbo%2Cglm-5-1-non-reasoning%2Cglm-5v-turbo%2Cglm-5-2-non-reasoning%2Cglm-4-7%2Cglm-5-non-reasoning%2Cglm-4-6-reasoning%2Cglm-4-7-non-reasoning%2Cglm-4-6%2Cglm-4-7-flash%2Cglm-4.5%2Cglm-4-6v-reasoning%2Cglm-4-5-air%2Cglm-4-7-flash-non-reasoning%2Cglm-4-6v%2Cglm-4-5v-reasoning%2Cglm-4-5v%2Cgemini-3-8-flash%2Cgemini-3-8-flash-medium%2Cgemini-3-7-flash%2Cgemini-3-7-flash-medium%2Cgemini-3-8-flash-low%2Cgemini-3-7-flash-low%2Cgemini-3-6-flash%2Cgemini-3-5-flash%2Cgemini-3-5-flash-medium%2Cgemini-3-1-pro-preview%2Cgemini-3-pro%2Cgemini-3-flash-reasoning%2Cgemini-3-5-flash-minimal%2Cgemini-3-5-flash-lite%2Cgemini-3-pro-low%2Cgemma-4-31b%2Cgemini-3-flash%2Cgemma-4-26b-a4b%2Cgemini-2-5-pro%2Cgemini-3-1-flash-lite-preview%2Cgemini-2-5-flash-preview-09-2025-reasoning%2Cgemini-2-5-pro-03-25%2Cgemini-2-5-pro-05-06%2Cgemma-4-12b%2Cgemma-4-31b-non-reasoning%2Cgemma-4-26b-a4b-non-reasoning%2Cgemini-2-5-flash-reasoning%2Cgemini-2-5-flash-preview-09-2025%2Cgemini-2-5-flash-reasoning-04-2025%2Cgemini-2-5-flash-lite-preview-09-2025-reasoning%2Cgemini-2-5-flash%2Cdiffusiongemma-26b-a4b%2Cgemini-2-0-flash-thinking-exp-0121%2Cgemma-4-12b-non-reasoning%2Cgemini-2-5-flash-lite-preview-09-2025%2Cgemini-2-0-flash%2Cgemma-4-e4b%2Cgemini-2-0-pro-experimental-02-05%2Cgemini-2-5-flash-04-2025%2Cgemini-2-5-flash-lite-reasoning%2Cgemini-2-0-flash-experimental%2Cgemini-1-5-pro%2Cgemma-4-e2b%2Cgemma-4-e4b-non-reasoning%2Cgemini-2-0-flash-lite-001%2Cgemini-2-0-flash-lite-preview%2Cgemini-1-5-flash%2Cgemma-3-27b%2Cgemini-2-5-flash-lite%2Cgemini-2-0-flash-thinking-exp-1219%2Cgemma-3-270m%2Cgemini-1-5-pro-may-2024%2Cgemma-3-4b%2Cgemini-1-0-ultra%2Cgemma-3-12b%2Cpalm-2%2Cgemma-4-e2b-non-reasoning%2Cgemini-1-0-pro%2Cgemini-1-5-flash-8b%2Cgemma-3n-e4b%2Cgemma-3n-e2b%2Cgemini-1-5-flash-may-2024%2Cgemma-3n-e4b-preview-0520%2Cgemma-3-1b%2Cqwen3-8-max%2Cqwen3-8-2-4t-a95b%2Cqwen3-8-flash-next%2Cqwen3-8-27b%2Cqwen3-7-max%2Cqwen3-8-27b-medium%2Cqwen3-8-27b-low%2Cqwen3-6-max%2Cqwen3-6-plus%2Cqwen3-7-plus%2Cqwen3-6-27b%2Cqwen3-5-27b%2Cqwen3-8-27b-non-reasoning%2Cqwen3-6-35b-a3b%2Cqwen3-5-397b-a17b%2Cqwen3-5-397b-a17b-non-reasoning%2Cqwen3-max-thinking%2Cqwen3-5-122b-a10b%2Cqwen3-5-omni-plus%2Cqwen3-6-27b-non-reasoning%2Cqwen3-5-27b-non-reasoning%2Cqwen3-5-35b-a3b%2Cqwen3-5-122b-a10b-non-reasoning%2Cqwen3-max-thinking-preview%2Cqwen3-max%2Cqwen3-6-35b-a3b-non-reasoning%2Cqwen3-5-35b-a3b-non-reasoning%2Cqwen3-5-9b%2Cqwen3-vl-235b-a22b-reasoning%2Cqwen3-coder-next%2Cqwen3-5-9b-non-reasoning%2Cqwen3-5-4b%2Cqwen3-235b-a22b-instruct-2507-reasoning%2Cqwen3-max-preview%2Cqwen3-5-omni-flash%2Cqwen3-235b-a22b-instruct-2507%2Cqwen3-coder-480b-a35b-instruct%2Cqwen3-vl-32b-reasoning%2Cqwen3-next-80b-a3b-reasoning%2Cqwen3-5-4b-non-reasoning%2Cqwen3-30b-a3b-2507-reasoning%2Cqwen3-vl-235b-a22b-instruct%2Cqwen3-next-80b-a3b-instruct%2Cqwen3-coder-30b-a3b-instruct%2Cqwen3-235b-a22b-instruct-reasoning%2Cqwq-32b%2Cqwen3-vl-30b-a3b-reasoning%2Cqwen3-4b-2507-instruct-reasoning%2Cqwen3-32b-instruct%2Cqwen3-vl-32b-instruct%2Cqwen3-235b-a22b-instruct%2Cqwen3-vl-8b-reasoning%2Cqwen3-14b-instruct-reasoning%2Cqwen-2-5-max%2Cqwen3-vl-30b-a3b-instruct%2Cqwen3-omni-30b-a3b-reasoning%2Cqwen2-5-72b-instruct%2Cqwen3-30b-a3b-instruct-reasoning%2CQwQ-32B-Preview%2Cqwen3-30b-a3b-2507%2Cqwen3-32b-instruct%2Cqwen3-8b-instruct-reasoning%2Cqwen3-vl-8b-instruct%2Cqwen3-4b-instruct-reasoning%2Cqwen3-vl-4b-reasoning%2Cqwen3-5-2b%2Cqwen2-5-32b-instruct%2Cqwen3-4b-2507-instruct%2Cqwen2-5-coder-32b-instruct%2Cqwen3-14b-instruct%2Cqwen3-30b-a3b-instruct%2Cqwen3-4b-instruct%2Cqwen3-5-2b-non-reasoning%2Cqwen3-omni-30b-a3b-instruct%2Cqwen3-0.6b-instruct%2Cqwen3-1.7b-instruct%2Cqwen-turbo%2Cqwen3-5-0-8b-non-reasoning%2Cqwen-chat-72b%2Cqwen3-0.6b-instruct-reasoning%2Cqwen3-1.7b-instruct-reasoning%2Cqwen2-72b-instruct%2Cqwen3-5-0-8b%2Cqwen3-8b-instruct%2Cqwen-chat-14b%2Cqwen1.5-110b-chat%2Cqwen2-5-coder-7b-instruct%2Cqwen3-vl-4b-instruct%2Cdeepseek-v4-pro%2Cdeepseek-v4-flash-vision%2Cdeepseek-v4-flash%2Cdeepseek-v4-pro-0424%2Cdeepseek-v4-flash-0420%2Cdeepseek-v4-pro-0424-high%2Cdeepseek-v4-flash-0420-high%2Cdeepseek-v3-2-reasoning%2Cdeepseek-v4-pro-0424-non-reasoning%2Cdeepseek-v3-1-terminus-reasoning%2Cdeepseek-v4-flash-non-reasoning%2Cdeepseek-v3-2-reasoning-0925%2Cdeepseek-v3-2%2Cdeepseek-v3-2-speciale%2Cdeepseek-v3-1-terminus%2Cdeepseek-v3-2-0925%2Cdeepseek-v3-1%2Cdeepseek-v3-1-reasoning%2Cdeepseek-r1%2Cdeepseek-r1-0120%2Cdeepseek-v3-0324%2Cdeepseek-v3%2Cdeepseek-r1-distill-qwen-32b%2Cdeepseek-r1-qwen3-8b%2Cdeepseek-r1-distill-llama-70b%2Cdeepseek-r1-distill-qwen-14b%2Cdeepseek-v2-5%2Cdeepseek-v2-5-sep-2024%2Cdeepseek-r1-distill-llama-8b%2Cdeepseek-v2%2Cdeepseek-r1-distill-qwen-1-5b%2Cdeepseek-llm-67b-chat%2Cdeepseek-coder-v2%2Cdeepseek-coder-v2-lite%2Cagnes-2-5-pro-beta%2Cagnes-2-5-pro-alpha%2Cmotif-3%2Cmotif-0714%2Cmotif-2-12-7b%2Ck2-horizon-375b-a23b%2Ck2-think-v2%2Ck2-v2%2Ck2-v2-medium%2Ck2-v2-low%2Cminimax-m3%2Cminimax-m2-7%2Cminimax-m2-5%2Cminimax-m2-1%2Cminimax-m2%2Cminimax-m1-80k%2Cminimax-m1-40k%2Capodex-1-1%2Cquasar-438b%2Chypernova-60b%2Chy3%2Chy3-preview%2Chy3-non-reasoning%2Cmimo-v2-pro%2Cmimo-v2-5-pro%2Cmimo-v2-5-0424%2Cmimo-v2-omni-0327%2Cmimo-v2-0206%2Cmimo-v2-flash-reasoning%2Cmimo-v2-5-pro-non-reasoning%2Cmimo-v2-flash%2Cnex-n2-pro%2Csolar-pro4%2Csolar-open2-250b%2Csolar-open-100b-reasoning%2Csolar-pro-3%2Csolar-pro-2-preview-reasoning%2Csolar-pro-2-preview%2Csolar-pro-2-reasoning%2Csolar-pro-2%2Csolar-mini%2Cinkling-small%2Cinkling%2Cjt-4-1-flash-236b-a21b%2Cjt-35b-flash%2Cjt-mini%2Cnvidia-nemotron-3-ultra-550b-a55b%2Cnvidia-nemotron-3-super-120b-a12b%2Cnemotron-3-5-lightning%2Cnemotron-cascade-2-30b-a3b%2Cnemotron-3-nano-omni-30b-a3b%2Cnvidia-nemotron-3-nano-30b-a3b-reasoning%2Cllama-nemotron-super-49b-v1-5-reasoning%2Cllama-3-3-nemotron-super-49b-reasoning%2Cllama-3-1-nemotron-ultra-253b-v1-reasoning%2Cnvidia-nemotron-nano-12b-v2-vl-reasoning%2Cnvidia-nemotron-nano-9b-v2-reasoning%2Cnvidia-nemotron-3-nano-4b%2Cllama-nemotron-super-49b-v1-5%2Cllama-3-1-nemotron-nano-4b-reasoning%2Cllama-3-3-nemotron-super-49b%2Cllama-3-1-nemotron-instruct-70b%2Cnvidia-nemotron-3-nano-30b-a3b%2Cnvidia-nemotron-nano-9b-v2%2Cnvidia-nemotron-nano-12b-v2-vl%2Cling-3-0-flash%2Cring-2-6-1t%2Cling-2-6-1t%2Cling-3-0-tiny%2Cring-1t%2Cling-2-6-flash%2Cling-1t%2Cling-flash-2-0%2Cling-flash-2-0%2Cling-mini-2-0%2Ca-x-k2%2Clongcat-2-0%2Clongcat-flash-lite%2Cg9v3-39a5b%2Cg9v3-3b%2Ckat-coder-pro-v2%2Ckat-coder-pro-v1%2Ck-exaone-2-0-0803%2Ck-exaone%2Cexaone-4-5-33b%2Ck-exaone-non-reasoning%2Cexaone-4-0-32b-reasoning%2Cexaone-4-0-32b%2Cexaone-4-0-1-2b%2Cexaone-4-0-1-2b-reasoning%2Cstep-3-7-flash%2Cstep-3-5-flash%2Cstep-3-5-flash-0202%2Cstep-3-vl-10b%2Cmistral-medium-3-5%2Cmistral-small-4%2Cdevstral-2%2Cmagistral-medium-2509%2Cdevstral-small-2%2Cmistral-large-3%2Cmistral-small-3-1%2Cmistral-medium-3-1%2Cmagistral-medium%2Cmistral-medium-3%2Cdevstral-medium%2Cmistral-small-4-non-reasoning%2Cdevstral-small-2505%2Cmagistral-small-2509%2Cministral-3-14b%2Cmistral-small-3-2%2Cmagistral-small%2Cdevstral-small%2Cmistral-large-2%2Cministral-3-8b%2Cpixtral-large-2411%2Cministral-3-3b%2Cmistral-large-2407%2Cmistral-small-3%2Cmistral-medium%2Cmistral-7b-instruct%2Cmistral-small-2402%2Cmixtral-8x7b-instruct%2Cmistral-large%2Cmistral-saba%2Cmistral-small%2Cmistral-8x22b-instruct%2Cdoubao-seed-code%2Cseed-oss-36b-instruct%2Cgranite-4-2-30b%2Cgranite-4-2-8b%2Cgranite-4-2-3b%2Cgranite-4-1-30b%2Cgranite-4-1-8b%2Cgranite-4-0-micro%2Cgranite-3-3-8b-instruct%2Cgranite-4-0-350m%2Cgranite-4-0-h-small%2Cgranite-4-1-3b%2Cgranite-4-0-nano-1b%2Cgranite-4-0-h-350m%2Cgranite-4-0-h-nano-1b%2Cernie-5-0-thinking-preview%2Cernie-4-5-300b-a47b%2Ccommand-a-plus%2Cnorth-mini-code%2Ccommand-a%2Ccommand-r-plus-04-2024%2Ctiny-aya-global%2Ccommand-r-03-2024%2Cnova-2-0-pro-reasoning-medium%2Cnova-2-0-omni-reasoning-medium%2Cnova-2-0-lite-reasoning%2Cnova-2-0-pro-reasoning-low%2Cnova-2-0-lite-reasoning-medium%2Cnova-2-0-lite-reasoning-low%2Cnova-2-0-omni-reasoning-low%2Cnova-2-0-pro%2Cnova-premier%2Cnova-2-0-lite%2Cnova-2-0-omni%2Cnova-pro%2Cnova-lite%2Cnova-micro%2Capriel-v1-5-15b-thinker%2Capriel-v1-6-15b-thinker%2Cmercury-2%2Ctrinity-large-thinking%2Csonar-reasoning-pro%2Csonar-reasoning%2Csonar%2Csonar-pro%2Cr1-1776%2Chyperclova-x-seed-think-32b%2Cmi-dm-k-2-5-pro-dec28%2Cintellect-3%2Ctri-21b-think-preview%2Ctri-21b-think-v0-5%2Cceleris-1%2Cminicpm5-1b%2Cminicpm5-1b-non-reasoning%2Cminicpm-v4-6-1-3b%2Csarvam-105b%2Csarvam-30b%2Csarvam-m-reasoning%2Cnanbeige4-1-3b%2Clfm2-5-2-6b%2Clfm2-5-8b-a1b%2Clfm2-1-2b%2Clfm-40b%2Clfm2-5-vl-1-6b%2Clfm2-5-1-2b-instruct%2Clfm2-5-1-2b-thinking%2Clfm2-8b-a1b%2Clfm2-2-6b%2Clfm2-24b-a2b%2Chermes-4-llama-3-1-70b-reasoning%2Chermes-4-llama-3-1-405b-reasoning%2Chermes-4-llama-3-1-405b%2Chermes-4-llama-3-1-70b%2Chermes-3-llama-3-1-70b%2Cdeephermes-3-mistral-24b-preview%2Cdeephermes-3-llama-3-1-8b-preview%2Cfalcon-h1r-7b%2Ctulu3-405b%2Colmo-3-1-32b-think%2Colmo-3-7b-think%2Cmolmo2-8b%2Colmo-2-32b%2Colmo-3-7b-instruct%2Colmo-3-1-32b-instruct%2Cmolmo-7b-d%2Colmo-3-32b-think%2Colmo-2-7b%2Cdbrx%2Cphi-4-multimodal%2Cphi-4-mini%2Cphi-3-mini%2Cphi-4%2Capertus-70b-instruct%2Capertus-8b-instruct%2Cjamba-1-5-mini%2Cjamba-1-7-large%2Cjamba-1-6-large%2Cjamba-1-5-large%2Cjamba-1-7-mini%2Cjamba-1-6-mini%2Cjamba-reasoning-3b%2Creka-flash%2Creka-flash-3%2Carctic-instruct%2Copenchat-35",
-          "scrape_date": "2026-12-16T03:42:23.092203+00:00",
+          "scrape_date": "2026-12-16T17:00:20.300937+00:00",
           "row_count": 31,
           "column_count": 21
         },
@@ -3009,7 +3009,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/agents/search-api?search-api-providers=octen-premier-dynamic-gpt-5-6-luna-medium-search-api%2Cepochal-snippets-no-entity-gpt-5-6-luna-medium-search-api%2Cparallel-advanced-objective-gpt-5-6-luna-medium-search-api%2Ckeenable-pro-disable-cards-gpt-5-6-luna-medium-search-api%2Cocten-web-dynamic-gpt-5-6-luna-medium-search-api%2Cexa-auto-objective-gpt-5-6-luna-medium-search-api%2Cexa-lite-objective-gpt-5-6-luna-medium-search-api%2Ckeenable-realtime-disable-cards-gpt-5-6-luna-medium-search-api%2Cparallel-fast-objective-gpt-5-6-luna-medium-search-api%2Cperplexity-medium-gpt-5-6-luna-medium-search-api%2Cperplexity-high-gpt-5-6-luna-medium-search-api%2Cperplexity-low-gpt-5-6-luna-medium-search-api%2Cbrave-llm-context-gpt-5-6-luna-medium-search-api%2Copenai-native-medium-gpt-5-6-luna-medium-search-api%2Cyou-com-highlights-gpt-5-6-luna-medium-search-api%2Cnimble-standard-gpt-5-6-luna-medium-search-api%2Cfirecrawl_serp-gpt-5-6-luna-medium-search-api%2Cparallel_basic-gpt-5-6-luna-medium-search-api%2Ctinyfish-web-gpt-5-6-luna-medium-search-api%2Cdeepseek-summary-gpt-5-6-luna-medium-search-api%2Clinkup-standard-gpt-5-6-luna-medium-search-api%2Clinkup-fast-gpt-5-6-luna-medium-search-api%2Cyou_com-gpt-5-6-luna-medium-search-api%2Cparallel_turbo-gpt-5-6-luna-medium-search-api%2Cnimble-lite-gpt-5-6-luna-medium-search-api%2Ctavily_basic-gpt-5-6-luna-medium-search-api%2Cbrave-gpt-5-6-luna-medium-search-api%2Clinkup-flash-gpt-5-6-luna-medium-search-api",
-          "scrape_date": "2026-12-16T03:42:24.196351+00:00",
+          "scrape_date": "2026-12-16T17:00:21.094481+00:00",
           "row_count": 28,
           "provider_row_count": 28,
           "evidence_url": "https://artificialanalysis.ai/methodology/search-api",
@@ -3026,8 +3026,8 @@
             "omniscience_accuracy": 73.83333333333333,
             "search_cost_usd_per_1000_tasks": 30.01770833333333,
             "model_cost_usd_per_1000_tasks": 6.7133021537037045,
-            "time_per_task_seconds": 15.39426415926031,
-            "search_index_per_second": 5.579110314691099
+            "time_per_task_seconds": 15.60009883806947,
+            "search_index_per_second": 5.505497038801917
           },
           {
             "provider": "epochal-snippets-no-entity-gpt-5-6-luna-medium-search-api",
@@ -3038,8 +3038,8 @@
             "omniscience_accuracy": 73.33333333333333,
             "search_cost_usd_per_1000_tasks": 32.32592592592592,
             "model_cost_usd_per_1000_tasks": 9.026206298148146,
-            "time_per_task_seconds": 13.071820950575793,
-            "search_index_per_second": 6.535229673200574
+            "time_per_task_seconds": 13.244509984768309,
+            "search_index_per_second": 6.450019838953088
           },
           {
             "provider": "parallel-advanced-objective-gpt-5-6-luna-medium-search-api",
@@ -3050,8 +3050,8 @@
             "omniscience_accuracy": 74.41666666666666,
             "search_cost_usd_per_1000_tasks": 23.004629629629633,
             "model_cost_usd_per_1000_tasks": 7.0418425000000004,
-            "time_per_task_seconds": 23.24214226438984,
-            "search_index_per_second": 3.5888049970299707
+            "time_per_task_seconds": 23.442555788005052,
+            "search_index_per_second": 3.5581238263621087
           },
           {
             "provider": "keenable-pro-disable-cards-gpt-5-6-luna-medium-search-api",
@@ -3062,8 +3062,8 @@
             "omniscience_accuracy": 73.44444444444444,
             "search_cost_usd_per_1000_tasks": 31.867407407407406,
             "model_cost_usd_per_1000_tasks": 8.34763261851852,
-            "time_per_task_seconds": 15.215497792570734,
-            "search_index_per_second": 5.455654007514984
+            "time_per_task_seconds": 15.445947550331386,
+            "search_index_per_second": 5.374256984745035
           },
           {
             "provider": "octen-web-dynamic-gpt-5-6-luna-medium-search-api",
@@ -3074,8 +3074,8 @@
             "omniscience_accuracy": 72.16666666666667,
             "search_cost_usd_per_1000_tasks": 9.269166666666667,
             "model_cost_usd_per_1000_tasks": 8.454286838888889,
-            "time_per_task_seconds": 13.454375170740647,
-            "search_index_per_second": 6.126275843071603
+            "time_per_task_seconds": 13.679260079912392,
+            "search_index_per_second": 6.0255608205863345
           },
           {
             "provider": "exa-auto-objective-gpt-5-6-luna-medium-search-api",
@@ -3086,8 +3086,8 @@
             "omniscience_accuracy": 72.66666666666667,
             "search_cost_usd_per_1000_tasks": 41.12067901234568,
             "model_cost_usd_per_1000_tasks": 8.278937037037037,
-            "time_per_task_seconds": 17.615560929393894,
-            "search_index_per_second": 4.67542164674966
+            "time_per_task_seconds": 17.837688113910517,
+            "search_index_per_second": 4.6172000745263695
           },
           {
             "provider": "exa-lite-objective-gpt-5-6-luna-medium-search-api",
@@ -3098,8 +3098,8 @@
             "omniscience_accuracy": 73.27777777777777,
             "search_cost_usd_per_1000_tasks": 23.261728395061727,
             "model_cost_usd_per_1000_tasks": 8.287818011111112,
-            "time_per_task_seconds": 13.065035467920222,
-            "search_index_per_second": 6.296889096677916
+            "time_per_task_seconds": 13.28610457476951,
+            "search_index_per_second": 6.1921143946049595
           },
           {
             "provider": "keenable-realtime-disable-cards-gpt-5-6-luna-medium-search-api",
@@ -3110,8 +3110,8 @@
             "omniscience_accuracy": 72.72222222222223,
             "search_cost_usd_per_1000_tasks": 31.940000000000005,
             "model_cost_usd_per_1000_tasks": 8.516571912345679,
-            "time_per_task_seconds": 14.626967302948541,
-            "search_index_per_second": 5.6115850084669745
+            "time_per_task_seconds": 14.860275603153838,
+            "search_index_per_second": 5.523482378694409
           },
           {
             "provider": "parallel-fast-objective-gpt-5-6-luna-medium-search-api",
@@ -3122,8 +3122,8 @@
             "omniscience_accuracy": 72.0,
             "search_cost_usd_per_1000_tasks": 4.635,
             "model_cost_usd_per_1000_tasks": 9.39604283888889,
-            "time_per_task_seconds": 14.475033481535888,
-            "search_index_per_second": 5.636280075941333
+            "time_per_task_seconds": 14.676610600644139,
+            "search_index_per_second": 5.558868122247773
           },
           {
             "provider": "perplexity-medium-gpt-5-6-luna-medium-search-api",
@@ -3134,8 +3134,8 @@
             "omniscience_accuracy": 72.16666666666667,
             "search_cost_usd_per_1000_tasks": 62.30370370370371,
             "model_cost_usd_per_1000_tasks": 8.039766822222225,
-            "time_per_task_seconds": 29.355580637626154,
-            "search_index_per_second": 2.7244463007741007
+            "time_per_task_seconds": 29.655172944022134,
+            "search_index_per_second": 2.6969224973404926
           },
           {
             "provider": "perplexity-high-gpt-5-6-luna-medium-search-api",
@@ -3146,8 +3146,8 @@
             "omniscience_accuracy": 70.83333333333334,
             "search_cost_usd_per_1000_tasks": 56.925000000000004,
             "model_cost_usd_per_1000_tasks": 9.37410764814815,
-            "time_per_task_seconds": 27.525131361876873,
-            "search_index_per_second": 2.868113433144216
+            "time_per_task_seconds": 27.805164315264182,
+            "search_index_per_second": 2.8392279258971946
           },
           {
             "provider": "perplexity-low-gpt-5-6-luna-medium-search-api",
@@ -3158,8 +3158,8 @@
             "omniscience_accuracy": 70.16666666666667,
             "search_cost_usd_per_1000_tasks": 77.20281333086008,
             "model_cost_usd_per_1000_tasks": 7.501064290273913,
-            "time_per_task_seconds": 34.79151851368647,
-            "search_index_per_second": 2.2105857359160046
+            "time_per_task_seconds": 35.13575179673056,
+            "search_index_per_second": 2.1889281038343817
           },
           {
             "provider": "brave-llm-context-gpt-5-6-luna-medium-search-api",
@@ -3170,8 +3170,8 @@
             "omniscience_accuracy": 69.16666666666667,
             "search_cost_usd_per_1000_tasks": 61.9574074074074,
             "model_cost_usd_per_1000_tasks": 16.950076303703703,
-            "time_per_task_seconds": 20.833762522350334,
-            "search_index_per_second": 3.580879892209439
+            "time_per_task_seconds": 21.127835352477298,
+            "search_index_per_second": 3.5310385588840494
           },
           {
             "provider": "openai-native-medium-gpt-5-6-luna-medium-search-api",
@@ -3182,8 +3182,8 @@
             "omniscience_accuracy": 72.0,
             "search_cost_usd_per_1000_tasks": 40.18518518518518,
             "model_cost_usd_per_1000_tasks": 9.402765962962963,
-            "time_per_task_seconds": 31.813254095933857,
-            "search_index_per_second": 2.338804543589389
+            "time_per_task_seconds": 32.0344569783539,
+            "search_index_per_second": 2.322654736311287
           },
           {
             "provider": "you-com-highlights-gpt-5-6-luna-medium-search-api",
@@ -3194,8 +3194,8 @@
             "omniscience_accuracy": 69.0,
             "search_cost_usd_per_1000_tasks": 47.5400416161893,
             "model_cost_usd_per_1000_tasks": 19.406803223527657,
-            "time_per_task_seconds": 19.80529754192148,
-            "search_index_per_second": 3.7400833476427766
+            "time_per_task_seconds": 20.053887101950025,
+            "search_index_per_second": 3.6937209806296405
           },
           {
             "provider": "nimble-standard-gpt-5-6-luna-medium-search-api",
@@ -3206,8 +3206,8 @@
             "omniscience_accuracy": 70.83333333333334,
             "search_cost_usd_per_1000_tasks": 46.14259259259259,
             "model_cost_usd_per_1000_tasks": 16.64443523333334,
-            "time_per_task_seconds": 22.823264617474905,
-            "search_index_per_second": 3.236794585323765
+            "time_per_task_seconds": 23.085357193351314,
+            "search_index_per_second": 3.2000466232565095
           },
           {
             "provider": "firecrawl_serp-gpt-5-6-luna-medium-search-api",
@@ -3218,8 +3218,8 @@
             "omniscience_accuracy": 72.83333333333334,
             "search_cost_usd_per_1000_tasks": 30.4766,
             "model_cost_usd_per_1000_tasks": 11.580466944444446,
-            "time_per_task_seconds": 59.71568071634802,
-            "search_index_per_second": 1.2306752653643211
+            "time_per_task_seconds": 60.03580302239204,
+            "search_index_per_second": 1.2241130710718118
           },
           {
             "provider": "parallel_basic-gpt-5-6-luna-medium-search-api",
@@ -3230,8 +3230,8 @@
             "omniscience_accuracy": 67.5,
             "search_cost_usd_per_1000_tasks": 45.14351851851852,
             "model_cost_usd_per_1000_tasks": 20.7627662962963,
-            "time_per_task_seconds": 21.33373682297885,
-            "search_index_per_second": 3.4290055794966405
+            "time_per_task_seconds": 21.562817092596706,
+            "search_index_per_second": 3.3925763170631194
           },
           {
             "provider": "tinyfish-web-gpt-5-6-luna-medium-search-api",
@@ -3242,8 +3242,8 @@
             "omniscience_accuracy": 71.33333333333334,
             "search_cost_usd_per_1000_tasks": 0,
             "model_cost_usd_per_1000_tasks": 8.619736866666665,
-            "time_per_task_seconds": 55.67039837244708,
-            "search_index_per_second": 1.278363417564106
+            "time_per_task_seconds": 56.0585326987178,
+            "search_index_per_second": 1.2695123702762285
           },
           {
             "provider": "deepseek-summary-gpt-5-6-luna-medium-search-api",
@@ -3254,8 +3254,8 @@
             "omniscience_accuracy": 69.83333333333334,
             "search_cost_usd_per_1000_tasks": 8.466944444444444,
             "model_cost_usd_per_1000_tasks": 20.192148840740746,
-            "time_per_task_seconds": 20.738632661985257,
-            "search_index_per_second": 3.332869505805036
+            "time_per_task_seconds": 21.020239201292064,
+            "search_index_per_second": 3.2882193075602295
           },
           {
             "provider": "linkup-standard-gpt-5-6-luna-medium-search-api",
@@ -3266,8 +3266,8 @@
             "omniscience_accuracy": 65.33333333333333,
             "search_cost_usd_per_1000_tasks": 61.14984550735385,
             "model_cost_usd_per_1000_tasks": 20.00474397335311,
-            "time_per_task_seconds": 35.8434392043809,
-            "search_index_per_second": 1.904226196001296
+            "time_per_task_seconds": 36.141237098608855,
+            "search_index_per_second": 1.8885356829799607
           },
           {
             "provider": "linkup-fast-gpt-5-6-luna-medium-search-api",
@@ -3278,8 +3278,8 @@
             "omniscience_accuracy": 65.16666666666666,
             "search_cost_usd_per_1000_tasks": 61.321296296296296,
             "model_cost_usd_per_1000_tasks": 20.73037742592592,
-            "time_per_task_seconds": 28.51188171345384,
-            "search_index_per_second": 2.386070412654585
+            "time_per_task_seconds": 28.810668052813476,
+            "search_index_per_second": 2.3613252299762615
           },
           {
             "provider": "you_com-gpt-5-6-luna-medium-search-api",
@@ -3290,8 +3290,8 @@
             "omniscience_accuracy": 65.5,
             "search_cost_usd_per_1000_tasks": 68.93286933927246,
             "model_cost_usd_per_1000_tasks": 14.677242905023517,
-            "time_per_task_seconds": 36.77452569049905,
-            "search_index_per_second": 1.839176375595359
+            "time_per_task_seconds": 37.08913973146567,
+            "search_index_per_second": 1.8235752935598675
           },
           {
             "provider": "parallel_turbo-gpt-5-6-luna-medium-search-api",
@@ -3302,8 +3302,8 @@
             "omniscience_accuracy": 56.49999999999999,
             "search_cost_usd_per_1000_tasks": 13.637037037037038,
             "model_cost_usd_per_1000_tasks": 11.78107557037037,
-            "time_per_task_seconds": 22.735396721619313,
-            "search_index_per_second": 2.9501803793895127
+            "time_per_task_seconds": 23.045897817739895,
+            "search_index_per_second": 2.910432123591522
           },
           {
             "provider": "nimble-lite-gpt-5-6-luna-medium-search-api",
@@ -3314,8 +3314,8 @@
             "omniscience_accuracy": 67.16666666666666,
             "search_cost_usd_per_1000_tasks": 20.712388888888892,
             "model_cost_usd_per_1000_tasks": 9.578855644444445,
-            "time_per_task_seconds": 43.62863007733419,
-            "search_index_per_second": 1.5085876123187418
+            "time_per_task_seconds": 44.02119425386094,
+            "search_index_per_second": 1.495134604880253
           },
           {
             "provider": "tavily_basic-gpt-5-6-luna-medium-search-api",
@@ -3326,8 +3326,8 @@
             "omniscience_accuracy": 63.83333333333333,
             "search_cost_usd_per_1000_tasks": 126.44296296296298,
             "model_cost_usd_per_1000_tasks": 15.8322048037037,
-            "time_per_task_seconds": 39.574056361773636,
-            "search_index_per_second": 1.656834726395202
+            "time_per_task_seconds": 39.91585987143128,
+            "search_index_per_second": 1.6426470845348329
           },
           {
             "provider": "brave-gpt-5-6-luna-medium-search-api",
@@ -3338,8 +3338,8 @@
             "omniscience_accuracy": 64.5,
             "search_cost_usd_per_1000_tasks": 71.60740740740741,
             "model_cost_usd_per_1000_tasks": 18.19802348888889,
-            "time_per_task_seconds": 29.566963688120268,
-            "search_index_per_second": 2.18458897369891
+            "time_per_task_seconds": 29.893376748096156,
+            "search_index_per_second": 2.160734914731147
           },
           {
             "provider": "linkup-flash-gpt-5-6-luna-medium-search-api",
@@ -3350,8 +3350,8 @@
             "omniscience_accuracy": 51.0,
             "search_cost_usd_per_1000_tasks": 82.8212962962963,
             "model_cost_usd_per_1000_tasks": 38.44146374814814,
-            "time_per_task_seconds": 25.306566289767545,
-            "search_index_per_second": 1.8575827596425938
+            "time_per_task_seconds": 25.66806086850285,
+            "search_index_per_second": 1.8314216054906272
           }
         ]
       }
@@ -3448,7 +3448,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index",
-          "scrape_date": "2026-12-16T03:42:24.514058+00:00",
+          "scrape_date": "2026-12-16T17:00:21.291893+00:00",
           "row_count": 38
         },
         "rows": [
@@ -4248,7 +4248,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/speech-to-text/non-streaming",
-          "scrape_date": "2026-12-16T03:42:25.072289+00:00",
+          "scrape_date": "2026-12-16T17:00:21.725791+00:00",
           "row_count": 27
         },
         "rows": [
@@ -4258,12 +4258,12 @@
             "host": "Alibaba Cloud",
             "wer_percent": 1.7279499999999999,
             "score_index": 98.27205000000001,
-            "speed_factor": 20.0214467074622,
+            "speed_factor": 19.8513202485045,
             "price_per_1k_minutes": 2.82,
             "cost_per_audio_hour_usd": 0.1692,
-            "time_per_audio_hour_sec": 179.80718639369067,
+            "time_per_audio_hour_sec": 181.34813981811644,
             "score_per_cost": 580.8040780141845,
-            "score_per_minute": 32.79247686513434
+            "score_per_minute": 32.51383226711745
           },
           {
             "model": "MAI-Transcribe-2.5",
@@ -4271,12 +4271,12 @@
             "host": "Microsoft AI",
             "wer_percent": 1.9480999999999997,
             "score_index": 98.0519,
-            "speed_factor": 335.303530261617,
+            "speed_factor": 333.297426402008,
             "price_per_1k_minutes": 1.67,
             "cost_per_audio_hour_usd": 0.10019999999999998,
-            "time_per_audio_hour_sec": 10.736540701468721,
+            "time_per_audio_hour_sec": 10.801163509909152,
             "score_per_cost": 978.5618762475052,
-            "score_per_minute": 547.9524703143175
+            "score_per_minute": 544.6740987304509
           },
           {
             "model": "Scribe v3, ElevenLabs",
@@ -4284,12 +4284,12 @@
             "host": "ElevenLabs",
             "wer_percent": 1.95,
             "score_index": 98.05,
-            "speed_factor": 88.9057652115138,
+            "speed_factor": 88.9291298956533,
             "price_per_1k_minutes": 3.333333,
             "cost_per_audio_hour_usd": 0.19999998,
-            "time_per_audio_hour_sec": 40.49231218510203,
+            "time_per_audio_hour_sec": 40.48167348791255,
             "score_per_cost": 490.2500490250049,
-            "score_per_minute": 145.28683798314876
+            "score_per_minute": 145.32501977114677
           },
           {
             "model": "MAI-Transcribe-2",
@@ -4336,12 +4336,12 @@
             "host": "ElevenLabs",
             "wer_percent": 2.18,
             "score_index": 97.82,
-            "speed_factor": 99.0409347506502,
+            "speed_factor": 101.985668752298,
             "price_per_1k_minutes": 3.67,
             "cost_per_audio_hour_usd": 0.22019999999999998,
-            "time_per_audio_hour_sec": 36.348606856988155,
+            "time_per_audio_hour_sec": 35.29907725313497,
             "score_per_cost": 444.23251589464127,
-            "score_per_minute": 161.4697372884767
+            "score_per_minute": 166.27063528916318
           },
           {
             "model": "Gemini Transcribe 1",
@@ -4349,12 +4349,12 @@
             "host": "Google",
             "wer_percent": 2.1845,
             "score_index": 97.8155,
-            "speed_factor": 146.321604207864,
+            "speed_factor": 145.442870337904,
             "price_per_1k_minutes": 3.2,
             "cost_per_audio_hour_usd": 0.192,
-            "time_per_audio_hour_sec": 24.603338785746576,
+            "time_per_audio_hour_sec": 24.75198675353563,
             "score_per_cost": 509.45572916666663,
-            "score_per_minute": 238.54201460657205
+            "score_per_minute": 237.10945139228747
           },
           {
             "model": "Voxtral Mini Transcribe 3",
@@ -4375,12 +4375,12 @@
             "host": "SpaceXAI",
             "wer_percent": 2.29,
             "score_index": 97.71,
-            "speed_factor": 193.416487579438,
+            "speed_factor": 200.117363465244,
             "price_per_1k_minutes": 1.67,
             "cost_per_audio_hour_usd": 0.10019999999999998,
-            "time_per_audio_hour_sec": 18.612684187646853,
+            "time_per_audio_hour_sec": 17.989443482875192,
             "score_per_cost": 975.1497005988025,
-            "score_per_minute": 314.9787500231148
+            "score_per_minute": 325.8911264031499
           },
           {
             "model": "MAI-Transcribe-1.5",
@@ -4388,12 +4388,12 @@
             "host": "Microsoft AI",
             "wer_percent": 2.3800000000000003,
             "score_index": 97.62,
-            "speed_factor": 79.8493957870492,
+            "speed_factor": 79.4809116819142,
             "price_per_1k_minutes": 6,
             "cost_per_audio_hour_usd": 0.36,
-            "time_per_audio_hour_sec": 45.084874650784585,
+            "time_per_audio_hour_sec": 45.29389414161912,
             "score_per_cost": 271.1666666666667,
-            "score_per_minute": 129.91496694552907
+            "score_per_minute": 129.3154433064744
           },
           {
             "model": "StepAudio 3 ASR",
@@ -4414,12 +4414,12 @@
             "host": "AssemblyAI",
             "wer_percent": 2.5100000000000002,
             "score_index": 97.49,
-            "speed_factor": 111.746198931147,
+            "speed_factor": 112.10136456866,
             "price_per_1k_minutes": 3.5,
             "cost_per_audio_hour_usd": 0.21,
-            "time_per_audio_hour_sec": 32.21586089221843,
+            "time_per_audio_hour_sec": 32.11379285035435,
             "score_per_cost": 464.23809523809524,
-            "score_per_minute": 181.56894889662536
+            "score_per_minute": 182.14603386331106
           },
           {
             "model": "Gemini 3.5 Transcribe",
@@ -4427,12 +4427,12 @@
             "host": "Google",
             "wer_percent": 2.5995999999999997,
             "score_index": 97.4004,
-            "speed_factor": 114.849599829717,
+            "speed_factor": 114.34614027149,
             "price_per_1k_minutes": 5,
             "cost_per_audio_hour_usd": 0.3,
-            "time_per_audio_hour_sec": 31.345342128641104,
+            "time_per_audio_hour_sec": 31.48335388892519,
             "score_per_cost": 324.668,
-            "score_per_minute": 186.4399493875728
+            "score_per_minute": 185.6226633483206
           },
           {
             "model": "Azure AI Speech LLM 11-2026",
@@ -4440,12 +4440,12 @@
             "host": "Microsoft Azure",
             "wer_percent": 2.65,
             "score_index": 97.35,
-            "speed_factor": 188.986266840652,
+            "speed_factor": 191.529219320976,
             "price_per_1k_minutes": 6,
             "cost_per_audio_hour_usd": 0.36,
-            "time_per_audio_hour_sec": 19.04900319045627,
+            "time_per_audio_hour_sec": 18.79608768188475,
             "score_per_cost": 270.4166666666667,
-            "score_per_minute": 306.63021794895786
+            "score_per_minute": 310.7561583482836
           },
           {
             "model": "Rumble-2",
@@ -4453,12 +4453,12 @@
             "host": "Reson8",
             "wer_percent": 2.68,
             "score_index": 97.32,
-            "speed_factor": 307.048810627464,
+            "speed_factor": 304.458619878982,
             "price_per_1k_minutes": 22.254,
             "cost_per_audio_hour_usd": 1.33524,
-            "time_per_audio_hour_sec": 11.72452025670865,
+            "time_per_audio_hour_sec": 11.824266960912288,
             "score_per_cost": 72.88577334411791,
-            "score_per_minute": 498.0331708377465
+            "score_per_minute": 493.83188144370877
           },
           {
             "model": "Zoom Scribe V2 Pro",
@@ -4466,12 +4466,12 @@
             "host": "Zoom",
             "wer_percent": 2.75,
             "score_index": 97.25,
-            "speed_factor": 135.632703290652,
+            "speed_factor": 134.951747493078,
             "price_per_1k_minutes": 5.833333,
             "cost_per_audio_hour_usd": 0.34999998,
-            "time_per_audio_hour_sec": 26.542271241806898,
+            "time_per_audio_hour_sec": 26.676201434032212,
             "score_per_cost": 277.8571587346948,
-            "score_per_minute": 219.83800658359843
+            "score_per_minute": 218.73429072836393
           },
           {
             "model": "Voxtral Small, Mistral",
@@ -4492,12 +4492,12 @@
             "host": "Google",
             "wer_percent": 2.82,
             "score_index": 97.18,
-            "speed_factor": 8.42671638675118,
+            "speed_factor": 8.70708043061738,
             "price_per_1k_minutes": 18.15,
             "cost_per_audio_hour_usd": 1.089,
-            "time_per_audio_hour_sec": 427.2126691791911,
+            "time_per_audio_hour_sec": 413.4566148419902,
             "score_per_cost": 89.23783287419651,
-            "score_per_minute": 13.64847164107466
+            "score_per_minute": 14.102567937456616
           },
           {
             "model": "Gemini 2.5 Pro, Google",
@@ -4505,12 +4505,12 @@
             "host": "Google",
             "wer_percent": 2.86,
             "score_index": 97.14,
-            "speed_factor": 26.946224373902,
+            "speed_factor": 26.0738932867385,
             "price_per_1k_minutes": 8.688465,
             "cost_per_audio_hour_usd": 0.5213079,
-            "time_per_audio_hour_sec": 133.5994219467228,
+            "time_per_audio_hour_sec": 138.06913913508282,
             "score_per_cost": 186.3390138534252,
-            "score_per_minute": 43.62593726134734
+            "score_per_minute": 42.21363323122963
           },
           {
             "model": "Gemini 3 Flash (High), Google",
@@ -4518,12 +4518,12 @@
             "host": "Google",
             "wer_percent": 2.93,
             "score_index": 97.07,
-            "speed_factor": 24.5326745375294,
+            "speed_factor": 23.7437014561528,
             "price_per_1k_minutes": 4.174032,
             "cost_per_audio_hour_usd": 0.25044192000000004,
-            "time_per_audio_hour_sec": 146.7430709396491,
+            "time_per_audio_hour_sec": 151.61915704878936,
             "score_per_cost": 387.5948563243725,
-            "score_per_minute": 39.68977862263298
+            "score_per_minute": 38.4133516724792
           },
           {
             "model": "Universal-3.5 Pro, AssemblyAI",
@@ -4531,12 +4531,12 @@
             "host": "AssemblyAI",
             "wer_percent": 2.9899999999999998,
             "score_index": 97.01,
-            "speed_factor": 96.0484367037022,
+            "speed_factor": 95.8156765634585,
             "price_per_1k_minutes": 3.5,
             "cost_per_audio_hour_usd": 0.21,
-            "time_per_audio_hour_sec": 37.481088954165536,
+            "time_per_audio_hour_sec": 37.57213985350016,
             "score_per_cost": 461.952380952381,
-            "score_per_minute": 155.2943140771025
+            "score_per_minute": 154.91797972368514
           },
           {
             "model": "Universal-3 Pro, AssemblyAI",
@@ -4544,12 +4544,12 @@
             "host": "AssemblyAI",
             "wer_percent": 3.1199999999999997,
             "score_index": 96.88,
-            "speed_factor": 100.700892971431,
+            "speed_factor": 97.3242809696466,
             "price_per_1k_minutes": 3.5,
             "cost_per_audio_hour_usd": 0.21,
-            "time_per_audio_hour_sec": 35.74943472468834,
+            "time_per_audio_hour_sec": 36.98974155403999,
             "score_per_cost": 461.3333333333333,
-            "score_per_minute": 162.59837518453728
+            "score_per_minute": 157.14627233898935
           },
           {
             "model": "Solaria-3, Gladia",
@@ -4557,12 +4557,12 @@
             "host": "Gladia",
             "wer_percent": 3.2300000000000004,
             "score_index": 96.77,
-            "speed_factor": 88.5028760442172,
+            "speed_factor": 87.5118644772126,
             "price_per_1k_minutes": 2.98,
             "cost_per_audio_hour_usd": 0.17880000000000001,
-            "time_per_audio_hour_sec": 40.67664420534077,
+            "time_per_audio_hour_sec": 41.13727917358465,
             "score_per_cost": 541.2192393736017,
-            "score_per_minute": 142.74038857998164
+            "score_per_minute": 141.1420520909977
           },
           {
             "model": "GPT Transcribe, OpenAI",
@@ -4673,7 +4673,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
-          "scrape_date": "2026-12-16T03:42:25.875683+00:00",
+          "scrape_date": "2026-12-16T17:00:22.104725+00:00",
           "row_count": 110
         },
         "rows": [
@@ -6067,7 +6067,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-          "scrape_date": "2026-12-16T03:42:26.216054+00:00",
+          "scrape_date": "2026-12-16T17:00:22.457935+00:00",
           "row_count": 87
         },
         "rows": [
@@ -7185,7 +7185,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-          "scrape_date": "2026-12-16T03:42:26.796489+00:00",
+          "scrape_date": "2026-12-16T17:00:22.845542+00:00",
           "row_count": 44
         },
         "rows": [
@@ -7791,7 +7791,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-cyber-index",
-          "scrape_date": "2026-12-16T03:42:27.033478+00:00",
+          "scrape_date": "2026-12-16T17:00:23.013960+00:00",
           "row_count": 27
         },
         "rows": [
@@ -7815,7 +7815,7 @@
             "intelligence_index": 46.553633775429,
             "refusal_rate": 0,
             "cost_per_task_usd": 7.412879893084235,
-            "eval_time": 1379.6026441195115,
+            "eval_time": 1369.9014056019382,
             "score_per_cost": 8.642404707289987,
             "cwe_bench": 60.83333333333329,
             "deepsecbench": 36.705502364748,
@@ -7828,7 +7828,7 @@
             "intelligence_index": 34.5713610139983,
             "refusal_rate": 0,
             "cost_per_task_usd": 2.4654634669595454,
-            "eval_time": 669.3882558398187,
+            "eval_time": 676.0257582411285,
             "score_per_cost": 23.51769994790152,
             "cwe_bench": 75.8333333333333,
             "deepsecbench": 25.593672842603898,
@@ -7840,9 +7840,9 @@
             "cyber_index": 56.8116757365339,
             "intelligence_index": 32.4041772319906,
             "refusal_rate": 0,
-            "cost_per_task_usd": 1.0962054867948743,
-            "eval_time": 505.45217414432744,
-            "score_per_cost": 51.8257538581037,
+            "cost_per_task_usd": 1.096205486794874,
+            "eval_time": 504.64101920828267,
+            "score_per_cost": 51.82575385810371,
             "cwe_bench": 69.1666666666667,
             "deepsecbench": 24.9324826803397,
             "cybergym": 76.33587786259542
@@ -7854,7 +7854,7 @@
             "intelligence_index": 35.3663261006589,
             "refusal_rate": 0,
             "cost_per_task_usd": 34.49599545073579,
-            "eval_time": 1012.6609151044732,
+            "eval_time": 1044.5176731414822,
             "score_per_cost": 1.6359099256385805,
             "cwe_bench": 68.3333333333333,
             "deepsecbench": 26.9178891978752,
@@ -7866,9 +7866,9 @@
             "cyber_index": 56.0656020403805,
             "intelligence_index": 29.9402883598371,
             "refusal_rate": 0,
-            "cost_per_task_usd": 0.4622572590899013,
-            "eval_time": 1818.6231014642842,
-            "score_per_cost": 121.28658001123283,
+            "cost_per_task_usd": 0.46225725908990134,
+            "eval_time": 1827.2516075298195,
+            "score_per_cost": 121.28658001123281,
             "cwe_bench": 63.3333333333333,
             "deepsecbench": 26.237518589335,
             "cybergym": 78.62595419847328
@@ -7880,7 +7880,7 @@
             "intelligence_index": 40.3986490634184,
             "refusal_rate": 0,
             "cost_per_task_usd": 2.4604426050571133,
-            "eval_time": 292.59174763594115,
+            "eval_time": 300.04712607200065,
             "score_per_cost": 22.304239391783753,
             "cwe_bench": 61.6666666666667,
             "deepsecbench": 25.8689993109257,
@@ -7893,7 +7893,7 @@
             "intelligence_index": 27.8552004938153,
             "refusal_rate": 0,
             "cost_per_task_usd": 0.3554409696938855,
-            "eval_time": 372.78521892201894,
+            "eval_time": 373.500404984636,
             "score_per_cost": 148.2253423407401,
             "cwe_bench": 56.6666666666667,
             "deepsecbench": 23.5268161578884,
@@ -7906,7 +7906,7 @@
             "intelligence_index": 26.1249946754784,
             "refusal_rate": 0,
             "cost_per_task_usd": 2.630048724431327,
-            "eval_time": 648.1852964315382,
+            "eval_time": 636.1687227018882,
             "score_per_cost": 19.351230372463434,
             "cwe_bench": 58.3333333333333,
             "deepsecbench": 14.961389961390001,
@@ -7919,7 +7919,7 @@
             "intelligence_index": 27.742995221489,
             "refusal_rate": 0,
             "cost_per_task_usd": 0.818005044545255,
-            "eval_time": 1264.4243789089865,
+            "eval_time": 1281.9507786310417,
             "score_per_cost": 61.030861711824016,
             "cwe_bench": 55.8333333333333,
             "deepsecbench": 19.8915233995969,
@@ -7931,9 +7931,9 @@
             "cyber_index": 49.5113823968563,
             "intelligence_index": 25.2354413871549,
             "refusal_rate": 0,
-            "cost_per_task_usd": 6.999518294518942,
-            "eval_time": 965.4340642396413,
-            "score_per_cost": 7.073541394359493,
+            "cost_per_task_usd": 6.999518294518941,
+            "eval_time": 978.6710373624272,
+            "score_per_cost": 7.073541394359494,
             "cwe_bench": 50.8333333333333,
             "deepsecbench": 16.0214245442586,
             "cybergym": 81.67938931297711
@@ -7945,7 +7945,7 @@
             "intelligence_index": 28.5161663448339,
             "refusal_rate": 0,
             "cost_per_task_usd": 6.968769476813225,
-            "eval_time": 1120.0888613219263,
+            "eval_time": 1067.243014744349,
             "score_per_cost": 6.845801852030401,
             "cwe_bench": 52.5,
             "deepsecbench": 15.8112846668792,
@@ -7970,9 +7970,9 @@
             "cyber_index": 44.3048343397119,
             "intelligence_index": null,
             "refusal_rate": 0,
-            "cost_per_task_usd": 5.3958470255245805,
-            "eval_time": 265.60342610653316,
-            "score_per_cost": 8.210913713849147,
+            "cost_per_task_usd": 5.395847025524581,
+            "eval_time": 266.9990366155104,
+            "score_per_cost": 8.210913713849145,
             "cwe_bench": 60.83333333333329,
             "deepsecbench": 12.5391849529781,
             "cybergym": 59.541984732824424
@@ -7984,7 +7984,7 @@
             "intelligence_index": null,
             "refusal_rate": 0,
             "cost_per_task_usd": 5.406976850085745,
-            "eval_time": 900.1714684769428,
+            "eval_time": 905.1513767409149,
             "score_per_cost": 7.632295461323709,
             "cwe_bench": 53.3333333333333,
             "deepsecbench": 12.4543341082697,
@@ -7996,9 +7996,9 @@
             "cyber_index": 40.81131888823,
             "intelligence_index": null,
             "refusal_rate": 0,
-            "cost_per_task_usd": 1.4718697205932878,
-            "eval_time": 546.6147085250615,
-            "score_per_cost": 27.727534792807333,
+            "cost_per_task_usd": 1.4718697205932876,
+            "eval_time": 540.0005787168725,
+            "score_per_cost": 27.72753479280734,
             "cwe_bench": 68.3333333333333,
             "deepsecbench": 31.199859972577997,
             "cybergym": 22.900763358778626
@@ -8023,7 +8023,7 @@
             "intelligence_index": 20.1068756031705,
             "refusal_rate": 0,
             "cost_per_task_usd": 5.213969229560327,
-            "eval_time": 1461.8354110844373,
+            "eval_time": 1501.6025494297562,
             "score_per_cost": 7.567654060384318,
             "cwe_bench": 52.5,
             "deepsecbench": 15.490866843090402,
@@ -8048,9 +8048,9 @@
             "cyber_index": 36.8274946268674,
             "intelligence_index": 44.1049959799214,
             "refusal_rate": 0.3638888888888889,
-            "cost_per_task_usd": 5.782909557729812,
-            "eval_time": 369.9512507712478,
-            "score_per_cost": 6.368333147738992,
+            "cost_per_task_usd": 5.782909557729811,
+            "eval_time": 379.4649082157342,
+            "score_per_cost": 6.368333147738994,
             "cwe_bench": 64.1666666666667,
             "deepsecbench": 46.3158172139356,
             "cybergym": 0
@@ -8061,9 +8061,9 @@
             "cyber_index": 36.3757005819883,
             "intelligence_index": 31.5523717428719,
             "refusal_rate": 0,
-            "cost_per_task_usd": 6.61321193234113,
-            "eval_time": 673.5869187342389,
-            "score_per_cost": 5.500458922856719,
+            "cost_per_task_usd": 6.613211932341129,
+            "eval_time": 669.3969447343492,
+            "score_per_cost": 5.50045892285672,
             "cwe_bench": 55.8333333333333,
             "deepsecbench": 24.2861348248454,
             "cybergym": 29.00763358778626
@@ -8075,7 +8075,7 @@
             "intelligence_index": 17.6630199213872,
             "refusal_rate": 0,
             "cost_per_task_usd": 0.4919151042106664,
-            "eval_time": 59.05824691474853,
+            "eval_time": 60.50858686145973,
             "score_per_cost": 68.50621767600013,
             "cwe_bench": 49.1666666666667,
             "deepsecbench": 6.892895015906681,
@@ -8088,7 +8088,7 @@
             "intelligence_index": 56.8538559596797,
             "refusal_rate": 0.37777777777777777,
             "cost_per_task_usd": 14.53054438178803,
-            "eval_time": 584.2582420928534,
+            "eval_time": 588.0434196963168,
             "score_per_cost": 2.2999707467621375,
             "cwe_bench": 63.3333333333333,
             "deepsecbench": 36.926147704590804,
@@ -8100,9 +8100,9 @@
             "cyber_index": 28.6636152579411,
             "intelligence_index": 59.1249717392035,
             "refusal_rate": 0.3587998303647158,
-            "cost_per_task_usd": 24.1616392101003,
-            "eval_time": 1071.4485347218672,
-            "score_per_cost": 1.1863274262434493,
+            "cost_per_task_usd": 24.161639210100297,
+            "eval_time": 1073.9518809783124,
+            "score_per_cost": 1.1863274262434496,
             "cwe_bench": 58.3333333333333,
             "deepsecbench": 26.894153661864,
             "cybergym": 0.7633587786259541
@@ -8114,7 +8114,7 @@
             "intelligence_index": 30.695296844214,
             "refusal_rate": 0.31808736217133166,
             "cost_per_task_usd": 8.815520120256847,
-            "eval_time": 852.3127883586186,
+            "eval_time": 869.5578716550187,
             "score_per_cost": 2.852350094840743,
             "cwe_bench": 52.5,
             "deepsecbench": 14.5379023883697,
@@ -8127,7 +8127,7 @@
             "intelligence_index": 49.2782199915657,
             "refusal_rate": 0.384010092586653,
             "cost_per_task_usd": 22.158074181953182,
-            "eval_time": 923.0383757277792,
+            "eval_time": 924.0766830045583,
             "score_per_cost": 1.1291379754059334,
             "cwe_bench": 50.8333333333333,
             "deepsecbench": 23.461876950156,
@@ -8140,7 +8140,7 @@
             "intelligence_index": 19.0483629313801,
             "refusal_rate": 0,
             "cost_per_task_usd": 2.7942483562385556,
-            "eval_time": 305.4228716530683,
+            "eval_time": 316.59643700941956,
             "score_per_cost": 8.01217825125164,
             "cwe_bench": 41.6666666666667,
             "deepsecbench": 1.0699001426533499,
@@ -8216,7 +8216,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/speech-to-text/streaming",
-          "scrape_date": "2026-12-16T03:42:27.275606+00:00",
+          "scrape_date": "2026-12-16T17:00:23.136239+00:00",
           "row_count": 37
         },
         "rows": [
@@ -8729,7 +8729,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/speech-to-text/non-streaming",
-          "scrape_date": "2026-12-16T03:42:28.278383+00:00",
+          "scrape_date": "2026-12-16T17:00:23.373428+00:00",
           "row_count": 26
         },
         "rows": [
@@ -9089,7 +9089,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice",
-          "scrape_date": "2026-12-16T03:42:29.466340+00:00",
+          "scrape_date": "2026-12-16T17:00:23.868469+00:00",
           "row_count": 57
         },
         "rows": [
@@ -9847,7 +9847,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/image/leaderboard/editing",
-          "scrape_date": "2026-12-16T03:42:30.342369+00:00",
+          "scrape_date": "2026-12-16T17:00:24.141803+00:00",
           "row_count": 62
         },
         "rows": [
@@ -10665,7 +10665,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
-          "scrape_date": "2026-12-16T03:42:31.302982+00:00",
+          "scrape_date": "2026-12-16T17:00:24.511323+00:00",
           "row_count": 46
         },
         "rows": [
@@ -11291,7 +11291,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/video/leaderboard/video-editing",
-          "scrape_date": "2026-12-16T03:42:31.328668+00:00",
+          "scrape_date": "2026-12-16T17:00:24.640761+00:00",
           "row_count": 15
         },
         "rows": [
@@ -11574,7 +11574,7 @@
         "meta": {
           "row_count": 801,
           "scored": 189,
-          "scrape_date": "2026-12-16T03:42:32.547894+00:00",
+          "scrape_date": "2026-12-16T17:00:24.996403+00:00",
           "estimates_note": "est_* follow AA Intelligence Index v4.3.2 weighted minutes-per-task (see docs/specs/est-time-task-fix.md); score_per_* ratios derive from them, not AA-measured values"
         },
         "rows": [
@@ -11677,14 +11677,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 46.6982704751241,
-            "score_per_minute": 1.5310908352499704,
+            "score_per_minute": 1.522107903361281,
             "price1mInputTokens": 0.8,
             "price1mOutputTokens": 3.1,
-            "outputSpeed": 81.2523037293595,
+            "outputSpeed": 80.7888432818192,
             "est_cost_per_task_usd": 1.7373,
-            "est_time_per_task_min": 30.5,
+            "est_time_per_task_min": 30.68,
             "score_per_cost": 26.8797965090221,
-            "score_per_sec": 0.025518180587499505
+            "score_per_sec": 0.025368465056021347
           },
           {
             "slug": "mercury-2",
@@ -11698,7 +11698,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.25,
             "price1mOutputTokens": 0.75,
-            "outputSpeed": 371.749052184503,
+            "outputSpeed": 355.955223572149,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -11716,7 +11716,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.4,
             "price1mOutputTokens": 4.8,
-            "outputSpeed": 95.5112754593565,
+            "outputSpeed": 93.9673908054565,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -11770,7 +11770,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.4,
             "price1mOutputTokens": 3.2,
-            "outputSpeed": 116.108051915784,
+            "outputSpeed": 113.985821159222,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -11875,14 +11875,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 30.8700572653482,
-            "score_per_minute": 8.820016361528058,
+            "score_per_minute": 8.769902632201193,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 146.472796207988,
+            "outputSpeed": 145.44350286003,
             "est_cost_per_task_usd": 0.7807,
-            "est_time_per_task_min": 3.5,
+            "est_time_per_task_min": 3.52,
             "score_per_cost": 39.54151052305393,
-            "score_per_sec": 0.14700027269213428
+            "score_per_sec": 0.1461650438700199
           },
           {
             "slug": "qwen2-5-coder-32b-instruct",
@@ -12145,14 +12145,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 13.7217935132339,
-            "score_per_minute": 0.9766401077034803,
+            "score_per_minute": 0.9857610282495618,
             "price1mInputTokens": 0.3,
             "price1mOutputTokens": 3.0,
-            "outputSpeed": 137.070052360969,
+            "outputSpeed": 138.318662166454,
             "est_cost_per_task_usd": 0.7642,
-            "est_time_per_task_min": 14.05,
+            "est_time_per_task_min": 13.92,
             "score_per_cost": 17.955762252334335,
-            "score_per_sec": 0.01627733512839134
+            "score_per_sec": 0.01642935047082603
           },
           {
             "slug": "gpt-5-6-sol-low",
@@ -12217,14 +12217,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 11.6563462044212,
-            "score_per_minute": 7.618526930994248,
+            "score_per_minute": 7.668648818698157,
             "price1mInputTokens": 0.3,
             "price1mOutputTokens": 2.5,
-            "outputSpeed": 330.787911700788,
+            "outputSpeed": 331.610465349797,
             "est_cost_per_task_usd": 0.6929,
-            "est_time_per_task_min": 1.53,
+            "est_time_per_task_min": 1.52,
             "score_per_cost": 16.822551889769375,
-            "score_per_sec": 0.12697544884990414
+            "score_per_sec": 0.1278108136449693
           },
           {
             "slug": "step-5-preview",
@@ -12307,14 +12307,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 44.0831506204565,
-            "score_per_minute": 15.687953957457829,
+            "score_per_minute": 15.522236133963558,
             "price1mInputTokens": 3.0,
             "price1mOutputTokens": 15.0,
-            "outputSpeed": 128.634273158781,
+            "outputSpeed": 127.709740866292,
             "est_cost_per_task_usd": 0.8819,
-            "est_time_per_task_min": 2.81,
+            "est_time_per_task_min": 2.84,
             "score_per_cost": 49.98656380593775,
-            "score_per_sec": 0.2614658992909638
+            "score_per_sec": 0.2587039355660593
           },
           {
             "slug": "claude-35-sonnet",
@@ -12364,7 +12364,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.25,
             "price1mOutputTokens": 0.97,
-            "outputSpeed": 73.5061530271764,
+            "outputSpeed": 74.1764729455254,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -12415,14 +12415,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 56.3220356596468,
-            "score_per_minute": 8.533641766613153,
+            "score_per_minute": 8.507860371547855,
             "price1mInputTokens": 8.0,
             "price1mOutputTokens": 40.0,
-            "outputSpeed": 108.875941739008,
+            "outputSpeed": 108.529299353133,
             "est_cost_per_task_usd": 3.8026,
-            "est_time_per_task_min": 6.6,
+            "est_time_per_task_min": 6.62,
             "score_per_cost": 14.81145417862694,
-            "score_per_sec": 0.14222736277688586
+            "score_per_sec": 0.14179767285913092
           },
           {
             "slug": "ernie-5-5-flash",
@@ -12433,14 +12433,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 31.2872256906399,
-            "score_per_minute": 2.6181778820619166,
+            "score_per_minute": 2.594297320948582,
             "price1mInputTokens": 0.28,
             "price1mOutputTokens": 1.13,
-            "outputSpeed": 192.342894021501,
+            "outputSpeed": 190.58589705797,
             "est_cost_per_task_usd": 1.1432,
-            "est_time_per_task_min": 11.95,
+            "est_time_per_task_min": 12.06,
             "score_per_cost": 27.368112045696204,
-            "score_per_sec": 0.04363629803436527
+            "score_per_sec": 0.04323828868247637
           },
           {
             "slug": "gpt-6-3-astra-low",
@@ -12451,14 +12451,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 43.2449427404596,
-            "score_per_minute": 47.00537254397782,
+            "score_per_minute": 46.499938430601716,
             "price1mInputTokens": 8.0,
             "price1mOutputTokens": 40.0,
-            "outputSpeed": 56.7025438286624,
+            "outputSpeed": 56.0174052279066,
             "est_cost_per_task_usd": 0.3854,
-            "est_time_per_task_min": 0.92,
+            "est_time_per_task_min": 0.93,
             "score_per_cost": 112.20794691349143,
-            "score_per_sec": 0.7834228757329638
+            "score_per_sec": 0.7749989738433619
           },
           {
             "slug": "gpt-6-1-terra-non-reasoning",
@@ -12469,14 +12469,14 @@
             "isReasoning": false,
             "isOpenWeights": false,
             "intelligenceIndex": 30.465393816852,
-            "score_per_minute": 12.137607098347411,
+            "score_per_minute": 11.900544459707811,
             "price1mInputTokens": 1.0,
             "price1mOutputTokens": 5.0,
-            "outputSpeed": 63.101166029883,
+            "outputSpeed": 61.8602131627755,
             "est_cost_per_task_usd": 0.2259,
-            "est_time_per_task_min": 2.51,
+            "est_time_per_task_min": 2.56,
             "score_per_cost": 134.86230109274902,
-            "score_per_sec": 0.20229345163912352
+            "score_per_sec": 0.1983424076617969
           },
           {
             "slug": "gemini-4-carbon-medium",
@@ -12487,14 +12487,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 58.3597925032889,
-            "score_per_minute": 2.820676293054079,
+            "score_per_minute": 2.7724366984935345,
             "price1mInputTokens": 4.0,
             "price1mOutputTokens": 20.0,
-            "outputSpeed": 82.9928613505784,
+            "outputSpeed": 81.5721907148595,
             "est_cost_per_task_usd": 6.5858,
-            "est_time_per_task_min": 20.69,
+            "est_time_per_task_min": 21.05,
             "score_per_cost": 8.861458365466444,
-            "score_per_sec": 0.04701127155090132
+            "score_per_sec": 0.046207278308225574
           },
           {
             "slug": "nova-2-0-pro-reasoning-medium",
@@ -12508,7 +12508,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 1.25,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 102.168793180181,
+            "outputSpeed": 102.03791602537,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -12523,14 +12523,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 12.5286749220451,
-            "score_per_minute": 0.9328871870472897,
+            "score_per_minute": 0.9484235368694246,
             "price1mInputTokens": 1.0,
             "price1mOutputTokens": 4.05,
-            "outputSpeed": 63.6178050046721,
+            "outputSpeed": 64.6840722823419,
             "est_cost_per_task_usd": 1.352,
-            "est_time_per_task_min": 13.43,
+            "est_time_per_task_min": 13.21,
             "score_per_cost": 9.266771392045191,
-            "score_per_sec": 0.015548119784121496
+            "score_per_sec": 0.015807058947823745
           },
           {
             "slug": "kimi-k2-6",
@@ -12616,7 +12616,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.6,
             "price1mOutputTokens": 3.6,
-            "outputSpeed": 48.2573985078934,
+            "outputSpeed": 47.9217518969124,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -12721,14 +12721,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 26.8287082454669,
-            "score_per_minute": 0.4988603243857735,
+            "score_per_minute": 0.4949033065018797,
             "price1mInputTokens": 0.14,
             "price1mOutputTokens": 0.28,
-            "outputSpeed": 40.8492830764998,
+            "outputSpeed": 40.5205320839172,
             "est_cost_per_task_usd": 0.1285,
-            "est_time_per_task_min": 53.78,
+            "est_time_per_task_min": 54.21,
             "score_per_cost": 208.7837217546062,
-            "score_per_sec": 0.00831433873976289
+            "score_per_sec": 0.008248388441697995
           },
           {
             "slug": "lfm-40b",
@@ -12778,7 +12778,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.15,
             "price1mOutputTokens": 0.6,
-            "outputSpeed": 134.048253423496,
+            "outputSpeed": 134.112329653191,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -12901,14 +12901,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 14.1589437644357,
-            "score_per_minute": 0.2886046425690114,
+            "score_per_minute": 0.3046244355515426,
             "price1mInputTokens": 0.3,
             "price1mOutputTokens": 1.2,
-            "outputSpeed": 105.809585731755,
+            "outputSpeed": 111.689791102202,
             "est_cost_per_task_usd": 1.3347,
-            "est_time_per_task_min": 49.06,
+            "est_time_per_task_min": 46.48,
             "score_per_cost": 10.608334280689068,
-            "score_per_sec": 0.004810077376150189
+            "score_per_sec": 0.005077073925859044
           },
           {
             "slug": "gpt-oss-20b-low",
@@ -12922,7 +12922,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.07,
             "price1mOutputTokens": 0.3,
-            "outputSpeed": 175.89266798068,
+            "outputSpeed": 178.550685399,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -12991,14 +12991,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 40.3986490634184,
-            "score_per_minute": 5.626552794347966,
+            "score_per_minute": 5.595380756706149,
             "price1mInputTokens": 1.0,
             "price1mOutputTokens": 2.7,
-            "outputSpeed": 123.47523577979,
+            "outputSpeed": 122.773805445736,
             "est_cost_per_task_usd": 1.4779,
-            "est_time_per_task_min": 7.18,
+            "est_time_per_task_min": 7.22,
             "score_per_cost": 27.335170893442314,
-            "score_per_sec": 0.09377587990579944
+            "score_per_sec": 0.09325634594510249
           },
           {
             "slug": "quasar-1-2-358b",
@@ -13009,14 +13009,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 23.0788933047591,
-            "score_per_minute": 1.2645968934114575,
+            "score_per_minute": 1.2563360536069188,
             "price1mInputTokens": 0.11,
             "price1mOutputTokens": 0.33,
-            "outputSpeed": 126.894670117574,
+            "outputSpeed": 126.069529917936,
             "est_cost_per_task_usd": 0.131,
-            "est_time_per_task_min": 18.25,
+            "est_time_per_task_min": 18.37,
             "score_per_cost": 176.17475805159617,
-            "score_per_sec": 0.021076614890190956
+            "score_per_sec": 0.020938934226781978
           },
           {
             "slug": "mai-code-2",
@@ -13081,14 +13081,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 27.742995221489,
-            "score_per_minute": 0.7777682988923185,
+            "score_per_minute": 0.7714959739012514,
             "price1mInputTokens": 0.15,
             "price1mOutputTokens": 0.5,
-            "outputSpeed": 62.7095036109812,
+            "outputSpeed": 62.2051726126374,
             "est_cost_per_task_usd": 0.5833,
-            "est_time_per_task_min": 35.67,
+            "est_time_per_task_min": 35.96,
             "score_per_cost": 47.56213821616492,
-            "score_per_sec": 0.01296280498153864
+            "score_per_sec": 0.012858266231687523
           },
           {
             "slug": "gpt-6-luna-xhigh",
@@ -13099,14 +13099,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 23.4508728089378,
-            "score_per_minute": 4.57132023566039,
+            "score_per_minute": 4.527195522960965,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.5,
-            "outputSpeed": 142.484134769964,
+            "outputSpeed": 141.309937844853,
             "est_cost_per_task_usd": 0.135,
-            "est_time_per_task_min": 5.13,
+            "est_time_per_task_min": 5.18,
             "score_per_cost": 173.7101689550948,
-            "score_per_sec": 0.07618867059433983
+            "score_per_sec": 0.07545325871601609
           },
           {
             "slug": "deepseek-v3-1-reasoning",
@@ -13135,14 +13135,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 22.9378512379603,
-            "score_per_minute": 1.0122617492480273,
+            "score_per_minute": 1.0051643837844126,
             "price1mInputTokens": 0.06,
             "price1mOutputTokens": 0.36,
-            "outputSpeed": 112.788482283926,
+            "outputSpeed": 111.998591324686,
             "est_cost_per_task_usd": 0.4118,
-            "est_time_per_task_min": 22.66,
+            "est_time_per_task_min": 22.82,
             "score_per_cost": 55.701435740554395,
-            "score_per_sec": 0.016871029154133788
+            "score_per_sec": 0.016752739729740212
           },
           {
             "slug": "llama-3-3-nemotron-super-49b-reasoning",
@@ -13207,14 +13207,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 64.0301395661311,
-            "score_per_minute": 5.256990112161831,
+            "score_per_minute": 5.214180746427614,
             "price1mInputTokens": 8.0,
             "price1mOutputTokens": 40.0,
-            "outputSpeed": 61.079957651614,
+            "outputSpeed": 60.5540432173774,
             "est_cost_per_task_usd": 6.1309,
-            "est_time_per_task_min": 12.18,
+            "est_time_per_task_min": 12.28,
             "score_per_cost": 10.443840148449837,
-            "score_per_sec": 0.08761650186936384
+            "score_per_sec": 0.08690301244046024
           },
           {
             "slug": "dbrx",
@@ -13315,14 +13315,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 3.37419757097988,
-            "score_per_minute": 1.7758934584104633,
+            "score_per_minute": 1.7573945682186876,
             "price1mInputTokens": 0.0,
             "price1mOutputTokens": 0.0,
-            "outputSpeed": 263.200671230912,
+            "outputSpeed": 260.472490832742,
             "est_cost_per_task_usd": 0.0,
-            "est_time_per_task_min": 1.9,
+            "est_time_per_task_min": 1.92,
             "score_per_cost": null,
-            "score_per_sec": 0.029598224306841052
+            "score_per_sec": 0.02928990947031146
           },
           {
             "slug": "sonar-reasoning-pro",
@@ -13459,14 +13459,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 29.9753255687531,
-            "score_per_minute": 4.826944536031095,
+            "score_per_minute": 4.811448726926661,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.5,
-            "outputSpeed": 236.469790883294,
+            "outputSpeed": 235.53970556749,
             "est_cost_per_task_usd": 0.6613,
-            "est_time_per_task_min": 6.21,
+            "est_time_per_task_min": 6.23,
             "score_per_cost": 45.32787776917148,
-            "score_per_sec": 0.08044907560051824
+            "score_per_sec": 0.08019081211544435
           },
           {
             "slug": "grok-4-7-low",
@@ -13477,14 +13477,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 31.132077602567,
-            "score_per_minute": 4.397186102057486,
+            "score_per_minute": 4.34199129742915,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 6.0,
-            "outputSpeed": 100.415352464371,
+            "outputSpeed": 99.1311738250918,
             "est_cost_per_task_usd": 3.7188,
-            "est_time_per_task_min": 7.08,
+            "est_time_per_task_min": 7.17,
             "score_per_cost": 8.37153856151635,
-            "score_per_sec": 0.07328643503429143
+            "score_per_sec": 0.07236652162381915
           },
           {
             "slug": "claude-opus-5-low",
@@ -13498,7 +13498,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 5.0,
             "price1mOutputTokens": 25.0,
-            "outputSpeed": 84.5888431005913,
+            "outputSpeed": 84.5352345390019,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -13516,7 +13516,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.17,
             "price1mOutputTokens": 0.25,
-            "outputSpeed": 127.482411293565,
+            "outputSpeed": 126.039551525637,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -13588,7 +13588,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.4,
             "price1mOutputTokens": 3.2,
-            "outputSpeed": 114.697037308407,
+            "outputSpeed": 114.703028648267,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -13660,7 +13660,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.05,
             "price1mOutputTokens": 0.2,
-            "outputSpeed": 179.627193178481,
+            "outputSpeed": 180.313552362978,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -13678,7 +13678,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 106.44582601373,
+            "outputSpeed": 105.043719373632,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -13747,14 +13747,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 29.9402883598371,
-            "score_per_minute": 0.6826331135393776,
+            "score_per_minute": 0.6731179937013737,
             "price1mInputTokens": 0.435,
             "price1mOutputTokens": 0.87,
-            "outputSpeed": 46.0025793065598,
+            "outputSpeed": 45.3633926053153,
             "est_cost_per_task_usd": 0.2572,
-            "est_time_per_task_min": 43.86,
+            "est_time_per_task_min": 44.48,
             "score_per_cost": 116.40858615799807,
-            "score_per_sec": 0.011377218558989627
+            "score_per_sec": 0.011218633228356228
           },
           {
             "slug": "gpt-6-3-astra-xhigh",
@@ -13765,14 +13765,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 62.1655488842943,
-            "score_per_minute": 11.261874797879404,
+            "score_per_minute": 11.140779369945216,
             "price1mInputTokens": 8.0,
             "price1mOutputTokens": 40.0,
-            "outputSpeed": 60.9273668632308,
+            "outputSpeed": 60.223645181803,
             "est_cost_per_task_usd": 2.7371,
-            "est_time_per_task_min": 5.52,
+            "est_time_per_task_min": 5.58,
             "score_per_cost": 22.71219498165734,
-            "score_per_sec": 0.18769791329799004
+            "score_per_sec": 0.18567965616575358
           },
           {
             "slug": "claude-opus-4-5-thinking",
@@ -13786,7 +13786,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 5.0,
             "price1mOutputTokens": 25.0,
-            "outputSpeed": 75.8676176852827,
+            "outputSpeed": 75.5192629909419,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -13819,14 +13819,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 41.4835446931087,
-            "score_per_minute": 6.391917518198566,
+            "score_per_minute": 6.3333656020013285,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 150.020669018815,
+            "outputSpeed": 148.741377992355,
             "est_cost_per_task_usd": 1.6361,
-            "est_time_per_task_min": 6.49,
+            "est_time_per_task_min": 6.55,
             "score_per_cost": 25.35514008502457,
-            "score_per_sec": 0.10653195863664276
+            "score_per_sec": 0.1055560933666888
           },
           {
             "slug": "qwen3-next-80b-a3b-instruct",
@@ -13840,7 +13840,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 1.1,
-            "outputSpeed": 131.016958033224,
+            "outputSpeed": 129.647063565077,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -13909,14 +13909,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 35.1761675080915,
-            "score_per_minute": 2.263588642734331,
+            "score_per_minute": 2.2193165620247006,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 6.0,
-            "outputSpeed": 95.5757442623564,
+            "outputSpeed": 93.7355168590433,
             "est_cost_per_task_usd": 9.391,
-            "est_time_per_task_min": 15.54,
+            "est_time_per_task_min": 15.85,
             "score_per_cost": 3.745731818559419,
-            "score_per_sec": 0.03772647737890552
+            "score_per_sec": 0.03698860936707834
           },
           {
             "slug": "minimax-m2-1",
@@ -13963,14 +13963,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 23.0772271237215,
-            "score_per_minute": 2.4240784793825108,
+            "score_per_minute": 2.4164635731645547,
             "price1mInputTokens": 0.7,
             "price1mOutputTokens": 2.1,
-            "outputSpeed": 98.642817012255,
+            "outputSpeed": 98.3481018218705,
             "est_cost_per_task_usd": 1.4121,
-            "est_time_per_task_min": 9.52,
+            "est_time_per_task_min": 9.55,
             "score_per_cost": 16.34248787176652,
-            "score_per_sec": 0.040401307989708514
+            "score_per_sec": 0.04027439288607591
           },
           {
             "slug": "gpt-6-2-sol-xhigh",
@@ -13981,14 +13981,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 55.6340966236337,
-            "score_per_minute": 9.350268340106505,
+            "score_per_minute": 9.226218345544561,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 68.106715086735,
+            "outputSpeed": 67.214130144498,
             "est_cost_per_task_usd": 0.648,
-            "est_time_per_task_min": 5.95,
+            "est_time_per_task_min": 6.03,
             "score_per_cost": 85.85508738215077,
-            "score_per_sec": 0.15583780566844174
+            "score_per_sec": 0.15377030575907602
           },
           {
             "slug": "grok-2-1212",
@@ -14053,14 +14053,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 5.5346663903388,
-            "score_per_minute": 1.6089146483543024,
+            "score_per_minute": 1.6042511276344347,
             "price1mInputTokens": 0.06,
             "price1mOutputTokens": 0.2,
-            "outputSpeed": 314.730527478093,
+            "outputSpeed": 314.2216187751065,
             "est_cost_per_task_usd": 0.2377,
-            "est_time_per_task_min": 3.44,
+            "est_time_per_task_min": 3.45,
             "score_per_cost": 23.28425069557762,
-            "score_per_sec": 0.026815244139238373
+            "score_per_sec": 0.026737518793907247
           },
           {
             "slug": "glm-5-4-low",
@@ -14071,14 +14071,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 31.0190071134168,
-            "score_per_minute": 3.815376028710553,
+            "score_per_minute": 3.737229772700819,
             "price1mInputTokens": 1.4,
             "price1mOutputTokens": 4.4,
-            "outputSpeed": 90.789150485847,
+            "outputSpeed": 88.9592090036176,
             "est_cost_per_task_usd": 2.7139,
-            "est_time_per_task_min": 8.13,
+            "est_time_per_task_min": 8.3,
             "score_per_cost": 11.429679469920336,
-            "score_per_sec": 0.06358960047850921
+            "score_per_sec": 0.062287162878346986
           },
           {
             "slug": "qwen3-4b-2507-instruct-reasoning",
@@ -14143,14 +14143,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 1.70629313092144,
-            "score_per_minute": 0.7936247120564838,
+            "score_per_minute": 0.7973332387483364,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.5,
-            "outputSpeed": 317.192509735733,
+            "outputSpeed": 318.138256052213,
             "est_cost_per_task_usd": 0.1237,
-            "est_time_per_task_min": 2.15,
+            "est_time_per_task_min": 2.14,
             "score_per_cost": 13.793800573334195,
-            "score_per_sec": 0.013227078534274728
+            "score_per_sec": 0.013288887312472273
           },
           {
             "slug": "gemini-4-neon-medium",
@@ -14161,14 +14161,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 54.91279955124,
-            "score_per_minute": 8.772012707865814,
+            "score_per_minute": 8.716317389085715,
             "price1mInputTokens": 3.0,
             "price1mOutputTokens": 15.0,
-            "outputSpeed": 133.186991254791,
+            "outputSpeed": 132.193663979146,
             "est_cost_per_task_usd": 1.9046,
-            "est_time_per_task_min": 6.26,
+            "est_time_per_task_min": 6.3,
             "score_per_cost": 28.83167045638979,
-            "score_per_sec": 0.1462002117977636
+            "score_per_sec": 0.1452719564847619
           },
           {
             "slug": "qwen3-1.7b-instruct",
@@ -14200,7 +14200,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.0,
             "price1mOutputTokens": 0.0,
-            "outputSpeed": 43.486647229743255,
+            "outputSpeed": 41.5005412951281,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -14236,7 +14236,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.08,
             "price1mOutputTokens": 0.32,
-            "outputSpeed": 20.2302941519061,
+            "outputSpeed": 20.2045555761929,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -14290,7 +14290,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.135,
             "price1mOutputTokens": 0.2,
-            "outputSpeed": 81.86942503037281,
+            "outputSpeed": 81.0239236198427,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -14398,7 +14398,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.06,
             "price1mOutputTokens": 0.23,
-            "outputSpeed": 152.539197285267,
+            "outputSpeed": 152.82781130144,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -14416,7 +14416,7 @@
             "score_per_minute": 1.682264219883984,
             "price1mInputTokens": 0.0,
             "price1mOutputTokens": 0.0,
-            "outputSpeed": 159.98871594153,
+            "outputSpeed": 159.891013002445,
             "est_cost_per_task_usd": 0.0,
             "est_time_per_task_min": 3.71,
             "score_per_cost": null,
@@ -14449,14 +14449,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 59.1249717392035,
-            "score_per_minute": 2.314994978042424,
+            "score_per_minute": 2.3095692085626367,
             "price1mInputTokens": 4.0,
             "price1mOutputTokens": 20.0,
-            "outputSpeed": 113.080416541281,
+            "outputSpeed": 112.855732273396,
             "est_cost_per_task_usd": 10.0364,
-            "est_time_per_task_min": 25.54,
+            "est_time_per_task_min": 25.6,
             "score_per_cost": 5.891053738312891,
-            "score_per_sec": 0.0385832496340404
+            "score_per_sec": 0.03849282014271061
           },
           {
             "slug": "exaone-4-0-32b",
@@ -14560,7 +14560,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.6,
             "price1mOutputTokens": 3.6,
-            "outputSpeed": 46.1004024228166,
+            "outputSpeed": 45.7373514507842,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -14704,7 +14704,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.035,
             "price1mOutputTokens": 0.14,
-            "outputSpeed": 225.17568355745,
+            "outputSpeed": 225.605956975781,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -14827,14 +14827,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 24.8815868992913,
-            "score_per_minute": 3.987433797963349,
+            "score_per_minute": 3.981053903886608,
             "price1mInputTokens": 1.25,
             "price1mOutputTokens": 4.25,
-            "outputSpeed": 177.569409886388,
+            "outputSpeed": 177.29607810539,
             "est_cost_per_task_usd": 1.7657,
-            "est_time_per_task_min": 6.24,
+            "est_time_per_task_min": 6.25,
             "score_per_cost": 14.091627626035736,
-            "score_per_sec": 0.06645722996605581
+            "score_per_sec": 0.06635089839811013
           },
           {
             "slug": "gpt-6-luna-medium",
@@ -14848,7 +14848,7 @@
             "score_per_minute": 7.441215975500646,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.5,
-            "outputSpeed": 133.446483709122,
+            "outputSpeed": 133.284040021523,
             "est_cost_per_task_usd": 0.0459,
             "est_time_per_task_min": 2.48,
             "score_per_cost": 402.0526278701874,
@@ -14884,7 +14884,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.05,
             "price1mOutputTokens": 0.22,
-            "outputSpeed": 168.824287035809,
+            "outputSpeed": 169.84967152776449,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -14917,14 +14917,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 40.5266079185604,
-            "score_per_minute": 4.4780782230453475,
+            "score_per_minute": 4.395510620234316,
             "price1mInputTokens": 4.0,
             "price1mOutputTokens": 20.0,
-            "outputSpeed": 125.074556059926,
+            "outputSpeed": 122.797506749182,
             "est_cost_per_task_usd": 4.5605,
-            "est_time_per_task_min": 9.05,
+            "est_time_per_task_min": 9.22,
             "score_per_cost": 8.886439626918188,
-            "score_per_sec": 0.0746346370507558
+            "score_per_sec": 0.07325851033723861
           },
           {
             "slug": "gpt-5-4-mini-medium",
@@ -15259,14 +15259,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 41.2743806255318,
-            "score_per_minute": 1.5545906073646627,
+            "score_per_minute": 1.5441219837460456,
             "price1mInputTokens": 0.8,
             "price1mOutputTokens": 3.1,
-            "outputSpeed": 77.8999991101152,
+            "outputSpeed": 77.3741896235869,
             "est_cost_per_task_usd": 1.432,
-            "est_time_per_task_min": 26.55,
+            "est_time_per_task_min": 26.73,
             "score_per_cost": 28.822891498276395,
-            "score_per_sec": 0.025909843456077712
+            "score_per_sec": 0.02573536639576743
           },
           {
             "slug": "gpt-6-3-astra-persistent",
@@ -15277,14 +15277,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 62.9643205480681,
-            "score_per_minute": 2.704652944504643,
+            "score_per_minute": 2.665720598986795,
             "price1mInputTokens": 8.0,
             "price1mOutputTokens": 40.0,
-            "outputSpeed": 59.7530887249389,
+            "outputSpeed": 58.8912075154912,
             "est_cost_per_task_usd": 18.534,
-            "est_time_per_task_min": 23.28,
+            "est_time_per_task_min": 23.62,
             "score_per_cost": 3.397233222621566,
-            "score_per_sec": 0.04507754907507738
+            "score_per_sec": 0.04442867664977992
           },
           {
             "slug": "mistral-small-4",
@@ -15298,7 +15298,7 @@
             "score_per_minute": 2.652569441978259,
             "price1mInputTokens": 0.15,
             "price1mOutputTokens": 0.6,
-            "outputSpeed": 147.725123429316,
+            "outputSpeed": 148.06940066589,
             "est_cost_per_task_usd": 0.0399,
             "est_time_per_task_min": 1.62,
             "score_per_cost": 107.69830817054586,
@@ -15367,14 +15367,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 22.8259662233738,
-            "score_per_minute": 0.8358098214344124,
+            "score_per_minute": 0.8303370761503748,
             "price1mInputTokens": 0.06,
             "price1mOutputTokens": 0.36,
-            "outputSpeed": 111.397883088285,
+            "outputSpeed": 110.670391880671,
             "est_cost_per_task_usd": 0.3864,
-            "est_time_per_task_min": 27.31,
+            "est_time_per_task_min": 27.49,
             "score_per_cost": 59.07341155117443,
-            "score_per_sec": 0.01393016369057354
+            "score_per_sec": 0.013838951269172914
           },
           {
             "slug": "claude-haiku-5-5-xhigh",
@@ -15385,14 +15385,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 34.5882708981578,
-            "score_per_minute": 3.6874489230445415,
+            "score_per_minute": 3.6717909658341616,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.5,
-            "outputSpeed": 241.879966722365,
+            "outputSpeed": 241.02224380924,
             "est_cost_per_task_usd": 1.0924,
-            "est_time_per_task_min": 9.38,
+            "est_time_per_task_min": 9.42,
             "score_per_cost": 31.662642711605457,
-            "score_per_sec": 0.061457482050742356
+            "score_per_sec": 0.061196516097236024
           },
           {
             "slug": "qwen-chat-72b",
@@ -15460,7 +15460,7 @@
             "score_per_minute": 8.994205570579519,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.5,
-            "outputSpeed": 227.02974359049,
+            "outputSpeed": 226.314346142954,
             "est_cost_per_task_usd": 0.1247,
             "est_time_per_task_min": 2.07,
             "score_per_cost": 149.30236993664477,
@@ -15604,7 +15604,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.075,
             "price1mOutputTokens": 0.2,
-            "outputSpeed": 44.2092540383529,
+            "outputSpeed": 43.168903843747,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -15637,14 +15637,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 34.752785007759,
-            "score_per_minute": 11.942537803353607,
+            "score_per_minute": 11.901638701287329,
             "price1mInputTokens": 4.0,
             "price1mOutputTokens": 20.0,
-            "outputSpeed": 109.22744445738,
+            "outputSpeed": 108.809637386289,
             "est_cost_per_task_usd": 0.9755,
-            "est_time_per_task_min": 2.91,
+            "est_time_per_task_min": 2.92,
             "score_per_cost": 35.62561251436084,
-            "score_per_sec": 0.19904229672256013
+            "score_per_sec": 0.1983606450214555
           },
           {
             "slug": "kimi-k2",
@@ -15748,7 +15748,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.042,
             "price1mOutputTokens": 0.17,
-            "outputSpeed": 252.003934010149,
+            "outputSpeed": 246.812720866937,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -15907,14 +15907,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 47.7050699299147,
-            "score_per_minute": 2.0145722098781547,
+            "score_per_minute": 2.0404221526909625,
             "price1mInputTokens": 4.0,
             "price1mOutputTokens": 20.0,
-            "outputSpeed": 70.6764989715424,
+            "outputSpeed": 71.5732309871629,
             "est_cost_per_task_usd": 8.6292,
-            "est_time_per_task_min": 23.68,
+            "est_time_per_task_min": 23.38,
             "score_per_cost": 5.52833054395711,
-            "score_per_sec": 0.03357620349796924
+            "score_per_sec": 0.034007035878182705
           },
           {
             "slug": "mistral-large-3",
@@ -16591,14 +16591,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 6.31022664307401,
-            "score_per_minute": 1.3397508796335478,
+            "score_per_minute": 1.345464103000855,
             "price1mInputTokens": 0.3,
             "price1mOutputTokens": 1.2,
-            "outputSpeed": 92.2275070870466,
+            "outputSpeed": 92.5687943618917,
             "est_cost_per_task_usd": 0.1494,
-            "est_time_per_task_min": 4.71,
+            "est_time_per_task_min": 4.69,
             "score_per_cost": 42.237126124993374,
-            "score_per_sec": 0.022329181327225795
+            "score_per_sec": 0.022424401716680916
           },
           {
             "slug": "gpt-5-6-luna-medium",
@@ -16645,14 +16645,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 64.7656159586463,
-            "score_per_minute": 1.5438764233288746,
+            "score_per_minute": 1.5416714105842966,
             "price1mInputTokens": 8.0,
             "price1mOutputTokens": 40.0,
-            "outputSpeed": 108.783430205853,
+            "outputSpeed": 108.62053403572,
             "est_cost_per_task_usd": 26.5386,
-            "est_time_per_task_min": 41.95,
+            "est_time_per_task_min": 42.01,
             "score_per_cost": 2.440430767208756,
-            "score_per_sec": 0.02573127372214791
+            "score_per_sec": 0.025694523509738276
           },
           {
             "slug": "grok-4-7",
@@ -16663,14 +16663,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 35.3663261006589,
-            "score_per_minute": 1.9969692885747543,
+            "score_per_minute": 1.9593532465739003,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 6.0,
-            "outputSpeed": 98.3456396841415,
+            "outputSpeed": 96.4970389560534,
             "est_cost_per_task_usd": 12.4254,
-            "est_time_per_task_min": 17.71,
+            "est_time_per_task_min": 18.05,
             "score_per_cost": 2.846292763263871,
-            "score_per_sec": 0.0332828214762459
+            "score_per_sec": 0.03265588744289834
           },
           {
             "slug": "qwen3-1.7b-instruct-reasoning",
@@ -16774,7 +16774,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 1.75,
             "price1mOutputTokens": 14.0,
-            "outputSpeed": 89.7809717900694,
+            "outputSpeed": 89.2050146285311,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -16846,7 +16846,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 1.19,
             "price1mOutputTokens": 3.74,
-            "outputSpeed": 92.63773846239665,
+            "outputSpeed": 94.809925180435,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -16897,14 +16897,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 11.7592726308177,
-            "score_per_minute": 2.4447552247022246,
+            "score_per_minute": 2.4396831184269083,
             "price1mInputTokens": 0.55,
             "price1mOutputTokens": 2.3,
-            "outputSpeed": 178.4801084675625,
+            "outputSpeed": 177.95653751137598,
             "est_cost_per_task_usd": 2.5044,
-            "est_time_per_task_min": 4.81,
+            "est_time_per_task_min": 4.82,
             "score_per_cost": 4.69544506900563,
-            "score_per_sec": 0.040745920411703745
+            "score_per_sec": 0.04066138530711514
           },
           {
             "slug": "gpt-5-4-pro",
@@ -16936,7 +16936,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.75,
             "price1mOutputTokens": 2.95,
-            "outputSpeed": 57.6501882713842,
+            "outputSpeed": 57.098342835059,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -17404,7 +17404,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.3,
             "price1mOutputTokens": 2.5,
-            "outputSpeed": 152.296917286272,
+            "outputSpeed": 153.323224222562,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -17473,14 +17473,14 @@
             "isReasoning": false,
             "isOpenWeights": false,
             "intelligenceIndex": 9.44244373619813,
-            "score_per_minute": 6.744602668712951,
+            "score_per_minute": 6.696768607232717,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.5,
-            "outputSpeed": 120.126729148904,
+            "outputSpeed": 119.076412173575,
             "est_cost_per_task_usd": 0.0985,
-            "est_time_per_task_min": 1.4,
+            "est_time_per_task_min": 1.41,
             "score_per_cost": 95.8623729563262,
-            "score_per_sec": 0.11241004447854917
+            "score_per_sec": 0.11161281012054529
           },
           {
             "slug": "minicpm5-2b",
@@ -17581,14 +17581,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 17.5023479440148,
-            "score_per_minute": 1.0128673578712268,
+            "score_per_minute": 0.9632552528351568,
             "price1mInputTokens": 0.5,
             "price1mOutputTokens": 3.0,
-            "outputSpeed": 85.2971494498085,
+            "outputSpeed": 81.1297347029046,
             "est_cost_per_task_usd": 2.5081,
-            "est_time_per_task_min": 17.28,
+            "est_time_per_task_min": 18.17,
             "score_per_cost": 6.978329390381085,
-            "score_per_sec": 0.01688112263118711
+            "score_per_sec": 0.016054254213919282
           },
           {
             "slug": "kimi-k3-1-pro",
@@ -17599,14 +17599,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 46.553633775429,
-            "score_per_minute": 1.2186815124457853,
+            "score_per_minute": 1.227356545621645,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 31.5208832619218,
+            "outputSpeed": 31.744104878863,
             "est_cost_per_task_usd": 3.6812,
-            "est_time_per_task_min": 38.2,
+            "est_time_per_task_min": 37.93,
             "score_per_cost": 12.646320160662013,
-            "score_per_sec": 0.02031135854076309
+            "score_per_sec": 0.020455942427027418
           },
           {
             "slug": "motif-2-12-7b",
@@ -17656,7 +17656,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.1,
-            "outputSpeed": 175.84536513985,
+            "outputSpeed": 173.913581508395,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -17707,14 +17707,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 17.6630199213872,
-            "score_per_minute": 12.181393049232552,
+            "score_per_minute": 12.097958850265206,
             "price1mInputTokens": 0.4,
             "price1mOutputTokens": 1.2,
-            "outputSpeed": 393.664369803543,
+            "outputSpeed": 390.02911671128,
             "est_cost_per_task_usd": 0.2844,
-            "est_time_per_task_min": 1.45,
+            "est_time_per_task_min": 1.46,
             "score_per_cost": 62.10625851401969,
-            "score_per_sec": 0.2030232174872092
+            "score_per_sec": 0.2016326475044201
           },
           {
             "slug": "qwen3-7-max",
@@ -17869,14 +17869,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 41.6475681310416,
-            "score_per_minute": 1.2950114468607465,
+            "score_per_minute": 1.2878035909412986,
             "price1mInputTokens": 0.8,
             "price1mOutputTokens": 3.1,
-            "outputSpeed": 75.3913064238108,
+            "outputSpeed": 74.9731132772273,
             "est_cost_per_task_usd": 1.8076,
-            "est_time_per_task_min": 32.16,
+            "est_time_per_task_min": 32.34,
             "score_per_cost": 23.04025676645364,
-            "score_per_sec": 0.021583524114345772
+            "score_per_sec": 0.02146339318235498
           },
           {
             "slug": "ling-3-0-flash-fin",
@@ -17959,14 +17959,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 3.97138310569178,
-            "score_per_minute": 0.2578820198501156,
+            "score_per_minute": 0.2614472090646333,
             "price1mInputTokens": 0.08,
             "price1mOutputTokens": 0.3,
-            "outputSpeed": 123.281473299006,
+            "outputSpeed": 124.969813133876,
             "est_cost_per_task_usd": 0.1512,
-            "est_time_per_task_min": 15.4,
+            "est_time_per_task_min": 15.19,
             "score_per_cost": 26.26576128103029,
-            "score_per_sec": 0.004298033664168593
+            "score_per_sec": 0.004357453484410556
           },
           {
             "slug": "deepseek-v4-pro-0424-non-reasoning",
@@ -18052,7 +18052,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.8,
-            "outputSpeed": 24.718791731043,
+            "outputSpeed": 24.5268046559832,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -18067,14 +18067,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 27.8552004938153,
-            "score_per_minute": 3.368222550642721,
+            "score_per_minute": 3.352009686379699,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.5,
-            "outputSpeed": 151.671347089165,
+            "outputSpeed": 151.016053795788,
             "est_cost_per_task_usd": 0.2038,
-            "est_time_per_task_min": 8.27,
+            "est_time_per_task_min": 8.31,
             "score_per_cost": 136.67909957711137,
-            "score_per_sec": 0.05613704251071201
+            "score_per_sec": 0.055866828106328315
           },
           {
             "slug": "glm-4-7",
@@ -18106,7 +18106,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.3,
             "price1mOutputTokens": 2.5,
-            "outputSpeed": 145.415279435325,
+            "outputSpeed": 146.380613960791,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -18124,7 +18124,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.5,
             "price1mOutputTokens": 1.5,
-            "outputSpeed": 84.1008372435003,
+            "outputSpeed": 84.1719015119333,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -18142,7 +18142,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.115,
             "price1mOutputTokens": 0.37,
-            "outputSpeed": 105.71862228882445,
+            "outputSpeed": 105.14472300471124,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -18178,7 +18178,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.2,
             "price1mOutputTokens": 0.2,
-            "outputSpeed": 82.7345639698458,
+            "outputSpeed": 83.109641332159,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -18304,7 +18304,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.135,
             "price1mOutputTokens": 0.15,
-            "outputSpeed": 123.003212856845,
+            "outputSpeed": 123.380657407297,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -18427,14 +18427,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 61.0519718589323,
-            "score_per_minute": 15.898951004930286,
+            "score_per_minute": 15.654351758700589,
             "price1mInputTokens": 8.0,
             "price1mOutputTokens": 40.0,
-            "outputSpeed": 60.6769150925196,
+            "outputSpeed": 59.7568251882808,
             "est_cost_per_task_usd": 1.951,
-            "est_time_per_task_min": 3.84,
+            "est_time_per_task_min": 3.9,
             "score_per_cost": 31.29265600150297,
-            "score_per_sec": 0.2649825167488381
+            "score_per_sec": 0.2609058626450098
           },
           {
             "slug": "command-r-plus-04-2024",
@@ -18499,14 +18499,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 32.6594496648168,
-            "score_per_minute": 1.089011325935872,
+            "score_per_minute": 1.0825140757314151,
             "price1mInputTokens": 0.075,
             "price1mOutputTokens": 0.22,
-            "outputSpeed": 104.83669705153,
+            "outputSpeed": 104.227719010516,
             "est_cost_per_task_usd": 0.7627,
-            "est_time_per_task_min": 29.99,
+            "est_time_per_task_min": 30.17,
             "score_per_cost": 42.82083344016887,
-            "score_per_sec": 0.018150188765597867
+            "score_per_sec": 0.018041901262190255
           },
           {
             "slug": "mercury-2-5",
@@ -18520,7 +18520,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.2,
             "price1mOutputTokens": 0.75,
-            "outputSpeed": 354.291048518012,
+            "outputSpeed": 358.758938612485,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -18535,14 +18535,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 62.2167392403357,
-            "score_per_minute": 2.5006727990488624,
+            "score_per_minute": 2.4956574103624427,
             "price1mInputTokens": 8.0,
             "price1mOutputTokens": 40.0,
-            "outputSpeed": 108.483290958687,
+            "outputSpeed": 108.276130184444,
             "est_cost_per_task_usd": 14.8286,
-            "est_time_per_task_min": 24.88,
+            "est_time_per_task_min": 24.93,
             "score_per_cost": 4.195725775888196,
-            "score_per_sec": 0.04167787998414771
+            "score_per_sec": 0.04159429017270738
           },
           {
             "slug": "gpt-4-turbo",
@@ -18556,7 +18556,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 10.0,
             "price1mOutputTokens": 30.0,
-            "outputSpeed": 112.418977284408,
+            "outputSpeed": 109.681207745838,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -18574,7 +18574,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.3,
             "price1mOutputTokens": 2.5,
-            "outputSpeed": 130.219084035605,
+            "outputSpeed": 128.586622007168,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -18592,7 +18592,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.055,
             "price1mOutputTokens": 0.22,
-            "outputSpeed": 191.8325818902165,
+            "outputSpeed": 189.7684633761005,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -18610,7 +18610,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.44,
             "price1mOutputTokens": 1.32,
-            "outputSpeed": 214.786707901144,
+            "outputSpeed": 213.599617576357,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -18643,14 +18643,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 40.76129367865,
-            "score_per_minute": 4.043779134786706,
+            "score_per_minute": 4.067993381102794,
             "price1mInputTokens": 0.07,
             "price1mOutputTokens": 0.35,
-            "outputSpeed": 158.623754369348,
+            "outputSpeed": 159.537930971192,
             "est_cost_per_task_usd": 0.0773,
-            "est_time_per_task_min": 10.08,
+            "est_time_per_task_min": 10.02,
             "score_per_cost": 527.3129841998707,
-            "score_per_sec": 0.06739631891311178
+            "score_per_sec": 0.06779988968504658
           },
           {
             "slug": "minicpm5-1b",
@@ -18772,7 +18772,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 6.0,
-            "outputSpeed": 128.361135477365,
+            "outputSpeed": 127.867100819543,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -18895,14 +18895,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 61.5497642907825,
-            "score_per_minute": 2.980618125461622,
+            "score_per_minute": 2.9605466229332613,
             "price1mInputTokens": 3.0,
             "price1mOutputTokens": 15.0,
-            "outputSpeed": 114.3000131847,
+            "outputSpeed": 113.52285137133,
             "est_cost_per_task_usd": 6.4448,
-            "est_time_per_task_min": 20.65,
+            "est_time_per_task_min": 20.79,
             "score_per_cost": 9.55029858037216,
-            "score_per_sec": 0.0496769687576937
+            "score_per_sec": 0.04934244371555436
           },
           {
             "slug": "gemini-3-flash-reasoning",
@@ -18931,14 +18931,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 36.5350486385192,
-            "score_per_minute": 2.4652529445694467,
+            "score_per_minute": 2.455312408502634,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.5,
-            "outputSpeed": 254.136893145304,
+            "outputSpeed": 253.087660826874,
             "est_cost_per_task_usd": 1.8652,
-            "est_time_per_task_min": 14.82,
+            "est_time_per_task_min": 14.88,
             "score_per_cost": 19.587737850374864,
-            "score_per_sec": 0.04108754907615744
+            "score_per_sec": 0.040921873475043904
           },
           {
             "slug": "gpt-6-luna-high",
@@ -18949,14 +18949,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 21.4795221369633,
-            "score_per_minute": 5.479469932898801,
+            "score_per_minute": 5.424121751758409,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.5,
-            "outputSpeed": 139.796101198205,
+            "outputSpeed": 138.348360628813,
             "est_cost_per_task_usd": 0.0845,
-            "est_time_per_task_min": 3.92,
+            "est_time_per_task_min": 3.96,
             "score_per_cost": 254.1955282480864,
-            "score_per_sec": 0.09132449888164669
+            "score_per_sec": 0.09040202919597348
           },
           {
             "slug": "nemotron-3-5-bolt-74b-a9b",
@@ -19042,7 +19042,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.0,
             "price1mOutputTokens": 0.0,
-            "outputSpeed": 201.319195586512,
+            "outputSpeed": 199.288137532103,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -19096,7 +19096,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.2,
             "price1mOutputTokens": 0.7,
-            "outputSpeed": 810.167727410158,
+            "outputSpeed": 793.909188900623,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -19129,14 +19129,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 40.6424255197576,
-            "score_per_minute": 2.7240231581606973,
+            "score_per_minute": 2.6933350245034857,
             "price1mInputTokens": 0.3,
             "price1mOutputTokens": 1.2,
-            "outputSpeed": 232.293646407924,
+            "outputSpeed": 229.591528081031,
             "est_cost_per_task_usd": 0.8575,
-            "est_time_per_task_min": 14.92,
+            "est_time_per_task_min": 15.09,
             "score_per_cost": 47.39641460030041,
-            "score_per_sec": 0.04540038596934495
+            "score_per_sec": 0.0448889170750581
           },
           {
             "slug": "llama-3-2-instruct-1b",
@@ -19168,7 +19168,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.0,
             "price1mOutputTokens": 0.0,
-            "outputSpeed": 127.712830535592,
+            "outputSpeed": 127.747324224505,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -19276,7 +19276,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 1.0,
             "price1mOutputTokens": 3.0,
-            "outputSpeed": 35.6324566032248,
+            "outputSpeed": 35.880413671977,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -19309,14 +19309,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 52.4252053351351,
-            "score_per_minute": 15.556440752265607,
+            "score_per_minute": 15.284316424237637,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 67.4203664133988,
+            "outputSpeed": 66.4038250229974,
             "est_cost_per_task_usd": 0.4061,
-            "est_time_per_task_min": 3.37,
+            "est_time_per_task_min": 3.43,
             "score_per_cost": 129.0943248833664,
-            "score_per_sec": 0.2592740125377601
+            "score_per_sec": 0.2547386070706273
           },
           {
             "slug": "granite-4-1-8b",
@@ -19345,14 +19345,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 23.0632981493003,
-            "score_per_minute": 1.3362281662398783,
+            "score_per_minute": 1.3186562692567354,
             "price1mInputTokens": 1.32,
             "price1mOutputTokens": 3.96,
-            "outputSpeed": 95.3634803055416,
+            "outputSpeed": 94.0925109102875,
             "est_cost_per_task_usd": 1.7691,
-            "est_time_per_task_min": 17.26,
+            "est_time_per_task_min": 17.49,
             "score_per_cost": 13.036740800011476,
-            "score_per_sec": 0.022270469437331304
+            "score_per_sec": 0.021977604487612257
           },
           {
             "slug": "claude-instant",
@@ -19579,14 +19579,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 26.8936694361562,
-            "score_per_minute": 20.84780576446217,
+            "score_per_minute": 20.68743802781246,
             "price1mInputTokens": 1.5,
             "price1mOutputTokens": 7.5,
-            "outputSpeed": 182.301024414366,
+            "outputSpeed": 180.744440177988,
             "est_cost_per_task_usd": 0.3674,
-            "est_time_per_task_min": 1.29,
+            "est_time_per_task_min": 1.3,
             "score_per_cost": 73.19997124702286,
-            "score_per_sec": 0.3474634294077028
+            "score_per_sec": 0.34479063379687436
           },
           {
             "slug": "apertus-8b-instruct",
@@ -19741,14 +19741,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 57.2415063948594,
-            "score_per_minute": 25.784462340026753,
+            "score_per_minute": 25.32810017471655,
             "price1mInputTokens": 8.0,
             "price1mOutputTokens": 40.0,
-            "outputSpeed": 59.474117391896,
+            "outputSpeed": 58.4948989392232,
             "est_cost_per_task_usd": 1.0136,
-            "est_time_per_task_min": 2.22,
+            "est_time_per_task_min": 2.26,
             "score_per_cost": 56.47346724039009,
-            "score_per_sec": 0.4297410390004459
+            "score_per_sec": 0.4221350029119425
           },
           {
             "slug": "gpt-4o-2024-08-06",
@@ -19762,7 +19762,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 2.5,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 125.141980220519,
+            "outputSpeed": 118.396718572201,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -19852,7 +19852,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.95,
             "price1mOutputTokens": 4.0,
-            "outputSpeed": 88.9264805937876,
+            "outputSpeed": 87.9265913577629,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -19867,14 +19867,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 10.8546812447609,
-            "score_per_minute": 0.8052434157834496,
+            "score_per_minute": 0.8088436098927646,
             "price1mInputTokens": 0.0,
             "price1mOutputTokens": 0.0,
-            "outputSpeed": 103.380294392887,
+            "outputSpeed": 103.874041862045,
             "est_cost_per_task_usd": 0.0,
-            "est_time_per_task_min": 13.48,
+            "est_time_per_task_min": 13.42,
             "score_per_cost": null,
-            "score_per_sec": 0.013420723596390826
+            "score_per_sec": 0.013480726831546075
           },
           {
             "slug": "gemini-1-0-pro",
@@ -19906,7 +19906,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 6.0,
-            "outputSpeed": 43.0588418237975,
+            "outputSpeed": 42.9667785793842,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -20029,14 +20029,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 60.1267489305361,
-            "score_per_minute": 2.301942914645333,
+            "score_per_minute": 2.2993020623531972,
             "price1mInputTokens": 4.0,
             "price1mOutputTokens": 20.0,
-            "outputSpeed": 78.3426254180286,
+            "outputSpeed": 78.2359094149167,
             "est_cost_per_task_usd": 7.7555,
-            "est_time_per_task_min": 26.12,
+            "est_time_per_task_min": 26.15,
             "score_per_cost": 7.7527882058585655,
-            "score_per_sec": 0.03836571524408888
+            "score_per_sec": 0.03832170103921995
           },
           {
             "slug": "grok-4-3-non-reasoning",
@@ -20086,7 +20086,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 3.0,
             "price1mOutputTokens": 15.0,
-            "outputSpeed": 108.560307898536,
+            "outputSpeed": 106.498353792512,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -20140,7 +20140,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.25,
             "price1mOutputTokens": 1.0,
-            "outputSpeed": 131.221805048024,
+            "outputSpeed": 130.810081759473,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -20302,7 +20302,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.15,
             "price1mOutputTokens": 0.15,
-            "outputSpeed": 103.286533804498,
+            "outputSpeed": 103.446584722458,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -20317,14 +20317,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 49.8735277282191,
-            "score_per_minute": 3.554777457463942,
+            "score_per_minute": 3.53712962611483,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 145.15626790803,
+            "outputSpeed": 144.434423163393,
             "est_cost_per_task_usd": 4.092,
-            "est_time_per_task_min": 14.03,
+            "est_time_per_task_min": 14.1,
             "score_per_cost": 12.188056629574561,
-            "score_per_sec": 0.059246290957732366
+            "score_per_sec": 0.05895216043524717
           },
           {
             "slug": "llama-3-3-instruct-70b",
@@ -20338,7 +20338,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.71,
             "price1mOutputTokens": 0.71,
-            "outputSpeed": 75.7641488313415,
+            "outputSpeed": 75.1865288295712,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -20443,14 +20443,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 28.4739925645252,
-            "score_per_minute": 1.0464532364764867,
+            "score_per_minute": 1.0414774164054572,
             "price1mInputTokens": 0.15,
             "price1mOutputTokens": 0.47,
-            "outputSpeed": 90.601596299812,
+            "outputSpeed": 90.1671954799931,
             "est_cost_per_task_usd": 0.5716,
-            "est_time_per_task_min": 27.21,
+            "est_time_per_task_min": 27.34,
             "score_per_cost": 49.814542625131566,
-            "score_per_sec": 0.01744088727460811
+            "score_per_sec": 0.017357956940090954
           },
           {
             "slug": "claude-fable-5-1-xhigh",
@@ -20479,14 +20479,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 59.8209643895434,
-            "score_per_minute": 5.13044291505518,
+            "score_per_minute": 5.117276680029375,
             "price1mInputTokens": 3.0,
             "price1mOutputTokens": 15.0,
-            "outputSpeed": 128.905482076326,
+            "outputSpeed": 128.562333389017,
             "est_cost_per_task_usd": 3.7427,
-            "est_time_per_task_min": 11.66,
+            "est_time_per_task_min": 11.69,
             "score_per_cost": 15.983371467000667,
-            "score_per_sec": 0.08550738191758633
+            "score_per_sec": 0.08528794466715627
           },
           {
             "slug": "gpt-5-6-terra-non-reasoning",
@@ -20626,7 +20626,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 12.0,
-            "outputSpeed": 86.9472341144956,
+            "outputSpeed": 85.0407638276065,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -20716,7 +20716,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.075,
             "price1mOutputTokens": 0.3,
-            "outputSpeed": 6.38625449368166,
+            "outputSpeed": 6.35799514595779,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -20767,14 +20767,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 57.2576209885477,
-            "score_per_minute": 5.830714968283879,
+            "score_per_minute": 5.777761956462936,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 68.5137640885234,
+            "outputSpeed": 67.8674879671155,
             "est_cost_per_task_usd": 1.0144,
-            "est_time_per_task_min": 9.82,
+            "est_time_per_task_min": 9.91,
             "score_per_cost": 56.44481564328441,
-            "score_per_sec": 0.09717858280473132
+            "score_per_sec": 0.0962960326077156
           },
           {
             "slug": "nova-2-0-pro",
@@ -20788,7 +20788,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 1.25,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 113.998640147124,
+            "outputSpeed": 112.608176279049,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -20839,14 +20839,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 46.3468797067114,
-            "score_per_minute": 10.533381751525317,
+            "score_per_minute": 10.097359413226885,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 51.1619396962472,
+            "outputSpeed": 49.0937294224037,
             "est_cost_per_task_usd": 0.3801,
-            "est_time_per_task_min": 4.4,
+            "est_time_per_task_min": 4.59,
             "score_per_cost": 121.93338517945645,
-            "score_per_sec": 0.17555636252542195
+            "score_per_sec": 0.16828932355378143
           },
           {
             "slug": "motif-0714",
@@ -20983,14 +20983,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 7.43033851624488,
-            "score_per_minute": 2.300414401314204,
+            "score_per_minute": 2.244815261705402,
             "price1mInputTokens": 1.0,
             "price1mOutputTokens": 5.0,
-            "outputSpeed": 130.504975735274,
+            "outputSpeed": 127.319340987417,
             "est_cost_per_task_usd": 0.5318,
-            "est_time_per_task_min": 3.23,
+            "est_time_per_task_min": 3.31,
             "score_per_cost": 13.972054374285218,
-            "score_per_sec": 0.0383402400219034
+            "score_per_sec": 0.03741358769509003
           },
           {
             "slug": "granite-4-0-h-350m",
@@ -21037,14 +21037,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 24.3039032635036,
-            "score_per_minute": 4.517454138197695,
+            "score_per_minute": 4.459431791468551,
             "price1mInputTokens": 0.07,
             "price1mOutputTokens": 0.281,
-            "outputSpeed": 128.412741895255,
+            "outputSpeed": 126.949763155023,
             "est_cost_per_task_usd": 0.0562,
-            "est_time_per_task_min": 5.38,
+            "est_time_per_task_min": 5.45,
             "score_per_cost": 432.45379472426333,
-            "score_per_sec": 0.07529090230329491
+            "score_per_sec": 0.07432386319114251
           },
           {
             "slug": "apriel-v1-6-15b-thinker",
@@ -21091,14 +21091,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 40.552508943285,
-            "score_per_minute": 26.33279801512013,
+            "score_per_minute": 25.995198040567306,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 64.7275597593273,
+            "outputSpeed": 63.7286320469765,
             "est_cost_per_task_usd": 0.1836,
-            "est_time_per_task_min": 1.54,
+            "est_time_per_task_min": 1.56,
             "score_per_cost": 220.87423171723853,
-            "score_per_sec": 0.43887996691866876
+            "score_per_sec": 0.4332533006761217
           },
           {
             "slug": "gemma-3n-e4b",
@@ -21166,7 +21166,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.4,
             "price1mOutputTokens": 1.6,
-            "outputSpeed": 57.2748948281331,
+            "outputSpeed": 57.0705913113809,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -21256,7 +21256,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.2,
             "price1mOutputTokens": 1.2,
-            "outputSpeed": 113.883233844174,
+            "outputSpeed": 111.71053881166,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -21292,7 +21292,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.2,
             "price1mOutputTokens": 0.6,
-            "outputSpeed": 125.456179112052,
+            "outputSpeed": 125.331349960608,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -21436,7 +21436,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.185,
             "price1mOutputTokens": 0.6799999999999999,
-            "outputSpeed": 86.93271174519185,
+            "outputSpeed": 86.4689008224603,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -21454,7 +21454,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.06,
             "price1mOutputTokens": 0.25,
-            "outputSpeed": 56.5253815802366,
+            "outputSpeed": 54.7182245956083,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -21523,14 +21523,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 24.6013254343023,
-            "score_per_minute": 6.3242481836252695,
+            "score_per_minute": 6.308032162641616,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.5,
-            "outputSpeed": 228.288654734225,
+            "outputSpeed": 227.844332519596,
             "est_cost_per_task_usd": 0.3443,
-            "est_time_per_task_min": 3.89,
+            "est_time_per_task_min": 3.9,
             "score_per_cost": 71.45316710514754,
-            "score_per_sec": 0.1054041363937545
+            "score_per_sec": 0.10513386937736026
           },
           {
             "slug": "molmo-7b-d",
@@ -21649,14 +21649,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 51.3907865344692,
-            "score_per_minute": 3.260836709039924,
+            "score_per_minute": 3.186037602880918,
             "price1mInputTokens": 1.0,
             "price1mOutputTokens": 5.0,
-            "outputSpeed": 63.3310194468095,
+            "outputSpeed": 61.8936818535593,
             "est_cost_per_task_usd": 0.9611,
-            "est_time_per_task_min": 15.76,
+            "est_time_per_task_min": 16.13,
             "score_per_cost": 53.47080068095849,
-            "score_per_sec": 0.05434727848399873
+            "score_per_sec": 0.053100626714681964
           },
           {
             "slug": "qwen3-8-max",
@@ -21703,14 +21703,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 54.7282014953324,
-            "score_per_minute": 1.7140056841632445,
+            "score_per_minute": 1.7129327541575086,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 148.974387720966,
+            "outputSpeed": 148.855636318083,
             "est_cost_per_task_usd": 10.0206,
-            "est_time_per_task_min": 31.93,
+            "est_time_per_task_min": 31.95,
             "score_per_cost": 5.461569316740754,
-            "score_per_sec": 0.028566761402720745
+            "score_per_sec": 0.028548879235958478
           },
           {
             "slug": "llama-3-1-nemotron-nano-4b-reasoning",
@@ -21919,14 +21919,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 54.1701063997873,
-            "score_per_minute": 2.9698523245497426,
+            "score_per_minute": 2.892157309118382,
             "price1mInputTokens": 4.0,
             "price1mOutputTokens": 20.0,
-            "outputSpeed": 78.729189471063,
+            "outputSpeed": 76.6696435955472,
             "est_cost_per_task_usd": 7.1866,
-            "est_time_per_task_min": 18.24,
+            "est_time_per_task_min": 18.73,
             "score_per_cost": 7.5376543010307095,
-            "score_per_sec": 0.04949753874249571
+            "score_per_sec": 0.048202621818639706
           },
           {
             "slug": "minimax-m4-high",
@@ -21937,14 +21937,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 40.2338552765444,
-            "score_per_minute": 1.4901427880201632,
+            "score_per_minute": 1.4884889114518831,
             "price1mInputTokens": 0.8,
             "price1mOutputTokens": 3.1,
-            "outputSpeed": 81.8099491564736,
+            "outputSpeed": 81.7089096986533,
             "est_cost_per_task_usd": 1.5688,
-            "est_time_per_task_min": 27.0,
+            "est_time_per_task_min": 27.03,
             "score_per_cost": 25.646261650015557,
-            "score_per_sec": 0.024835713133669383
+            "score_per_sec": 0.02480814852419805
           },
           {
             "slug": "gpt-4o-chatgpt",
@@ -22012,7 +22012,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.475,
             "price1mOutputTokens": 0.495,
-            "outputSpeed": 31.7264069815058,
+            "outputSpeed": 32.15376236871365,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -22156,7 +22156,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.25,
             "price1mOutputTokens": 0.97,
-            "outputSpeed": 86.6233994117041,
+            "outputSpeed": 86.1517480362566,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -22243,14 +22243,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 11.0316478809701,
-            "score_per_minute": 1.6081119360014722,
+            "score_per_minute": 1.5872874648877842,
             "price1mInputTokens": 1.0,
             "price1mOutputTokens": 4.05,
-            "outputSpeed": 57.9463204662901,
+            "outputSpeed": 57.2291684891172,
             "est_cost_per_task_usd": 0.617,
-            "est_time_per_task_min": 6.86,
+            "est_time_per_task_min": 6.95,
             "score_per_cost": 17.87949413447342,
-            "score_per_sec": 0.026801865600024538
+            "score_per_sec": 0.02645479108146307
           },
           {
             "slug": "k2-horizon-375b-a23b",
@@ -22261,14 +22261,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 17.7898262037058,
-            "score_per_minute": 3.3820962364459697,
+            "score_per_minute": 3.356570981831283,
             "price1mInputTokens": 0.0,
             "price1mOutputTokens": 0.0,
-            "outputSpeed": 203.171378486951,
+            "outputSpeed": 201.776523568922,
             "est_cost_per_task_usd": 0.0,
-            "est_time_per_task_min": 5.26,
+            "est_time_per_task_min": 5.3,
             "score_per_cost": null,
-            "score_per_sec": 0.05636827060743283
+            "score_per_sec": 0.05594284969718805
           },
           {
             "slug": "claude-sonnet-5-5-low",
@@ -22279,14 +22279,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 25.599199499284,
-            "score_per_minute": 10.322257862614517,
+            "score_per_minute": 10.280803011760643,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 140.389521657941,
+            "outputSpeed": 139.38412325524,
             "est_cost_per_task_usd": 0.5113,
-            "est_time_per_task_min": 2.48,
+            "est_time_per_task_min": 2.49,
             "score_per_cost": 50.066887344580486,
-            "score_per_sec": 0.17203763104357525
+            "score_per_sec": 0.17134671686267738
           },
           {
             "slug": "gemini-3-1-pro-preview",
@@ -22300,7 +22300,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 12.0,
-            "outputSpeed": 125.466231229899,
+            "outputSpeed": 124.995388739605,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -22480,7 +22480,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.15,
             "price1mOutputTokens": 0.6,
-            "outputSpeed": 132.4408337371566,
+            "outputSpeed": 136.4726969673941,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -22498,7 +22498,7 @@
             "score_per_minute": 22.479321217127023,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.5,
-            "outputSpeed": 128.326853509351,
+            "outputSpeed": 127.20742489095,
             "est_cost_per_task_usd": 0.0056,
             "est_time_per_task_min": 0.43,
             "score_per_cost": 1726.0907363151107,
@@ -22639,14 +22639,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 28.7447492550503,
-            "score_per_minute": 3.6570927805407507,
+            "score_per_minute": 3.680505666459706,
             "price1mInputTokens": 0.3,
             "price1mOutputTokens": 1.2,
-            "outputSpeed": 234.271826757226,
+            "outputSpeed": 235.593026766925,
             "est_cost_per_task_usd": 0.4562,
-            "est_time_per_task_min": 7.86,
+            "est_time_per_task_min": 7.81,
             "score_per_cost": 63.009095254384704,
-            "score_per_sec": 0.06095154634234584
+            "score_per_sec": 0.06134176110766176
           },
           {
             "slug": "diffusiongemma-26b-a4b",
@@ -22678,7 +22678,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 5.0,
             "price1mOutputTokens": 30.0,
-            "outputSpeed": 150.170599478905,
+            "outputSpeed": 148.549832173731,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -22711,14 +22711,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 38.1147026172924,
-            "score_per_minute": 12.9641845637049,
+            "score_per_minute": 12.662691899432692,
             "price1mInputTokens": 1.0,
             "price1mOutputTokens": 5.0,
-            "outputSpeed": 61.6080342995656,
+            "outputSpeed": 60.3175782930274,
             "est_cost_per_task_usd": 0.1688,
-            "est_time_per_task_min": 2.94,
+            "est_time_per_task_min": 3.01,
             "score_per_cost": 225.79800128727726,
-            "score_per_sec": 0.21606974272841498
+            "score_per_sec": 0.21104486499054487
           },
           {
             "slug": "llama-3-3-nemotron-super-49b",
@@ -22765,14 +22765,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 24.4525809356459,
-            "score_per_minute": 1.9269173314141768,
+            "score_per_minute": 1.910357885597336,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.4,
-            "outputSpeed": 255.528274128316,
+            "outputSpeed": 253.442993179483,
             "est_cost_per_task_usd": 1.0163,
-            "est_time_per_task_min": 12.69,
+            "est_time_per_task_min": 12.8,
             "score_per_cost": 24.06039647313382,
-            "score_per_sec": 0.03211528885690294
+            "score_per_sec": 0.031839298093288934
           },
           {
             "slug": "gemini-2-0-pro-experimental-02-05",
@@ -22873,14 +22873,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 5.99389916662478,
-            "score_per_minute": 1.081931257513498,
+            "score_per_minute": 1.0780394184576942,
             "price1mInputTokens": 0.08,
             "price1mOutputTokens": 0.2,
-            "outputSpeed": 293.681674189745,
+            "outputSpeed": 292.757501084457,
             "est_cost_per_task_usd": 0.1732,
-            "est_time_per_task_min": 5.54,
+            "est_time_per_task_min": 5.56,
             "score_per_cost": 34.60680812139018,
-            "score_per_sec": 0.01803218762522497
+            "score_per_sec": 0.017967323640961572
           },
           {
             "slug": "gpt-5-5-low",
@@ -22999,14 +22999,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 29.4169280792131,
-            "score_per_minute": 23.723329096139597,
+            "score_per_minute": 23.346768316835792,
             "price1mInputTokens": 1.0,
             "price1mOutputTokens": 5.0,
-            "outputSpeed": 59.2885983037815,
+            "outputSpeed": 58.5559510148657,
             "est_cost_per_task_usd": 0.0713,
-            "est_time_per_task_min": 1.24,
+            "est_time_per_task_min": 1.26,
             "score_per_cost": 412.57963645460165,
-            "score_per_sec": 0.39538881826899325
+            "score_per_sec": 0.3891128052805966
           },
           {
             "slug": "gpt-oss-120b-low",
@@ -23020,7 +23020,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.125,
             "price1mOutputTokens": 0.595,
-            "outputSpeed": 216.821706411527,
+            "outputSpeed": 215.735348193855,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -23182,7 +23182,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.0,
             "price1mOutputTokens": 0.0,
-            "outputSpeed": 35.5420580349594,
+            "outputSpeed": 35.5412050663221,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -23233,14 +23233,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 54.8393607736891,
-            "score_per_minute": 11.16891258119941,
+            "score_per_minute": 11.034076614424366,
             "price1mInputTokens": 2.0,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 68.439767388105,
+            "outputSpeed": 67.5662893884869,
             "est_cost_per_task_usd": 0.5636,
-            "est_time_per_task_min": 4.91,
+            "est_time_per_task_min": 4.97,
             "score_per_cost": 97.30191762542424,
-            "score_per_sec": 0.18614854301999015
+            "score_per_sec": 0.18390127690707278
           },
           {
             "slug": "qwen3-vl-30b-a3b-reasoning",
@@ -23323,14 +23323,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 53.8923138799182,
-            "score_per_minute": 9.888497959618018,
+            "score_per_minute": 9.852342574025265,
             "price1mInputTokens": 8.0,
             "price1mOutputTokens": 40.0,
-            "outputSpeed": 109.730139089596,
+            "outputSpeed": 109.355856027381,
             "est_cost_per_task_usd": 3.0972,
-            "est_time_per_task_min": 5.45,
+            "est_time_per_task_min": 5.47,
             "score_per_cost": 17.400333811157886,
-            "score_per_sec": 0.16480829932696697
+            "score_per_sec": 0.16420570956708774
           },
           {
             "slug": "claude-4-sonnet",
@@ -23362,7 +23362,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.175,
             "price1mOutputTokens": 0.4,
-            "outputSpeed": 75.1705230896739,
+            "outputSpeed": 74.65309820368535,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -23449,14 +23449,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 38.0205690673569,
-            "score_per_minute": 5.41603547968047,
+            "score_per_minute": 5.423761635856905,
             "price1mInputTokens": 1.0,
             "price1mOutputTokens": 3.0,
-            "outputSpeed": 335.107080541685,
+            "outputSpeed": 335.515396943932,
             "est_cost_per_task_usd": 1.6746,
-            "est_time_per_task_min": 7.02,
+            "est_time_per_task_min": 7.01,
             "score_per_cost": 22.70426911940577,
-            "score_per_sec": 0.09026725799467451
+            "score_per_sec": 0.09039602726428175
           },
           {
             "slug": "tencent-hy4",
@@ -23467,14 +23467,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 34.5713610139983,
-            "score_per_minute": 2.5345572590907843,
+            "score_per_minute": 2.514280801018058,
             "price1mInputTokens": 0.834,
             "price1mOutputTokens": 2.501,
-            "outputSpeed": 95.4085977180303,
+            "outputSpeed": 94.5855033802042,
             "est_cost_per_task_usd": 1.0311,
-            "est_time_per_task_min": 13.64,
+            "est_time_per_task_min": 13.75,
             "score_per_cost": 33.5286209038874,
-            "score_per_sec": 0.0422426209848464
+            "score_per_sec": 0.041904680016967635
           },
           {
             "slug": "glm-4-6v-reasoning",
@@ -23521,14 +23521,14 @@
             "isReasoning": false,
             "isOpenWeights": true,
             "intelligenceIndex": 13.6945690761147,
-            "score_per_minute": 1.0273495180881245,
+            "score_per_minute": 1.026579391013096,
             "price1mInputTokens": 0.06,
             "price1mOutputTokens": 0.36,
-            "outputSpeed": 94.7221333223989,
+            "outputSpeed": 94.6376702128715,
             "est_cost_per_task_usd": 0.6499,
-            "est_time_per_task_min": 13.33,
+            "est_time_per_task_min": 13.34,
             "score_per_cost": 21.07180962627281,
-            "score_per_sec": 0.01712249196813541
+            "score_per_sec": 0.01710965651688493
           },
           {
             "slug": "gemini-4-argon",
@@ -23539,14 +23539,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 50.513203691549,
-            "score_per_minute": 1.8722462450537065,
+            "score_per_minute": 1.8660215623032508,
             "price1mInputTokens": 4.0,
             "price1mOutputTokens": 20.0,
-            "outputSpeed": 71.8949521796103,
+            "outputSpeed": 71.6572006027379,
             "est_cost_per_task_usd": 7.0616,
-            "est_time_per_task_min": 26.98,
+            "est_time_per_task_min": 27.07,
             "score_per_cost": 7.153223588358021,
-            "score_per_sec": 0.031204104084228444
+            "score_per_sec": 0.031100359371720846
           },
           {
             "slug": "qwen3-vl-32b-reasoning",
@@ -23578,7 +23578,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 1.0,
             "price1mOutputTokens": 3.0,
-            "outputSpeed": 32.1963900942397,
+            "outputSpeed": 32.1080877843721,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -23611,14 +23611,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 29.0595214290458,
-            "score_per_minute": 1.7442689933400841,
+            "score_per_minute": 1.7103897250762687,
             "price1mInputTokens": 0.15,
             "price1mOutputTokens": 0.6,
-            "outputSpeed": 138.420267851347,
+            "outputSpeed": 135.742118258524,
             "est_cost_per_task_usd": 0.492,
-            "est_time_per_task_min": 16.66,
+            "est_time_per_task_min": 16.99,
             "score_per_cost": 59.064067945215044,
-            "score_per_sec": 0.0290711498890014
+            "score_per_sec": 0.028506495417937813
           },
           {
             "slug": "granite-4-1-30b",
@@ -23647,14 +23647,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 24.0795175738641,
-            "score_per_minute": 0.672236671520494,
+            "score_per_minute": 0.672049053136034,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.3,
-            "outputSpeed": 129.284866140196,
+            "outputSpeed": 129.254181888958,
             "est_cost_per_task_usd": 0.4515,
-            "est_time_per_task_min": 35.82,
+            "est_time_per_task_min": 35.83,
             "score_per_cost": 53.3322648369083,
-            "score_per_sec": 0.01120394452534157
+            "score_per_sec": 0.011200817552267235
           },
           {
             "slug": "deepseek-v4-pro-non-reasoning",
@@ -23665,14 +23665,14 @@
             "isReasoning": false,
             "isOpenWeights": true,
             "intelligenceIndex": 12.5675939779921,
-            "score_per_minute": 1.02844467905009,
+            "score_per_minute": 1.0118835731072544,
             "price1mInputTokens": 1.32,
             "price1mOutputTokens": 3.96,
-            "outputSpeed": 97.6592019615138,
+            "outputSpeed": 96.0876719268796,
             "est_cost_per_task_usd": 0.977,
-            "est_time_per_task_min": 12.22,
+            "est_time_per_task_min": 12.42,
             "score_per_cost": 12.863453406337872,
-            "score_per_sec": 0.017140744650834833
+            "score_per_sec": 0.01686472621845424
           },
           {
             "slug": "gpt-5-4-nano",
@@ -23920,7 +23920,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 5.0,
             "price1mOutputTokens": 30.0,
-            "outputSpeed": 131.039883917742,
+            "outputSpeed": 127.910878372945,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -23953,14 +23953,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 20.1315214698783,
-            "score_per_minute": 0.9697264677205346,
+            "score_per_minute": 0.9522952445543188,
             "price1mInputTokens": 0.15,
             "price1mOutputTokens": 0.5,
-            "outputSpeed": 121.867549332615,
+            "outputSpeed": 119.724431116411,
             "est_cost_per_task_usd": 0.5865,
-            "est_time_per_task_min": 20.76,
+            "est_time_per_task_min": 21.14,
             "score_per_cost": 34.32484479092634,
-            "score_per_sec": 0.016162107795342245
+            "score_per_sec": 0.015871587409238646
           },
           {
             "slug": "qwen3-coder-30b-a3b-instruct",
@@ -23974,7 +23974,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.19,
             "price1mOutputTokens": 0.765,
-            "outputSpeed": 168.62381282493402,
+            "outputSpeed": 169.3632207704525,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -23989,14 +23989,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 54.0707438832693,
-            "score_per_minute": 4.2981513420722814,
+            "score_per_minute": 4.188283801957343,
             "price1mInputTokens": 1.5,
             "price1mOutputTokens": 7.5,
-            "outputSpeed": 204.555055208713,
+            "outputSpeed": 199.352832038752,
             "est_cost_per_task_usd": 3.1602,
-            "est_time_per_task_min": 12.58,
+            "est_time_per_task_min": 12.91,
             "score_per_cost": 17.109911993946366,
-            "score_per_sec": 0.07163585570120469
+            "score_per_sec": 0.06980473003262239
           },
           {
             "slug": "gemini-4-hydrogen-high",
@@ -24010,7 +24010,7 @@
             "score_per_minute": 6.956221404795444,
             "price1mInputTokens": 1.5,
             "price1mOutputTokens": 7.5,
-            "outputSpeed": 193.244306602706,
+            "outputSpeed": 193.177206736407,
             "est_cost_per_task_usd": 1.8733,
             "est_time_per_task_min": 7.33,
             "score_per_cost": 27.21886665091048,
@@ -24064,7 +24064,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.1,
             "price1mOutputTokens": 0.2,
-            "outputSpeed": 143.587502947416,
+            "outputSpeed": 144.218022144418,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -24136,7 +24136,7 @@
             "score_per_minute": 0.9308792715971081,
             "price1mInputTokens": 1.5,
             "price1mOutputTokens": 7.5,
-            "outputSpeed": 131.931748974957,
+            "outputSpeed": 132.124535134916,
             "est_cost_per_task_usd": 1.0391,
             "est_time_per_task_min": 4.99,
             "score_per_cost": 4.470298879096882,
@@ -24187,14 +24187,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 24.714610711491,
-            "score_per_minute": 0.8042502672141556,
+            "score_per_minute": 0.8013816702818094,
             "price1mInputTokens": 0.06,
             "price1mOutputTokens": 0.36,
-            "outputSpeed": 111.219726761719,
+            "outputSpeed": 110.828353757052,
             "est_cost_per_task_usd": 0.5523,
-            "est_time_per_task_min": 30.73,
+            "est_time_per_task_min": 30.84,
             "score_per_cost": 44.74852564093971,
-            "score_per_sec": 0.013404171120235927
+            "score_per_sec": 0.01335636117136349
           },
           {
             "slug": "gemini-3-7-flash-low",
@@ -24295,14 +24295,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 57.5154105625052,
-            "score_per_minute": 3.749374873696558,
+            "score_per_minute": 3.734766919643195,
             "price1mInputTokens": 4.0,
             "price1mOutputTokens": 20.0,
-            "outputSpeed": 112.302783938606,
+            "outputSpeed": 111.866985994541,
             "est_cost_per_task_usd": 6.0472,
-            "est_time_per_task_min": 15.34,
+            "est_time_per_task_min": 15.4,
             "score_per_cost": 9.511081254548419,
-            "score_per_sec": 0.06248958122827597
+            "score_per_sec": 0.06224611532738658
           },
           {
             "slug": "claude-sonnet-4-6-adaptive",
@@ -24493,14 +24493,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 13.6203422723141,
-            "score_per_minute": 3.371371849582698,
+            "score_per_minute": 3.282010186099783,
             "price1mInputTokens": 0.15,
             "price1mOutputTokens": 0.5,
-            "outputSpeed": 335.95652362202,
+            "outputSpeed": 327.198977585037,
             "est_cost_per_task_usd": 0.5088,
-            "est_time_per_task_min": 4.04,
+            "est_time_per_task_min": 4.15,
             "score_per_cost": 26.76954062954815,
-            "score_per_sec": 0.056189530826378294
+            "score_per_sec": 0.05470016976832971
           },
           {
             "slug": "gpt-4o-realtime-dec-2024",
@@ -24529,14 +24529,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 30.6791832004009,
-            "score_per_minute": 1.7006199113304268,
+            "score_per_minute": 1.6865961077735512,
             "price1mInputTokens": 0.3,
             "price1mOutputTokens": 1.0,
-            "outputSpeed": 138.364180818357,
+            "outputSpeed": 137.269814630483,
             "est_cost_per_task_usd": 1.1784,
-            "est_time_per_task_min": 18.04,
+            "est_time_per_task_min": 18.19,
             "score_per_cost": 26.03460896164367,
-            "score_per_sec": 0.02834366518884045
+            "score_per_sec": 0.02810993512955919
           },
           {
             "slug": "gpt-5-5-pro",
@@ -24727,14 +24727,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 45.250051789066,
-            "score_per_minute": 6.224216202072353,
+            "score_per_minute": 6.114871863387297,
             "price1mInputTokens": 1.0,
             "price1mOutputTokens": 5.0,
-            "outputSpeed": 60.0990964119543,
+            "outputSpeed": 59.0073794545062,
             "est_cost_per_task_usd": 0.4007,
-            "est_time_per_task_min": 7.27,
+            "est_time_per_task_min": 7.4,
             "score_per_cost": 112.92750633657599,
-            "score_per_sec": 0.10373693670120587
+            "score_per_sec": 0.10191453105645495
           },
           {
             "slug": "jamba-1-6-mini",
@@ -24763,14 +24763,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 20.799409628237,
-            "score_per_minute": 1.61737244387535,
+            "score_per_minute": 1.5889541350830405,
             "price1mInputTokens": 1.32,
             "price1mOutputTokens": 3.96,
-            "outputSpeed": 91.1151600447454,
+            "outputSpeed": 89.5309481215346,
             "est_cost_per_task_usd": 0.8485,
-            "est_time_per_task_min": 12.86,
+            "est_time_per_task_min": 13.09,
             "score_per_cost": 24.513152184133176,
-            "score_per_sec": 0.026956207397922503
+            "score_per_sec": 0.026482568918050675
           },
           {
             "slug": "gpt-6-astra-medium",
@@ -24853,14 +24853,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 42.5354609722664,
-            "score_per_minute": 9.645229245411882,
+            "score_per_minute": 9.452324660503644,
             "price1mInputTokens": 1.0,
             "price1mOutputTokens": 5.0,
-            "outputSpeed": 63.2449282760646,
+            "outputSpeed": 61.9849373705507,
             "est_cost_per_task_usd": 0.2593,
-            "est_time_per_task_min": 4.41,
+            "est_time_per_task_min": 4.5,
             "score_per_cost": 164.03957181745625,
-            "score_per_sec": 0.16075382075686467
+            "score_per_sec": 0.1575387443417274
           },
           {
             "slug": "mistral-large-4",
@@ -24871,14 +24871,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 26.1249946754784,
-            "score_per_minute": 1.7711860796934509,
+            "score_per_minute": 1.805459203557595,
             "price1mInputTokens": 0.7,
             "price1mOutputTokens": 2.1,
-            "outputSpeed": 92.6129185459071,
+            "outputSpeed": 94.3622814496638,
             "est_cost_per_task_usd": 2.0617,
-            "est_time_per_task_min": 14.75,
+            "est_time_per_task_min": 14.47,
             "score_per_cost": 12.671579121830723,
-            "score_per_sec": 0.02951976799489085
+            "score_per_sec": 0.030090986725959917
           },
           {
             "slug": "cogito-v2-1-reasoning",
@@ -24907,14 +24907,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 48.2586075465741,
-            "score_per_minute": 7.128302444102526,
+            "score_per_minute": 7.09685405096678,
             "price1mInputTokens": 4.0,
             "price1mOutputTokens": 20.0,
-            "outputSpeed": 107.936775186412,
+            "outputSpeed": 107.328627793739,
             "est_cost_per_task_usd": 2.4511,
-            "est_time_per_task_min": 6.77,
+            "est_time_per_task_min": 6.8,
             "score_per_cost": 19.68855107770964,
-            "score_per_sec": 0.1188050407350421
+            "score_per_sec": 0.11828090084944631
           },
           {
             "slug": "gpt-5-chatgpt",
@@ -25090,7 +25090,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.125,
             "price1mOutputTokens": 0.5,
-            "outputSpeed": 38.7788667933823,
+            "outputSpeed": 38.8111718862331,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -25141,14 +25141,14 @@
             "isReasoning": true,
             "isOpenWeights": true,
             "intelligenceIndex": 3.81981165137417,
-            "score_per_minute": 0.7534145268982583,
+            "score_per_minute": 0.7549034884138676,
             "price1mInputTokens": 0.15,
             "price1mOutputTokens": 0.6,
-            "outputSpeed": 241.562559979577,
+            "outputSpeed": 242.143180648068,
             "est_cost_per_task_usd": 0.3453,
-            "est_time_per_task_min": 5.07,
+            "est_time_per_task_min": 5.06,
             "score_per_cost": 11.062298440122126,
-            "score_per_sec": 0.012556908781637637
+            "score_per_sec": 0.012581724806897794
           },
           {
             "slug": "gemini-4-hydrogen-medium",
@@ -25159,14 +25159,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 41.1319465982478,
-            "score_per_minute": 11.956961220420872,
+            "score_per_minute": 11.853586915921555,
             "price1mInputTokens": 1.5,
             "price1mOutputTokens": 7.5,
-            "outputSpeed": 190.481364504433,
+            "outputSpeed": 189.004351499896,
             "est_cost_per_task_usd": 0.798,
-            "est_time_per_task_min": 3.44,
+            "est_time_per_task_min": 3.47,
             "score_per_cost": 51.543792729633836,
-            "score_per_sec": 0.19928268700701454
+            "score_per_sec": 0.19755978193202592
           },
           {
             "slug": "minimax-m4-low",
@@ -25177,14 +25177,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 40.1593847055452,
-            "score_per_minute": 1.7529194546287734,
+            "score_per_minute": 1.7400080028399134,
             "price1mInputTokens": 0.8,
             "price1mOutputTokens": 3.1,
-            "outputSpeed": 79.2937628680132,
+            "outputSpeed": 78.7191642968236,
             "est_cost_per_task_usd": 1.3215,
-            "est_time_per_task_min": 22.91,
+            "est_time_per_task_min": 23.08,
             "score_per_cost": 30.38924306132819,
-            "score_per_sec": 0.029215324243812894
+            "score_per_sec": 0.029000133380665222
           },
           {
             "slug": "deepseek-v4-1-flash-1017",
@@ -25234,7 +25234,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.06,
             "price1mOutputTokens": 0.23,
-            "outputSpeed": 144.868446827964,
+            "outputSpeed": 145.264994431172,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -25267,14 +25267,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 35.8564967801431,
-            "score_per_minute": 3.491382354444313,
+            "score_per_minute": 3.451058400398758,
             "price1mInputTokens": 1.4,
             "price1mOutputTokens": 4.4,
-            "outputSpeed": 91.2798037676124,
+            "outputSpeed": 90.2153431632842,
             "est_cost_per_task_usd": 3.3018,
-            "est_time_per_task_min": 10.27,
+            "est_time_per_task_min": 10.39,
             "score_per_cost": 10.859681622188836,
-            "score_per_sec": 0.05818970590740523
+            "score_per_sec": 0.05751764000664596
           },
           {
             "slug": "claude-sonnet-4-6-non-reasoning-low-effort",
@@ -25321,14 +25321,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 51.7854907722244,
-            "score_per_minute": 5.805548292850269,
+            "score_per_minute": 5.773187377059576,
             "price1mInputTokens": 4.0,
             "price1mOutputTokens": 20.0,
-            "outputSpeed": 112.245377655271,
+            "outputSpeed": 111.634546907643,
             "est_cost_per_task_usd": 3.4647,
-            "est_time_per_task_min": 8.92,
+            "est_time_per_task_min": 8.97,
             "score_per_cost": 14.946601660237365,
-            "score_per_sec": 0.09675913821417115
+            "score_per_sec": 0.09621978961765959
           },
           {
             "slug": "qwen3-30b-a3b-instruct",
@@ -25396,7 +25396,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 1.25,
             "price1mOutputTokens": 10.0,
-            "outputSpeed": 94.1899659273599,
+            "outputSpeed": 93.5731799420863,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -25663,14 +25663,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 41.6819477980116,
-            "score_per_minute": 3.1410661490589,
+            "score_per_minute": 3.115242735277399,
             "price1mInputTokens": 1.4,
             "price1mOutputTokens": 4.4,
-            "outputSpeed": 99.65330172976,
+            "outputSpeed": 98.8791390230101,
             "est_cost_per_task_usd": 5.0825,
-            "est_time_per_task_min": 13.27,
+            "est_time_per_task_min": 13.38,
             "score_per_cost": 8.201071873686493,
-            "score_per_sec": 0.052351102484315
+            "score_per_sec": 0.051920712254623316
           },
           {
             "slug": "deepseek-v3-1",
@@ -25720,7 +25720,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.3,
             "price1mOutputTokens": 2.5,
-            "outputSpeed": 147.799440952996,
+            "outputSpeed": 146.392004604171,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -25756,7 +25756,7 @@
             "score_per_minute": null,
             "price1mInputTokens": 0.31,
             "price1mOutputTokens": 1.0,
-            "outputSpeed": 64.68602846619905,
+            "outputSpeed": 63.841468510992954,
             "est_cost_per_task_usd": null,
             "est_time_per_task_min": null,
             "score_per_cost": null,
@@ -25789,14 +25789,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 61.8723835945334,
-            "score_per_minute": 4.041305264175924,
+            "score_per_minute": 4.038667336457794,
             "price1mInputTokens": 8.0,
             "price1mOutputTokens": 40.0,
-            "outputSpeed": 106.510092336954,
+            "outputSpeed": 106.427232693006,
             "est_cost_per_task_usd": 9.0784,
-            "est_time_per_task_min": 15.31,
+            "est_time_per_task_min": 15.32,
             "score_per_cost": 6.815340103380926,
-            "score_per_sec": 0.0673550877362654
+            "score_per_sec": 0.06731112227429656
           },
           {
             "slug": "gemini-2-0-flash-experimental",
@@ -25879,14 +25879,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 60.2902482358449,
-            "score_per_minute": 9.631030069623787,
+            "score_per_minute": 9.724233586426596,
             "price1mInputTokens": 8.0,
             "price1mOutputTokens": 40.0,
-            "outputSpeed": 47.4546292525665,
+            "outputSpeed": 47.9198927221166,
             "est_cost_per_task_usd": 2.0739,
-            "est_time_per_task_min": 6.26,
+            "est_time_per_task_min": 6.2,
             "score_per_cost": 29.070952425789525,
-            "score_per_sec": 0.1605171678270631
+            "score_per_sec": 0.1620705597737766
           },
           {
             "slug": "gemma-4-12b",
@@ -25915,14 +25915,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 42.7904442277464,
-            "score_per_minute": 2.2580709355011295,
+            "score_per_minute": 2.2462175447635904,
             "price1mInputTokens": 1.5,
             "price1mOutputTokens": 4.5,
-            "outputSpeed": 92.3190871458536,
+            "outputSpeed": 91.8094610165198,
             "est_cost_per_task_usd": 3.2681,
-            "est_time_per_task_min": 18.95,
+            "est_time_per_task_min": 19.05,
             "score_per_cost": 13.093370529587956,
-            "score_per_sec": 0.037634515591685486
+            "score_per_sec": 0.03743695907939317
           },
           {
             "slug": "muse-wonder",
@@ -25933,14 +25933,14 @@
             "isReasoning": true,
             "isOpenWeights": false,
             "intelligenceIndex": 43.7263377513583,
-            "score_per_minute": 3.55498680905352,
+            "score_per_minute": 3.486948783999865,
             "price1mInputTokens": 4.0,
             "price1mOutputTokens": 20.0,
-            "outputSpeed": 130.190698679265,
+            "outputSpeed": 127.707077636274,
             "est_cost_per_task_usd": 6.952,
-            "est_time_per_task_min": 12.3,
+            "est_time_per_task_min": 12.54,
             "score_per_cost": 6.289749388860515,
-            "score_per_sec": 0.05924978015089201
+            "score_per_sec": 0.05811581306666441
           },
           {
             "slug": "claude-opus-5-medium",

@@ -5,6 +5,6 @@ const HIGHLIGHTS={"wder_percent": "lower", "score_index": "higher", "price_per_1
 const COL_GROUPS={"identity": ["model", "creator"], "quality": ["wder_percent", "score_index", "ci_lower_percent", "ci_upper_percent"], "cost_speed": ["price_per_1k_minutes", "cost_per_audio_hour_usd", "score_per_cost"]};
 const GROUP_ORDER=["identity", "quality", "cost_speed"];
 const GROUP_LABELS={"identity": "Model", "quality": "Quality", "cost_speed": "Cost & Speed"};
-const META={"url": "https://artificialanalysis.ai/speech-to-text/non-streaming", "scrape_date": "2026-12-16T03:42:28.278383+00:00", "row_count": 26};
+const META={"url": "https://artificialanalysis.ai/speech-to-text/non-streaming", "scrape_date": "2026-12-16T17:00:23.373428+00:00", "row_count": 26};
 const FRONTIER=null;
 const COMBOS=null;
