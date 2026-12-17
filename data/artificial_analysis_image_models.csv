@@ -1,88 +1,87 @@
 model,creator,elo,ci_lower,ci_upper,appearances,release_date,price_per_1k_images,is_current,open_weights_url
-GPT Image 2.6 Sunburst (max),OpenAI,1264.47,1251.47,1277.47,6089,2026-11-04,210.72,True,
-GPT Image 2.6 Flare (max),OpenAI,1228.04,1217.04,1239.04,7982,2026-11-04,210.72,True,
-GPT Image 2.5 Sunburst (max),OpenAI,1226.59,1216.59,1236.59,14417,2026-09-08,210.72,True,
-GPT Image 2.5 Flare (max),OpenAI,1211.81,1201.81,1221.81,13792,2026-09-08,210.72,True,
-Nano Banana 3,Google,1211.56,1198.56,1224.56,5177,2026-12-08,33.6,True,
-MAI-Image-2.7,Microsoft AI,1205.62,1193.62,1217.62,6210,2026-11-17,34.816,True,
-GPT Image 2 (high),OpenAI,1198.17,1187.17,1209.17,14260,2026-04-21,211.0,True,
-FLUX 3.1 Image (Fast),Black Forest Labs,1185.6,1173.6,1197.6,6395,2026-12-03,15.0,True,
-FLUX 3.1 Image (Quality),Black Forest Labs,1182.82,1170.82,1194.82,6461,2026-12-03,30.0,True,
-Kling Image 4.0,KlingAI,1176.84,1164.84,1188.84,6270,2026-11-17,63.0,True,
-Nano Banana 2.1,Google,1170.73,1159.73,1181.73,7519,2026-10-06,33.6,True,
-MAI-Image-2.6,Microsoft AI,1166.51,1155.51,1177.51,9725,2026-08-10,38.912,True,
-Grok Imagine Image 2.0,SpaceXAI,1165.78,1154.78,1176.78,8746,2026-08-07,60.0,True,
-MAI-Image-2.7-Flash,Microsoft AI,1160.15,1149.15,1171.15,6734,2026-11-17,10.24,True,
-Canva Craft,Canva,1153.98,1141.98,1165.98,6108,2026-10-22,30.0,True,
-Nano Banana 2 (Gemini 3.1 Flash Image),Google,1144.94,1134.94,1154.94,17396,2026-02-26,67.0,True,
-Seedream 5.5,ByteDance Seed,1133.13,1121.13,1145.13,6043,2026-11-09,20.0,True,
-Muse Image,Meta,1125.21,1114.21,1136.21,9782,2026-07-07,10.0,True,
-MAI-Image-2.6-Flash,Microsoft AI,1122.34,1111.34,1133.34,6800,2026-09-04,19.456,True,
-MAI-Image-2.5,Microsoft AI,1116.8,1106.8,1126.8,15148,2026-06-02,48.128,True,
-Nano Banana Pro (Gemini 3 Pro Image),Google,1116.27,1106.27,1126.27,16632,2025-11-20,134.0,True,
-FLUX 3 Image,Black Forest Labs,1114.61,1103.61,1125.61,7470,2026-10-01,48.0,True,
-MAI-Image-2.5-Pro,Microsoft AI,1114.36,1105.36,1123.36,13571,2026-07-23,108.544,True,
-Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image),Google,1108.09,1098.09,1118.09,16426,2026-06-30,33.6,True,
-Seedream 5.0 Pro,ByteDance Seed,1101.38,1091.38,1111.38,13010,2026-07-08,90.0,True,
-Ming-Image-0.2-Design,InclusionAI,1093.42,1081.42,1105.42,5423,2026-11-25,,True,https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
-Qwen-Image-3.0-Pro,Alibaba,1091.26,1080.26,1102.26,7676,2026-07-21,40.0,True,
-Qwen-Image-3.0,Alibaba,1076.19,1065.19,1087.19,7470,2026-07-21,30.0,True,
-H3-Image Highspeed,MiniMax,1067.37,1054.37,1080.37,4134,2026-11-10,35.29,True,
-H3-Image,MiniMax,1063.52,1050.52,1076.52,4035,2026-11-10,21.79,True,https://huggingface.co/MiniMaxAI/MiniMax-H3-Image
-Qwen-Image-2.1-Pro,Alibaba,1056.43,1045.43,1067.43,6359,2026-10-09,35.333,True,
-grok-imagine-image-quality,SpaceXAI,1049.74,1040.74,1058.74,18109,2026-05-06,50.0,True,
-Qwen-Image-2.1,Alibaba,1045.36,1034.36,1056.36,7044,2026-09-20,,True,https://huggingface.co/Qwen/Qwen-Image-2.1
-FLUX 3 Image Klein,Black Forest Labs,1037.51,1026.51,1048.51,6522,2026-10-15,9.0,True,https://huggingface.co/black-forest-labs/flux-3-image-klein
-MAI-Image-2.5-Flash,Microsoft AI,1036.02,1025.02,1047.02,7204,2026-06-02,19.968,True,
-Fibo 2.0,Bria,1034.64,1023.6400000000001,1045.64,6444,2026-10-20,32.0,True,https://huggingface.co/briaai/Fibo-2.0-dev
-Krea 2 Large,Krea,1033.67,1024.67,1042.67,15934,2026-05-26,60.0,True,
-Qwen Image 2.0 Pro (2026-04-22),Alibaba,1031.17,1020.1700000000001,1042.17,7382,2026-04-22,75.0,True,
-Seedream 4.5,ByteDance Seed,1029.48,1018.48,1040.48,7752,2025-12-05,40.0,True,
-Luma UNI 1 Max,Luma Labs,1025.95,1014.95,1036.95,6879,2026-05-05,102.0,True,
-Recraft V4.1 Utility,Recraft,1025.68,1015.6800000000001,1035.68,8864,2026-05-14,35.0,True,
-Wan 2.6 Image,Alibaba,1025.54,1014.54,1036.54,6706,2025-12-17,30.0,True,
-Qwen-Image-2.1-Turbo,Alibaba,1025.21,1014.21,1036.21,6043,2026-10-09,16.0,True,
-FLUX.2 [flex],Black Forest Labs,1024.04,1013.04,1035.04,7435,2025-11-25,60.0,True,
-Ideogram 4.0 (Quality),Ideogram,1023.78,1013.78,1033.78,11996,2026-06-03,100.0,True,https://huggingface.co/collections/ideogram-ai/ideogram-4
-grok-imagine-image,SpaceXAI,1021.6,1010.6000000000001,1032.6,7723,2026-01-28,20.0,True,
-HiDream-O1-Image-1.5,HiDream,1019.99,1009.99,1029.99,13525,2026-06-04,80.0,True,
-Recraft V4.1 Utility Pro,Recraft,1019.13,1010.1299999999999,1028.13,16790,2026-05-14,210.0,True,
-FLUX.2 [max],Black Forest Labs,1018.52,1008.52,1028.52,12424,2025-12-16,70.0,True,
-Krea 2 Medium Turbo,Krea,1018.48,1007.48,1029.48,7405,2026-06-03,15.0,True,
-Seedream 5.0 Lite,ByteDance Seed,1016.76,1005.76,1027.76,6957,2026-02-13,35.0,True,
-Ideogram 4.5 (High),Ideogram,1015.65,1002.6499999999999,1028.65,4197,2026-09-30,100.0,True,
-Wan2.6 Text to Image,Alibaba,1015.19,1004.19,1026.19,6942,2026-01-19,30.0,True,
-Krea 2 Medium,Krea,1012.92,1003.92,1021.92,15793,2026-05-26,30.0,True,
-Ideogram 4.0,Ideogram,1001.27,991.27,1011.27,11383,2026-06-03,60.0,True,https://huggingface.co/collections/ideogram-ai/ideogram-4
-FLUX.2 [pro],Black Forest Labs,1000.93,990.93,1010.93,12181,2025-11-25,30.0,True,
-FLUX.2 [dev],Black Forest Labs,1000.0,1000.0,1000.0,19428,2025-11-25,12.0,True,https://huggingface.co/black-forest-labs/FLUX.2-dev
-Ming-Image-0.1-Design,InclusionAI,999.27,990.27,1008.27,21536,2026-09-22,30.0,True,https://huggingface.co/inclusionAI/Ming-Image-0.1-Design
-Luma UNI 1,Luma Labs,996.98,985.98,1007.98,6900,2026-05-05,42.0,True,
-FLUX.2 [dev] Turbo,Fal,996.79,985.79,1007.79,7670,2025-12-21,8.0,True,https://huggingface.co/fal/FLUX.2-dev-Turbo
-Cosmos3-Super-Text2Image (agentic),NVIDIA,994.87,985.87,1003.87,12903,2026-05-31,,True,https://huggingface.co/nvidia/Cosmos3-Super-Text2Image
-P-Image-Ideogram (Very High),Pruna AI,993.66,980.66,1006.66,4122,2026-07-30,33.0,True,
-P-Image-Ideogram (High),Pruna AI,991.61,979.61,1003.61,4958,2026-07-30,15.0,True,
-Wan 2.7,Alibaba,989.72,978.72,1000.72,6815,2026-04-03,26.0,True,
-Qwen Image 2.0 (2026-03-03),Alibaba,989.72,975.72,1003.72,3980,2026-03-03,35.0,True,
-Nano Banana (Gemini 2.5 Flash Image),Google,985.84,974.84,996.84,6620,2025-08-26,39.0,True,
-Cosmos3-Super-Text2Image,NVIDIA,984.72,974.72,994.72,12232,2026-05-31,40.0,True,https://huggingface.co/nvidia/Cosmos3-Super-Text2Image
-Ideogram 4.0 Fast (Quality),Fal,983.38,972.38,994.38,7266,2026-07-13,17.5,True,https://huggingface.co/fal/ideogram-v4-fast
-Ideogram 4.0 Instant,Fal,983.22,972.22,994.22,6868,2026-07-13,7.5,True,https://huggingface.co/fal/ideogram-v4-instant
-Ideogram 4.6 (High),Ideogram,982.11,970.11,994.11,4763,2026-11-19,100.0,True,
-FLUX.2 [dev] Flash,Fal,981.58,970.58,992.58,6733,2025-12-21,5.0,True,https://huggingface.co/fal/FLUX.2-dev-Turbo
-Wan 2.7 Pro,Alibaba,981.08,970.08,992.08,6836,2026-04-03,75.0,True,
-HiDream-O1-Image,HiDream,978.94,968.94,988.94,12028,2026-05-08,40.0,True,https://huggingface.co/HiDream-ai/HiDream-O1-Image
-P-Image-Ideogram (Medium),Pruna AI,974.34,962.34,986.34,5145,2026-07-30,10.0,True,
-Cosmos3-Super-Text2Image-4Step,NVIDIA,971.01,961.01,981.01,9040,2026-07-20,,True,https://huggingface.co/nvidia/Cosmos3-Super-Text2Image
-HunyuanImage 3.5 (Preview),Tencent,969.02,958.02,980.02,7007,2026-09-22,24.0,True,
-Ideogram 4.0 Fast,Fal,963.76,952.76,974.76,6838,2026-07-13,10.5,True,https://huggingface.co/fal/ideogram-v4-fast
-P-Image-Ideogram (Low),Pruna AI,962.16,950.16,974.16,5162,2026-07-30,7.5,True,
-Recraft V4.1 Flash,Recraft,947.07,936.07,958.07,7141,2026-09-23,7.0,True,
-Z-Image Turbo,Alibaba,934.32,924.32,944.32,9502,2025-12-02,5.0,True,https://huggingface.co/Tongyi-MAI/Z-Image-Turbo
-FLUX.2 [klein] 9B,Black Forest Labs,929.43,919.43,939.43,12121,2026-01-15,15.0,True,https://huggingface.co/black-forest-labs/FLUX.2-klein-9B
-P-Image-Ideogram (Very Low),Pruna AI,913.26,900.26,926.26,4633,2026-07-30,3.0,True,
-Qwen Image,Alibaba,911.05,896.05,926.05,3691,2025-08-04,20.0,True,https://huggingface.co/Qwen/Qwen-Image
-ADM 3 Cloud (Image),Apple,910.64,896.64,924.64,3880,2026-09-14,,True,
-FLUX.2 [klein] 4B,Black Forest Labs,835.4,823.4,847.4,7812,2026-01-15,14.0,True,https://huggingface.co/black-forest-labs/FLUX.2-klein-4B
-FLUX.1 [dev],Black Forest Labs,810.96,784.96,836.96,1859,2024-08-01,25.0,True,https://huggingface.co/black-forest-labs/FLUX.1-dev
-FLUX.1 [schnell],Black Forest Labs,739.89,721.89,757.89,4422,2024-08-02,3.0,True,https://huggingface.co/black-forest-labs/FLUX.1-schnell
+GPT Image 2.6 Sunburst (max),OpenAI,1264.14,1251.14,1277.14,6154,2026-11-04,210.72,True,
+GPT Image 2.6 Flare (max),OpenAI,1227.99,1216.99,1238.99,8051,2026-11-04,210.72,True,
+GPT Image 2.5 Sunburst (max),OpenAI,1227.24,1217.24,1237.24,14482,2026-09-08,210.72,True,
+Nano Banana 3,Google,1211.8,1198.8,1224.8,5252,2026-12-08,33.6,True,
+GPT Image 2.5 Flare (max),OpenAI,1211.8,1201.8,1221.8,13852,2026-09-08,210.72,True,
+MAI-Image-2.7,Microsoft AI,1206.02,1194.02,1218.02,6277,2026-11-17,34.816,True,
+GPT Image 2 (high),OpenAI,1198.18,1187.18,1209.18,14345,2026-04-21,211.0,True,
+FLUX 3.1 Image (Fast),Black Forest Labs,1185.02,1173.02,1197.02,6473,2026-12-03,15.0,True,
+FLUX 3.1 Image (Quality),Black Forest Labs,1182.74,1170.74,1194.74,6529,2026-12-03,30.0,True,
+Kling Image 4.0,KlingAI,1177.16,1165.16,1189.16,6355,2026-11-17,63.0,True,
+Nano Banana 2.1,Google,1171.0,1160.0,1182.0,7602,2026-10-06,33.6,True,
+MAI-Image-2.6,Microsoft AI,1166.69,1155.69,1177.69,9800,2026-08-10,38.912,True,
+Grok Imagine Image 2.0,SpaceXAI,1165.51,1154.51,1176.51,8821,2026-08-07,60.0,True,
+MAI-Image-2.7-Flash,Microsoft AI,1159.83,1148.83,1170.83,6807,2026-11-17,10.24,True,
+Canva Craft,Canva,1154.74,1142.74,1166.74,6165,2026-10-22,30.0,True,
+Nano Banana 2 (Gemini 3.1 Flash Image),Google,1144.84,1134.84,1154.84,17459,2026-02-26,67.0,True,
+Seedream 5.5,ByteDance Seed,1133.84,1121.84,1145.84,6104,2026-11-09,20.0,True,
+Muse Image,Meta,1125.72,1114.72,1136.72,9854,2026-07-07,10.0,True,
+MAI-Image-2.6-Flash,Microsoft AI,1122.72,1111.72,1133.72,6881,2026-09-04,19.456,True,
+MAI-Image-2.5,Microsoft AI,1117.76,1107.76,1127.76,15223,2026-06-02,48.128,True,
+Nano Banana Pro (Gemini 3 Pro Image),Google,1116.37,1106.37,1126.37,16720,2025-11-20,134.0,True,
+MAI-Image-2.5-Pro,Microsoft AI,1114.98,1105.98,1123.98,13646,2026-07-23,108.544,True,
+FLUX 3 Image,Black Forest Labs,1113.82,1102.82,1124.82,7532,2026-10-01,48.0,True,
+Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image),Google,1108.18,1098.18,1118.18,16514,2026-06-30,33.6,True,
+Seedream 5.0 Pro,ByteDance Seed,1101.87,1091.87,1111.87,13082,2026-07-08,90.0,True,
+Ming-Image-0.2-Design,InclusionAI,1092.93,1080.93,1104.93,5504,2026-11-25,,True,https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
+Qwen-Image-3.0-Pro,Alibaba,1091.89,1080.89,1102.89,7739,2026-07-21,40.0,True,
+Qwen-Image-3.0,Alibaba,1075.75,1064.75,1086.75,7534,2026-07-21,30.0,True,
+H3-Image Highspeed,MiniMax,1067.79,1054.79,1080.79,4207,2026-11-10,35.29,True,
+H3-Image,MiniMax,1064.49,1051.49,1077.49,4113,2026-11-10,21.79,True,https://huggingface.co/MiniMaxAI/MiniMax-H3-Image
+Qwen-Image-2.1-Pro,Alibaba,1056.96,1045.96,1067.96,6444,2026-10-09,35.333,True,
+Qwen-Image-2.1,Alibaba,1044.68,1033.68,1055.68,7123,2026-09-20,,True,https://huggingface.co/Qwen/Qwen-Image-2.1
+FLUX 3 Image Klein,Black Forest Labs,1037.68,1026.68,1048.68,6597,2026-10-15,9.0,True,https://huggingface.co/black-forest-labs/flux-3-image-klein
+MAI-Image-2.5-Flash,Microsoft AI,1037.09,1026.09,1048.09,7278,2026-06-02,19.968,True,
+Fibo 2.0,Bria,1036.04,1025.04,1047.04,6501,2026-10-20,32.0,True,https://huggingface.co/briaai/Fibo-2.0-dev
+Krea 2 Large,Krea,1034.42,1025.42,1043.42,16006,2026-05-26,60.0,True,
+Qwen Image 2.0 Pro (2026-04-22),Alibaba,1031.21,1020.21,1042.21,7462,2026-04-22,75.0,True,
+Seedream 4.5,ByteDance Seed,1030.09,1019.0899999999999,1041.09,7802,2025-12-05,40.0,True,
+Recraft V4.1 Utility,Recraft,1025.71,1015.71,1035.71,8943,2026-05-14,35.0,True,
+Wan 2.6 Image,Alibaba,1025.68,1014.6800000000001,1036.68,6764,2025-12-17,30.0,True,
+Luma UNI 1 Max,Luma Labs,1025.43,1014.4300000000001,1036.43,6949,2026-05-05,102.0,True,
+Qwen-Image-2.1-Turbo,Alibaba,1025.27,1014.27,1036.27,6107,2026-10-09,16.0,True,
+FLUX.2 [flex],Black Forest Labs,1024.37,1013.3699999999999,1035.37,7511,2025-11-25,60.0,True,
+Ideogram 4.0 (Quality),Ideogram,1023.75,1013.75,1033.75,12060,2026-06-03,100.0,True,https://huggingface.co/collections/ideogram-ai/ideogram-4
+grok-imagine-image,SpaceXAI,1021.96,1011.96,1031.96,7796,2026-01-28,20.0,True,
+HiDream-O1-Image-1.5,HiDream,1020.09,1010.0900000000001,1030.09,13589,2026-06-04,80.0,True,
+Recraft V4.1 Utility Pro,Recraft,1019.21,1010.21,1028.21,16856,2026-05-14,210.0,True,
+FLUX.2 [max],Black Forest Labs,1018.96,1008.96,1028.96,12495,2025-12-16,70.0,True,
+Krea 2 Medium Turbo,Krea,1018.19,1007.19,1029.19,7483,2026-06-03,15.0,True,
+Seedream 5.0 Lite,ByteDance Seed,1016.56,1005.56,1027.56,7027,2026-02-13,35.0,True,
+Ideogram 4.5 (High),Ideogram,1016.28,1003.28,1029.28,4267,2026-09-30,100.0,True,
+Wan2.6 Text to Image,Alibaba,1015.04,1004.04,1026.04,7019,2026-01-19,30.0,True,
+Krea 2 Medium,Krea,1013.18,1004.18,1022.18,15851,2026-05-26,30.0,True,
+Ideogram 4.0,Ideogram,1000.81,990.81,1010.81,11450,2026-06-03,60.0,True,https://huggingface.co/collections/ideogram-ai/ideogram-4
+FLUX.2 [pro],Black Forest Labs,1000.52,990.52,1010.52,12251,2025-11-25,30.0,True,
+FLUX.2 [dev],Black Forest Labs,1000.0,1000.0,1000.0,19509,2025-11-25,12.0,True,https://huggingface.co/black-forest-labs/FLUX.2-dev
+Ming-Image-0.1-Design,InclusionAI,999.73,990.73,1008.73,21608,2026-09-22,30.0,True,https://huggingface.co/inclusionAI/Ming-Image-0.1-Design
+Luma UNI 1,Luma Labs,998.19,987.19,1009.19,6980,2026-05-05,42.0,True,
+FLUX.2 [dev] Turbo,Fal,997.19,986.19,1008.19,7745,2025-12-21,8.0,True,https://huggingface.co/fal/FLUX.2-dev-Turbo
+Cosmos3-Super-Text2Image (agentic),NVIDIA,995.38,986.38,1004.38,12981,2026-05-31,,True,https://huggingface.co/nvidia/Cosmos3-Super-Text2Image
+P-Image-Ideogram (Very High),Pruna AI,994.18,981.18,1007.18,4203,2026-07-30,33.0,True,
+P-Image-Ideogram (High),Pruna AI,991.87,979.87,1003.87,5029,2026-07-30,15.0,True,
+Wan 2.7,Alibaba,990.57,979.57,1001.57,6904,2026-04-03,26.0,True,
+Qwen Image 2.0 (2026-03-03),Alibaba,989.83,976.83,1002.83,4059,2026-03-03,35.0,True,
+Nano Banana (Gemini 2.5 Flash Image),Google,985.6,974.6,996.6,6711,2025-08-26,39.0,True,
+Cosmos3-Super-Text2Image,NVIDIA,985.04,975.04,995.04,12295,2026-05-31,40.0,True,https://huggingface.co/nvidia/Cosmos3-Super-Text2Image
+Ideogram 4.0 Fast (Quality),Fal,983.52,972.52,994.52,7351,2026-07-13,17.5,True,https://huggingface.co/fal/ideogram-v4-fast
+Ideogram 4.6 (High),Ideogram,983.5,971.5,995.5,4849,2026-11-19,100.0,True,
+Ideogram 4.0 Instant,Fal,983.42,972.42,994.42,6943,2026-07-13,7.5,True,https://huggingface.co/fal/ideogram-v4-instant
+Wan 2.7 Pro,Alibaba,982.19,971.19,993.19,6914,2026-04-03,75.0,True,
+FLUX.2 [dev] Flash,Fal,981.19,970.19,992.19,6814,2025-12-21,5.0,True,https://huggingface.co/fal/FLUX.2-dev-Turbo
+HiDream-O1-Image,HiDream,979.08,969.08,989.08,12111,2026-05-08,40.0,True,https://huggingface.co/HiDream-ai/HiDream-O1-Image
+P-Image-Ideogram (Medium),Pruna AI,975.41,963.41,987.41,5209,2026-07-30,10.0,True,
+Cosmos3-Super-Text2Image-4Step,NVIDIA,971.26,961.26,981.26,9040,2026-07-20,,True,https://huggingface.co/nvidia/Cosmos3-Super-Text2Image
+HunyuanImage 3.5 (Preview),Tencent,970.69,959.69,981.69,7088,2026-09-22,24.0,True,
+Ideogram 4.0 Fast,Fal,964.31,953.31,975.31,6900,2026-07-13,10.5,True,https://huggingface.co/fal/ideogram-v4-fast
+P-Image-Ideogram (Low),Pruna AI,962.76,950.76,974.76,5221,2026-07-30,7.5,True,
+Recraft V4.1 Flash,Recraft,948.68,937.68,959.68,7215,2026-09-23,7.0,True,
+Z-Image Turbo,Alibaba,933.83,923.83,943.83,9584,2025-12-02,5.0,True,https://huggingface.co/Tongyi-MAI/Z-Image-Turbo
+FLUX.2 [klein] 9B,Black Forest Labs,929.17,919.17,939.17,12193,2026-01-15,15.0,True,https://huggingface.co/black-forest-labs/FLUX.2-klein-9B
+P-Image-Ideogram (Very Low),Pruna AI,913.35,900.35,926.35,4710,2026-07-30,3.0,True,
+Qwen Image,Alibaba,910.69,895.69,925.69,3761,2025-08-04,20.0,True,https://huggingface.co/Qwen/Qwen-Image
+ADM 3 Cloud (Image),Apple,910.63,896.63,924.63,3954,2026-09-14,,True,
+FLUX.2 [klein] 4B,Black Forest Labs,835.97,823.97,847.97,7875,2026-01-15,14.0,True,https://huggingface.co/black-forest-labs/FLUX.2-klein-4B
+FLUX.1 [dev],Black Forest Labs,811.75,785.75,837.75,1929,2024-08-01,25.0,True,https://huggingface.co/black-forest-labs/FLUX.1-dev
+FLUX.1 [schnell],Black Forest Labs,740.62,722.62,758.62,4505,2024-08-02,3.0,True,https://huggingface.co/black-forest-labs/FLUX.1-schnell

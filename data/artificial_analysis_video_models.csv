@@ -1,4 +1,5 @@
 model,creator,elo,ci_lower,ci_upper,appearances,release_date,price_per_minute,is_current,open_weights_url
+Muse Video 2 (720p),Meta,1259.52,1246.52,1272.52,6090,2026-12-16,4.8,True,
 PixVerse V7,PixVerse,1209.04,1196.04,1222.04,5755,2026-12-15,8.448,True,
 HappyWan,Alibaba,1197.04,1183.04,1211.04,4154,2026-12-07,12.0,True,
 Agnes Video 3.0 Preview,Sapiens AI,1173.73,1161.73,1185.73,7273,2026-12-08,4.8,True,

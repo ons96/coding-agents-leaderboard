@@ -1,4 +1,5 @@
 model,creator,elo,ci_lower,ci_upper,appearances,release_date,price_per_minute,is_current,open_weights_url
+Muse Video 2 (720p),Meta,1255.01,1244.01,1266.01,6429,2026-12-16,9.6,True,
 HappyWan,Alibaba,1245.21,1231.21,1259.21,3884,2026-12-07,24.0,True,
 Wan 3.0,Alibaba,1216.65,1207.65,1225.65,12559,2026-08-19,12.0,True,
 Bach 1.0 Pro,Video Rebirth,1209.88,1199.88,1219.88,7193,2026-12-11,14.4,True,

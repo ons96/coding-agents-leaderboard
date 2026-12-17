@@ -1,6 +1,7 @@
 model,creator,elo,ci_lower,ci_upper,appearances,release_date,price_per_minute,is_current,open_weights_url
 HappyWan,Alibaba,1186.09,1170.09,1202.09,3481,2026-12-07,12.0,True,
 PixVerse V7,PixVerse,1185.74,1172.74,1198.74,6137,2026-12-15,8.448,True,
+Muse Video 2 (720p),Meta,1184.57,1171.57,1197.57,6324,2026-12-16,4.8,True,
 Dreamina Seedance 2.5,ByteDance Seed,1157.63,1145.63,1169.63,8877,2026-07-31,34.12,True,
 MAGI-2,Sand.ai,1155.98,1143.98,1167.98,7359,2026-11-24,4.8,True,
 Bach 1.0 Pro,Video Rebirth,1151.39,1138.39,1164.39,6105,2026-12-11,7.2,True,
