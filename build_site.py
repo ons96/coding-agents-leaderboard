@@ -812,7 +812,40 @@ def _frontier_controls(block: dict) -> str:
     return controls
 
 
+def _normalize_block(block: dict) -> None:
+    """Apply the #898 table spec: no creator column, Score/min first and sorted."""
+    rows = block.get("rows", [])
+    columns = [c for c in block.get("columns", []) if c != "creator"]
+    if "score_per_minute" in columns:
+        columns = ["score_per_minute"] + [
+            c for c in columns if c != "score_per_minute"
+        ]
+        scored = [r for r in rows if isinstance(r.get("score_per_minute"), (int, float))]
+        unscored = [r for r in rows if not isinstance(r.get("score_per_minute"), (int, float))]
+        scored.sort(key=lambda r: (
+            -r["score_per_minute"],
+            str(r.get("slug") or r.get("model") or ""),
+        ))
+        block["rows"] = scored + unscored
+    block["columns"] = columns
+    labels = block.get("labels")
+    if isinstance(labels, dict):
+        labels.pop("creator", None)
+    groups = block.get("col_groups")
+    if isinstance(groups, dict):
+        for group, members in list(groups.items()):
+            if not isinstance(members, list):
+                continue
+            members = [c for c in members if c != "creator"]
+            if "score_per_minute" in members:
+                members = ["score_per_minute"] + [
+                    c for c in members if c != "score_per_minute"
+                ]
+            groups[group] = members
+
+
 def _render(tab_id: str, block: dict, payload: dict, free_notice: str = "") -> Path:
+    _normalize_block(block)
     pres = TAB_PRESENTATION.get(tab_id, TAB_PRESENTATION["models"])
     html = TEMPLATE.read_text()
     has_pareto = "pareto" in block.get("columns", [])
