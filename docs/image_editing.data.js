@@ -5,6 +5,6 @@ const HIGHLIGHTS={"elo": "higher", "appearances": "higher", "price_per_1k_images
 const COL_GROUPS={"identity": ["model"], "quality": ["elo", "ci_lower", "ci_upper", "appearances"], "cost_speed": ["release_date", "price_per_1k_images", "is_current", "open_weights_url"]};
 const GROUP_ORDER=["identity", "quality", "cost_speed"];
 const GROUP_LABELS={"identity": "Model", "quality": "Elo Rating", "cost_speed": "Price & Info"};
-const META={"url": "https://artificialanalysis.ai/image/leaderboard/editing", "scrape_date": "2026-12-18T12:27:45.499197+00:00", "row_count": 61};
+const META={"url": "https://artificialanalysis.ai/image/leaderboard/editing", "scrape_date": "2026-12-19T11:50:14.147940+00:00", "row_count": 61};
 const FRONTIER=null;
 const COMBOS=null;
