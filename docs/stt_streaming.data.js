@@ -5,6 +5,6 @@ const HIGHLIGHTS={"wer_percent": "lower", "score_index": "higher", "latency_sec"
 const COL_GROUPS={"identity": ["model", "host"], "quality": ["wer_percent", "score_index", "latency_sec"], "cost_speed": ["score_per_minute", "price_per_1k_minutes", "cost_per_audio_hour_usd", "score_per_cost", "pareto", "pareto_cost", "pareto_cheap", "cost_per_min", "cost_plus_time", "score_per_all", "value_rank"]};
 const GROUP_ORDER=["identity", "quality", "cost_speed"];
 const GROUP_LABELS={"identity": "Model", "quality": "Quality", "cost_speed": "Cost & Speed"};
-const META={"url": "https://artificialanalysis.ai/speech-to-text/streaming", "scrape_date": "2026-12-19T11:50:12.971722+00:00", "row_count": 36};
+const META={"url": "https://artificialanalysis.ai/speech-to-text/streaming", "scrape_date": "2026-12-20T04:11:19.801743+00:00", "row_count": 36};
 const FRONTIER={"score": "score_index", "time": "latency_sec", "complete": ["score_index", "score_per_minute"], "cost": true, "filters": [{"value": "pareto_time", "col": "pareto", "label": "Pareto: fastest per Index", "sort": "latency_sec"}, {"value": "pareto_cost", "col": "pareto_cost", "label": "Pareto: fastest + cheapest per Index", "sort": "latency_sec"}, {"value": "pareto_cheap", "col": "pareto_cheap", "label": "Pareto: cheapest per Index", "sort": "cost_per_audio_hour_usd"}]};
 const COMBOS={"cost": ["cost_per_audio_hour_usd"], "cost_scale": 1, "time": "latency_sec", "time_unit": "sec", "score": "score_index"};
