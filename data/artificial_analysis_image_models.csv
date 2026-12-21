@@ -24,7 +24,7 @@ MAI-Image-2.5-Pro,Microsoft AI,1115.52,1106.52,1124.52,13749,2026-07-23,108.544,
 FLUX 3 Image,Black Forest Labs,1114.99,1103.99,1125.99,7634,2026-10-01,48.0,True,
 Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image),Google,1108.72,1098.72,1118.72,16618,2026-06-30,33.6,True,
 Seedream 5.0 Pro,ByteDance Seed,1103.46,1093.46,1113.46,13179,2026-07-08,90.0,True,
-Ming-Image-0.2-Design,InclusionAI,1093.03,1081.03,1105.03,5610,2026-11-25,,True,https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
+Ming-Image-0.2-Design,InclusionAI,1093.03,1081.03,1105.03,5610,2026-11-25,14.968,True,https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
 Qwen-Image-3.0-Pro,Alibaba,1092.44,1081.44,1103.44,7843,2026-07-21,40.0,True,
 Qwen-Image-3.0,Alibaba,1076.56,1065.56,1087.56,7641,2026-07-21,30.0,True,
 H3-Image Highspeed,MiniMax,1068.02,1055.02,1081.02,4328,2026-11-10,35.29,True,
