@@ -114,17 +114,24 @@ added to `data/verified_free_models.json` first.
 
 ## Cost, time and score together
 
-Three live columns combine the two ratios (they appear on every tab that publishes
+Four live columns combine the two ratios (they appear on every tab that publishes
 both cost and time, right after Score/$), plus one frozen rank:
 
 | Column | Formula | Reads as |
 |---|---|---|
 | `Cost/min ($)` (`cost_per_min`) | cost per task / minutes per task | what a minute of the model running costs; a cheap-but-slow model shows up here |
+| `Cost/hr ($)` (`cost_per_hour`) | cost per task / hours per task (= Cost/min x 60) | average API spend rate while a task runs, in dollars per hour; blank when cost or time is missing or time is 0 |
 | `Cost+time/Task ($)` (`cost_plus_time`) | cost per task + minutes x `Time worth` / 60 | what a task really costs once waiting is priced in |
 | `Score per $+time` (`score_per_all`) | Index / `Cost+time/Task` | the single number that weighs quality, money and time together |
 | `Value rank (@ $15/hr)` (`value_rank`) | rank of `Score per $+time` at the default 15 $/hr, best first | the best-first ordering shipped with the table; click the header to sort |
 
-`Cost/min` needs no assumption. The other two do, so the **Time worth** box in
+`Cost/hr` is the same number as `Cost/min` times 60. It estimates API cost per
+hour of agent work (cost per task divided by task time), not a full human hour
+of output and not a wage. The time is measured execution time on Coding Agents
+and Agentic Models, and estimated time on Intelligence Index (All), shown by
+the time column on each tab.
+
+`Cost/min` and `Cost/hr` need no assumption. The other two do, so the **Time worth** box in
 the filters carries the rate and both columns recompute as you type. Enter an
 amount in CAD or USD, per hour or per year, and the box shows the converted
 USD/hr it is using. Annual amounts are divided by 2080 paid hours (40 h x
@@ -190,7 +197,7 @@ move to the end. Desktop order is unchanged.
 **Coding Agents** — Harness, Model, Creator, Provider, Index Score, DeepSWE,
 Terminal-Bench v2.1, SWE-Atlas-QnA, Cost per Task, Avg Execution Time, Token
 Usage, plus derived value metrics (Score/$, Score/min, $/Score, Tokens/s) and
-the cost/time combinations (Cost/min, Cost+time/Task, Score per $+time).
+the cost/time combinations (Cost/min, Cost/hr, Cost+time/Task, Score per $+time).
 
 **Agentic Models** — Model, Short Name, Creator, Agentic Index, Headline Value,
 Reasoning flag, Release Date, Size Class, Open Weights flag, Cost per Task /

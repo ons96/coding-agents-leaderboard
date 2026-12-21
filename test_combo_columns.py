@@ -23,21 +23,38 @@ class ComboColumnsTests(unittest.TestCase):
     def test_columns_land_after_score_per_cost(self):
         cols = self.block["columns"]
         at = cols.index("score_per_cost")
-        self.assertEqual(cols[at + 1:at + 4],
-                         ["cost_per_min", "cost_plus_time", "score_per_all"])
+        self.assertEqual(cols[at + 1:at + 5],
+                         ["cost_per_min", "cost_per_hour", "cost_plus_time", "score_per_all"])
 
     def test_labels_and_sort_direction(self):
         labels = self.block["labels"]
-        for col in ("cost_per_min", "cost_plus_time", "score_per_all"):
+        for col in ("cost_per_min", "cost_per_hour", "cost_plus_time", "score_per_all"):
             self.assertIn(col, labels)
             self.assertIn(col, self.block["highlights"])
+        self.assertEqual(labels["cost_per_hour"], "Cost/hr ($)")
         self.assertEqual(self.block["highlights"]["cost_per_min"], "lower")
+        self.assertEqual(self.block["highlights"]["cost_per_hour"], "lower")
         self.assertEqual(self.block["highlights"]["score_per_all"], "higher")
 
     def test_group_follows_score_per_cost(self):
         self.assertIn("cost_per_min", self.block["col_groups"]["derived"])
+        self.assertIn("cost_per_hour", self.block["col_groups"]["derived"])
         self.assertEqual([g for g, m in self.block["col_groups"].items()
                           if "score_per_all" in m], ["derived"])
+
+    def test_cost_per_hour_seconds_minutes_missing_and_zero(self):
+        # $4 for 30 minutes = $8/hr; $4 for 1800 seconds = $8/hr.
+        self.assertAlmostEqual(build_site.cost_per_hour(4.0, 1800, "sec"), 8.0)
+        self.assertAlmostEqual(build_site.cost_per_hour(4.0, 30, "min"), 8.0)
+        # Cost pair scaled by 1000: 4000/1000 = $4 for 1200 s = $12/hr.
+        self.assertAlmostEqual(build_site.cost_per_hour(4000, 1200, "sec", 1000), 12.0)
+        # Zero cost is a real zero (free minute costs $0/hr).
+        self.assertEqual(build_site.cost_per_hour(0.0, 60, "sec"), 0.0)
+        # Missing cost, missing time or zero time gives a blank cell, never a number.
+        self.assertIsNone(build_site.cost_per_hour(None, 60, "sec"))
+        self.assertIsNone(build_site.cost_per_hour(4.0, None, "sec"))
+        self.assertIsNone(build_site.cost_per_hour(4.0, 0, "sec"))
+        self.assertIsNone(build_site.cost_per_hour(4.0, 0, "min"))
 
     def test_browser_metadata(self):
         self.assertEqual(self.block["combos"],

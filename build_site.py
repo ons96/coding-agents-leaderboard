@@ -63,6 +63,7 @@ TAB_PRESENTATION = {
             ("Score/min", "score_per_minute"),
             ("Best value", "score_per_all"),
             ("Time/Task", "avg_execution_time_sec"),
+            ("Cost/hr", "cost_per_hour"),
             ("Cost vs Score", "score_per_cost"),
             ("Token Efficiency", "token_efficiency"),
         ],
@@ -82,6 +83,7 @@ TAB_PRESENTATION = {
             ("Score/min", "score_per_minute"),
             ("Best value", "score_per_all"),
             ("Time/Task", "avg_execution_time_sec"),
+            ("Cost/hr", "cost_per_hour"),
             ("Score/$", "score_per_cost"),
             ("Output Tok/s", "tokens_per_sec"),
         ],
@@ -101,6 +103,7 @@ TAB_PRESENTATION = {
             ("Score/min", "score_per_minute"),
             ("Best value", "score_per_all"),
             ("Time/Task", "est_time_per_task_min"),
+            ("Cost/hr", "cost_per_hour"),
             ("Weakest family", "weak_task_pct"),
             ("Score/$", "score_per_cost"),
             ("Score", "intelligenceIndex"),
@@ -508,14 +511,31 @@ VALUE_RANK_COL = "value_rank"
 
 COMBO_LABELS = {
     "cost_per_min": "Cost/min ($)",
+    "cost_per_hour": "Cost/hr ($)",
     "cost_plus_time": "Cost+time/Task ($)",
     "score_per_all": "Score per $+time",
     VALUE_RANK_COL: f"Value rank (@ ${DEFAULT_TIME_WORTH:g}/hr)",
 }
-COMBO_HIGHLIGHTS = {"cost_per_min": "lower", "cost_plus_time": "lower",
+COMBO_HIGHLIGHTS = {"cost_per_min": "lower", "cost_per_hour": "lower",
+                    "cost_plus_time": "lower",
                     "score_per_all": "higher", VALUE_RANK_COL: "lower"}
-_COMBO_COLS = ("cost_per_min", "cost_plus_time", "score_per_all")
+_COMBO_COLS = ("cost_per_min", "cost_per_hour", "cost_plus_time", "score_per_all")
 _ALL_COMBO_COLS = _COMBO_COLS + (VALUE_RANK_COL,)
+
+
+def cost_per_hour(cost, time, time_unit: str = "sec", cost_scale: float = 1):
+    """Estimated dollars per hour of agent runtime (twin of comboVal).
+
+    This is cost per task divided by task time in hours, i.e. the average API
+    spend rate while the task runs. It is not an hourly wage or a full human
+    hour of output. Returns None when cost or time is missing or time is 0.
+    """
+    if cost is None or time is None:
+        return None
+    seconds = time * 60 if time_unit == "min" else time
+    if seconds <= 0:
+        return None
+    return (cost / cost_scale) / (seconds / 3600.0)
 
 
 def _assign_value_rank(rows: list, spec: dict) -> None:
@@ -551,6 +571,8 @@ def add_combo_columns(block: dict, spec: dict) -> None:
     """Publish the cost/time combinations; the time rate is set in the browser.
 
     cost_per_min   -- dollars per minute of agent runtime (cost against time).
+    cost_per_hour  -- dollars per hour of agent runtime (cost_per_min * 60);
+                      blank when cost or time is missing or time is 0.
     cost_plus_time -- cost per task plus its minutes, priced at the reader's own
                       hourly rate: the "what is waiting worth" number, which
                       needs a rate rather than a fixed guess.

@@ -115,7 +115,7 @@ thead th,tbody td{padding-left:6px;padding-right:6px}
 Data from <a href="https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index">artificialanalysis.ai</a> |
 Updated: <span id="update-date">-</span>
 </div>
-<script src="free_models.data.js?v=2a324ffb"></script>
+<script src="free_models.data.js?v=d30fc2dd"></script>
 <script>
 const PS=100;
 let filtered=[...TABLE_DATA],sortCol="score_per_minute",sortDir=1,hiddenGroups=new Set(),page=0;
@@ -127,7 +127,7 @@ const SORT_ACTIONS=[
 ["sb-2", "intelligenceIndex"]
 ];
 const BOOL_COLS=new Set(["pareto","pareto_cost","pareto_cheap","has_free_api"]);
-const COMBO_COLS=new Set(["cost_per_min","cost_plus_time","score_per_all"]);
+const COMBO_COLS=new Set(["cost_per_min","cost_per_hour","cost_plus_time","score_per_all"]);
 const STICKY_COL="model";
 let freeOnly=false,frontierMode="all",minScore=null,timeRate=15;
 // Paid hours per year behind the per-year conversion (40h x 52wk).
@@ -274,6 +274,7 @@ function comboVal(r,col){
   if(!COMBOS)return null;
   const c=rowCost(r),t=rowMinutes(r);
   if(col==="cost_per_min")return(c!=null&&t>0)?c/t:null;
+  if(col==="cost_per_hour")return(c!=null&&t>0)?c/t*60:null;
   const blended=(c!=null&&t!=null)?c+t*timeRate/60:null;
   if(col==="cost_plus_time")return blended;
   if(col==="score_per_all"){
@@ -331,6 +332,7 @@ function buildHeader(){
     const g=colGroup(col);if(g)th.classList.add("gp-"+g);
     if(TXT_COLS.has(col))th.classList.add("text-col");
     if(col===STICKY_COL)th.classList.add("sticky-col");
+    if(col==="cost_per_hour")th.title="Average API spend rate while a task runs: cost per task / time per task (in hours). Blank when cost or time is missing. Time is measured on Coding Agents and Agentic Models, estimated on Intelligence Index (All).";
     if(sortCol===col)th.classList.add(sortDir===1?"asc":"desc");
     th.addEventListener("click",()=>{
       if(sortCol===col)sortDir*=-1;
@@ -374,6 +376,7 @@ function filterAndRender(){
 }
 
 function fmtNum(v,col){
+  if(col==="cost_per_hour")return "$"+v.toFixed(2);
   if(col==="total_tokens"||col==="input_tokens"||col==="output_tokens"){
     return v>=1e6?(v/1e6).toFixed(2)+"M":v>=1e3?(v/1e3).toFixed(1)+"k":(""+v);
   }
