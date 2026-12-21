@@ -1,0 +1,20 @@
+name: apply-cost-per-hour
+on:
+  push:
+    paths:
+      - cph.patch
+      - apply_cost_per_hour.sh
+      - .github/workflows/apply_cost_per_hour.yml
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: bash apply_cost_per_hour.sh

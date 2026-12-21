@@ -1,0 +1,197 @@
+diff --git a/README.md b/README.md
+index 23d34b3..bc1055a 100644
+--- a/README.md
++++ b/README.md
+@@ -114,17 +114,24 @@ added to `data/verified_free_models.json` first.
+ 
+ ## Cost, time and score together
+ 
+-Three live columns combine the two ratios (they appear on every tab that publishes
++Four live columns combine the two ratios (they appear on every tab that publishes
+ both cost and time, right after Score/$), plus one frozen rank:
+ 
+ | Column | Formula | Reads as |
+ |---|---|---|
+ | `Cost/min ($)` (`cost_per_min`) | cost per task / minutes per task | what a minute of the model running costs; a cheap-but-slow model shows up here |
++| `Cost/hr ($)` (`cost_per_hour`) | cost per task / hours per task (= Cost/min x 60) | average API spend rate while a task runs, in dollars per hour; blank when cost or time is missing or time is 0 |
+ | `Cost+time/Task ($)` (`cost_plus_time`) | cost per task + minutes x `Time worth` / 60 | what a task really costs once waiting is priced in |
+ | `Score per $+time` (`score_per_all`) | Index / `Cost+time/Task` | the single number that weighs quality, money and time together |
+ | `Value rank (@ $15/hr)` (`value_rank`) | rank of `Score per $+time` at the default 15 $/hr, best first | the best-first ordering shipped with the table; click the header to sort |
+ 
+-`Cost/min` needs no assumption. The other two do, so the **Time worth** box in
++`Cost/hr` is the same number as `Cost/min` times 60. It estimates API cost per
++hour of agent work (cost per task divided by task time), not a full human hour
++of output and not a wage. The time is measured execution time on Coding Agents
++and Agentic Models, and estimated time on Intelligence Index (All), shown by
++the time column on each tab.
++
++`Cost/min` and `Cost/hr` need no assumption. The other two do, so the **Time worth** box in
+ the filters carries the rate and both columns recompute as you type. Enter an
+ amount in CAD or USD, per hour or per year, and the box shows the converted
+ USD/hr it is using. Annual amounts are divided by 2080 paid hours (40 h x
+@@ -190,7 +197,7 @@ move to the end. Desktop order is unchanged.
+ **Coding Agents** — Harness, Model, Creator, Provider, Index Score, DeepSWE,
+ Terminal-Bench v2.1, SWE-Atlas-QnA, Cost per Task, Avg Execution Time, Token
+ Usage, plus derived value metrics (Score/$, Score/min, $/Score, Tokens/s) and
+-the cost/time combinations (Cost/min, Cost+time/Task, Score per $+time).
++the cost/time combinations (Cost/min, Cost/hr, Cost+time/Task, Score per $+time).
+ 
+ **Agentic Models** — Model, Short Name, Creator, Agentic Index, Headline Value,
+ Reasoning flag, Release Date, Size Class, Open Weights flag, Cost per Task /
+diff --git a/build_site.py b/build_site.py
+index bd88439..b5939c8 100755
+--- a/build_site.py
++++ b/build_site.py
+@@ -63,6 +63,7 @@ TAB_PRESENTATION = {
+             ("Score/min", "score_per_minute"),
+             ("Best value", "score_per_all"),
+             ("Time/Task", "avg_execution_time_sec"),
++            ("Cost/hr", "cost_per_hour"),
+             ("Cost vs Score", "score_per_cost"),
+             ("Token Efficiency", "token_efficiency"),
+         ],
+@@ -82,6 +83,7 @@ TAB_PRESENTATION = {
+             ("Score/min", "score_per_minute"),
+             ("Best value", "score_per_all"),
+             ("Time/Task", "avg_execution_time_sec"),
++            ("Cost/hr", "cost_per_hour"),
+             ("Score/$", "score_per_cost"),
+             ("Output Tok/s", "tokens_per_sec"),
+         ],
+@@ -101,6 +103,7 @@ TAB_PRESENTATION = {
+             ("Score/min", "score_per_minute"),
+             ("Best value", "score_per_all"),
+             ("Time/Task", "est_time_per_task_min"),
++            ("Cost/hr", "cost_per_hour"),
+             ("Weakest family", "weak_task_pct"),
+             ("Score/$", "score_per_cost"),
+             ("Score", "intelligenceIndex"),
+@@ -508,16 +511,33 @@ VALUE_RANK_COL = "value_rank"
+ 
+ COMBO_LABELS = {
+     "cost_per_min": "Cost/min ($)",
++    "cost_per_hour": "Cost/hr ($)",
+     "cost_plus_time": "Cost+time/Task ($)",
+     "score_per_all": "Score per $+time",
+     VALUE_RANK_COL: f"Value rank (@ ${DEFAULT_TIME_WORTH:g}/hr)",
+ }
+-COMBO_HIGHLIGHTS = {"cost_per_min": "lower", "cost_plus_time": "lower",
++COMBO_HIGHLIGHTS = {"cost_per_min": "lower", "cost_per_hour": "lower",
++                    "cost_plus_time": "lower",
+                     "score_per_all": "higher", VALUE_RANK_COL: "lower"}
+-_COMBO_COLS = ("cost_per_min", "cost_plus_time", "score_per_all")
++_COMBO_COLS = ("cost_per_min", "cost_per_hour", "cost_plus_time", "score_per_all")
+ _ALL_COMBO_COLS = _COMBO_COLS + (VALUE_RANK_COL,)
+ 
+ 
++def cost_per_hour(cost, time, time_unit: str = "sec", cost_scale: float = 1):
++    """Estimated dollars per hour of agent runtime (twin of comboVal).
++
++    This is cost per task divided by task time in hours, i.e. the average API
++    spend rate while the task runs. It is not an hourly wage or a full human
++    hour of output. Returns None when cost or time is missing or time is 0.
++    """
++    if cost is None or time is None:
++        return None
++    seconds = time * 60 if time_unit == "min" else time
++    if seconds <= 0:
++        return None
++    return (cost / cost_scale) / (seconds / 3600.0)
++
++
+ def _assign_value_rank(rows: list, spec: dict) -> None:
+     """Rank rows 1..N by score / (cost + waiting priced at DEFAULT_TIME_WORTH).
+ 
+@@ -551,6 +571,8 @@ def add_combo_columns(block: dict, spec: dict) -> None:
+     """Publish the cost/time combinations; the time rate is set in the browser.
+ 
+     cost_per_min   -- dollars per minute of agent runtime (cost against time).
++    cost_per_hour  -- dollars per hour of agent runtime (cost_per_min * 60);
++                      blank when cost or time is missing or time is 0.
+     cost_plus_time -- cost per task plus its minutes, priced at the reader's own
+                       hourly rate: the "what is waiting worth" number, which
+                       needs a rate rather than a fixed guess.
+diff --git a/site_template.html b/site_template.html
+index 747069b..f66d2c2 100644
+--- a/site_template.html
++++ b/site_template.html
+@@ -123,7 +123,7 @@ const TXT_COLS=new Set(__TXT_COLS__);
+ const FILTER_FIELD=__FILTER_FIELD__;
+ const SORT_ACTIONS=__SORT_ACTIONS__;
+ const BOOL_COLS=new Set(["pareto","pareto_cost","pareto_cheap","has_free_api"]);
+-const COMBO_COLS=new Set(["cost_per_min","cost_plus_time","score_per_all"]);
++const COMBO_COLS=new Set(["cost_per_min","cost_per_hour","cost_plus_time","score_per_all"]);
+ const STICKY_COL=__STICKY_COL__;
+ let freeOnly=false,frontierMode="all",minScore=null,timeRate=15;
+ // Paid hours per year behind the per-year conversion (40h x 52wk).
+@@ -270,6 +270,7 @@ function comboVal(r,col){
+   if(!COMBOS)return null;
+   const c=rowCost(r),t=rowMinutes(r);
+   if(col==="cost_per_min")return(c!=null&&t>0)?c/t:null;
++  if(col==="cost_per_hour")return(c!=null&&t>0)?c/t*60:null;
+   const blended=(c!=null&&t!=null)?c+t*timeRate/60:null;
+   if(col==="cost_plus_time")return blended;
+   if(col==="score_per_all"){
+@@ -327,6 +328,7 @@ function buildHeader(){
+     const g=colGroup(col);if(g)th.classList.add("gp-"+g);
+     if(TXT_COLS.has(col))th.classList.add("text-col");
+     if(col===STICKY_COL)th.classList.add("sticky-col");
++    if(col==="cost_per_hour")th.title="Average API spend rate while a task runs: cost per task / time per task (in hours). Blank when cost or time is missing. Time is measured on Coding Agents and Agentic Models, estimated on Intelligence Index (All).";
+     if(sortCol===col)th.classList.add(sortDir===1?"asc":"desc");
+     th.addEventListener("click",()=>{
+       if(sortCol===col)sortDir*=-1;
+@@ -370,6 +372,7 @@ function filterAndRender(){
+ }
+ 
+ function fmtNum(v,col){
++  if(col==="cost_per_hour")return "$"+v.toFixed(2);
+   if(col==="total_tokens"||col==="input_tokens"||col==="output_tokens"){
+     return v>=1e6?(v/1e6).toFixed(2)+"M":v>=1e3?(v/1e3).toFixed(1)+"k":(""+v);
+   }
+diff --git a/test_combo_columns.py b/test_combo_columns.py
+index 88d911a..45409d4 100644
+--- a/test_combo_columns.py
++++ b/test_combo_columns.py
+@@ -23,22 +23,39 @@ class ComboColumnsTests(unittest.TestCase):
+     def test_columns_land_after_score_per_cost(self):
+         cols = self.block["columns"]
+         at = cols.index("score_per_cost")
+-        self.assertEqual(cols[at + 1:at + 4],
+-                         ["cost_per_min", "cost_plus_time", "score_per_all"])
++        self.assertEqual(cols[at + 1:at + 5],
++                         ["cost_per_min", "cost_per_hour", "cost_plus_time", "score_per_all"])
+ 
+     def test_labels_and_sort_direction(self):
+         labels = self.block["labels"]
+-        for col in ("cost_per_min", "cost_plus_time", "score_per_all"):
++        for col in ("cost_per_min", "cost_per_hour", "cost_plus_time", "score_per_all"):
+             self.assertIn(col, labels)
+             self.assertIn(col, self.block["highlights"])
++        self.assertEqual(labels["cost_per_hour"], "Cost/hr ($)")
+         self.assertEqual(self.block["highlights"]["cost_per_min"], "lower")
++        self.assertEqual(self.block["highlights"]["cost_per_hour"], "lower")
+         self.assertEqual(self.block["highlights"]["score_per_all"], "higher")
+ 
+     def test_group_follows_score_per_cost(self):
+         self.assertIn("cost_per_min", self.block["col_groups"]["derived"])
++        self.assertIn("cost_per_hour", self.block["col_groups"]["derived"])
+         self.assertEqual([g for g, m in self.block["col_groups"].items()
+                           if "score_per_all" in m], ["derived"])
+ 
++    def test_cost_per_hour_seconds_minutes_missing_and_zero(self):
++        # $4 for 30 minutes = $8/hr; $4 for 1800 seconds = $8/hr.
++        self.assertAlmostEqual(build_site.cost_per_hour(4.0, 1800, "sec"), 8.0)
++        self.assertAlmostEqual(build_site.cost_per_hour(4.0, 30, "min"), 8.0)
++        # Cost pair scaled by 1000: 4000/1000 = $4 for 1200 s = $12/hr.
++        self.assertAlmostEqual(build_site.cost_per_hour(4000, 1200, "sec", 1000), 12.0)
++        # Zero cost is a real zero (free minute costs $0/hr).
++        self.assertEqual(build_site.cost_per_hour(0.0, 60, "sec"), 0.0)
++        # Missing cost, missing time or zero time gives a blank cell, never a number.
++        self.assertIsNone(build_site.cost_per_hour(None, 60, "sec"))
++        self.assertIsNone(build_site.cost_per_hour(4.0, None, "sec"))
++        self.assertIsNone(build_site.cost_per_hour(4.0, 0, "sec"))
++        self.assertIsNone(build_site.cost_per_hour(4.0, 0, "min"))
++
+     def test_browser_metadata(self):
+         self.assertEqual(self.block["combos"],
+                          {"cost": ["cost"], "cost_scale": 1, "time": "minutes",
