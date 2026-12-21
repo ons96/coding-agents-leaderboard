@@ -1,6 +1,7 @@
 model,creator,elo,ci_lower,ci_upper,appearances,release_date,price_per_1m_characters,voice_count,open_weights
 Qwen-Audio-3.1-TTS-Plus,Alibaba,1358.94,1341.94,1375.94,1601,2026-10-21,19.31,8,False
 Eleven v4 Turbo,ElevenLabs,1346.06,1333.06,1359.06,3407,2026-09-28,40.0,8,False
+voxtral-mini-tts-3-1,Mistral,1344.25,1327.25,1361.25,1775,2026-12-21,13.0,8,False
 Eleven v4,ElevenLabs,1341.37,1328.37,1354.37,3700,2026-09-28,80.0,8,False
 Fish Audio S3 Pro,Fish Audio,1339.91,1321.91,1357.91,1479,2026-12-02,15.0,8,False
 MOSS-TTS-2.0-Pro-Preview,MOSS AI,1309.96,1293.96,1325.96,2042,2026-12-15,2.99,8,False

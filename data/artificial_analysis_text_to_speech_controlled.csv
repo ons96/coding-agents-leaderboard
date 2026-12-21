@@ -1,13 +1,14 @@
 model,creator,elo,ci_lower,ci_upper,appearances,release_date,price_per_1m_characters,voice_count,open_weights
 QwenAudio4-TTS-Preview,Alibaba,1263.36,1246.36,1280.36,2145,2026-12-11,19.31,,False
 MOSS-TTS-2.0-Pro-Preview,MOSS AI,1247.86,1230.86,1264.86,1891,2026-12-15,2.99,,False
+Qwen-Audio-3.1-TTS-Flash,Alibaba,1222.92,1205.92,1239.92,1735,2026-09-18,1.56,,False
 Qwen-Audio-3.1-TTS-Plus,Alibaba,1216.56,1201.56,1231.56,2465,2026-10-21,19.31,,False
 Seed TTS 3.0,ByteDance Seed,1214.89,1197.89,1231.89,1816,2026-12-01,20.0,,False
 HeyGen Voice,HeyGen,1189.45,1178.45,1200.45,3981,2026-10-09,30.0,,False
 HeyGen Voice Turbo,HeyGen,1189.24,1176.24,1202.24,3724,2026-10-21,4.0,,False
-Qwen-Audio-3.1-TTS-Flash,Alibaba,1187.51,1172.51,1202.51,2444,2026-09-18,1.56,,False
 Simba 3.5,SpeechifyAI,1184.11,1171.11,1197.11,3185,2026-11-03,6.58,,False
 Fish Audio S3 Pro,Fish Audio,1174.92,1159.92,1189.92,2049,2026-12-02,15.0,,False
+voxtral-mini-tts-3-1,Mistral,1167.73,1151.73,1183.73,1652,2026-12-21,13.0,,False
 Sonic 3.6,Cartesia,1160.35,1150.35,1170.35,5257,2026-08-17,49.0,,False
 Eleven v4,ElevenLabs,1159.06,1149.06,1169.06,4360,2026-09-28,80.0,,False
 Eleven v4 Turbo,ElevenLabs,1158.89,1148.89,1168.89,4452,2026-09-28,40.0,,False
