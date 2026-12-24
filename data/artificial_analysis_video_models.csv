@@ -1,6 +1,7 @@
 model,creator,elo,ci_lower,ci_upper,appearances,release_date,price_per_minute,is_current,open_weights_url
 Kling 4.5 Preview,KlingAI,1269.37,1254.37,1284.37,4842,2026-12-14,14.76,True,
 Muse Video 2 (720p),Meta,1261.5,1248.5,1274.5,6289,2026-12-16,4.8,True,
+Dreamina Seedance 2.6,ByteDance Seed,1237.62,1223.62,1251.62,4480,2026-12-16,37.32,True,
 PixVerse V7,PixVerse,1208.04,1195.04,1221.04,5956,2026-12-15,8.448,True,
 HappyWan,Alibaba,1197.46,1183.46,1211.46,4350,2026-12-07,12.0,True,
 Agnes Video 3.0 Preview,Sapiens AI,1174.12,1162.12,1186.12,7464,2026-12-08,4.8,True,
