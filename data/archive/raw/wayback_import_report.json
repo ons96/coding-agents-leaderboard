@@ -1,0 +1,154 @@
+[
+  {
+    "url": "https://artificialanalysis.ai/agents/coding-agents",
+    "month": "2026-04",
+    "status": "no_snapshot"
+  },
+  {
+    "url": "https://artificialanalysis.ai/agents/coding-agents",
+    "month": "2026-05",
+    "status": "ingested",
+    "timestamp": "20260511185233",
+    "snapshot_id": 277,
+    "rows": 0,
+    "raw_path": "data/archive/raw/wayback/coding_agents_2026-05-11_3ae32e39.html.gz"
+  },
+  {
+    "url": "https://artificialanalysis.ai/agents/coding-agents",
+    "month": "2026-06",
+    "status": "ingested",
+    "timestamp": "20260601003841",
+    "snapshot_id": 278,
+    "rows": 0,
+    "raw_path": "data/archive/raw/wayback/coding_agents_2026-06-01_fd4478f6.html.gz"
+  },
+  {
+    "url": "https://artificialanalysis.ai/agents/coding-agents",
+    "month": "2026-07",
+    "status": "ingested",
+    "timestamp": "20260701153147",
+    "snapshot_id": 279,
+    "rows": 0,
+    "raw_path": "data/archive/raw/wayback/coding_agents_2026-07-01_0865cd24.html.gz"
+  },
+  {
+    "url": "https://artificialanalysis.ai/agents/coding-agents",
+    "month": "2026-08",
+    "status": "error",
+    "timestamp": "20260801041726",
+    "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFOUND"
+  },
+  {
+    "url": "https://artificialanalysis.ai/agents/coding-agents",
+    "month": "2026-09",
+    "status": "ingested",
+    "timestamp": "20260901152241",
+    "snapshot_id": 280,
+    "rows": 0,
+    "raw_path": "data/archive/raw/wayback/coding_agents_2026-09-01_bf3110c4.html.gz"
+  },
+  {
+    "url": "https://artificialanalysis.ai/agents/coding-agents",
+    "month": "2026-10",
+    "status": "ingested",
+    "timestamp": "20261001030018",
+    "snapshot_id": 281,
+    "rows": 0,
+    "raw_path": "data/archive/raw/wayback/coding_agents_2026-10-01_a4c51349.html.gz"
+  },
+  {
+    "url": "https://artificialanalysis.ai/agents/coding-agents",
+    "month": "2026-11",
+    "status": "ingested",
+    "timestamp": "20261101010242",
+    "snapshot_id": 282,
+    "rows": 0,
+    "raw_path": "data/archive/raw/wayback/coding_agents_2026-11-01_32e3145a.html.gz"
+  },
+  {
+    "url": "https://artificialanalysis.ai/agents/coding-agents",
+    "month": "2026-12",
+    "status": "ingested",
+    "timestamp": "20261201010035",
+    "snapshot_id": 283,
+    "rows": 0,
+    "raw_path": "data/archive/raw/wayback/coding_agents_2026-12-01_abdf164c.html.gz"
+  },
+  {
+    "url": "https://artificialanalysis.ai/leaderboards/models",
+    "month": "2026-04",
+    "status": "ingested",
+    "timestamp": "20260401140356",
+    "snapshot_id": 284,
+    "rows": 0,
+    "raw_path": "data/archive/raw/wayback/agentic_models_2026-04-01_cb0d579e.html.gz"
+  },
+  {
+    "url": "https://artificialanalysis.ai/leaderboards/models",
+    "month": "2026-05",
+    "status": "ingested",
+    "timestamp": "20260501032423",
+    "snapshot_id": 285,
+    "rows": 0,
+    "raw_path": "data/archive/raw/wayback/agentic_models_2026-05-01_2d21aeb0.html.gz"
+  },
+  {
+    "url": "https://artificialanalysis.ai/leaderboards/models",
+    "month": "2026-06",
+    "status": "ingested",
+    "timestamp": "20260601025529",
+    "snapshot_id": 286,
+    "rows": 0,
+    "raw_path": "data/archive/raw/wayback/agentic_models_2026-06-01_d7616b8a.html.gz"
+  },
+  {
+    "url": "https://artificialanalysis.ai/leaderboards/models",
+    "month": "2026-07",
+    "status": "ingested",
+    "timestamp": "20260701120956",
+    "snapshot_id": 287,
+    "rows": 0,
+    "raw_path": "data/archive/raw/wayback/agentic_models_2026-07-01_8a663f0a.html.gz"
+  },
+  {
+    "url": "https://artificialanalysis.ai/leaderboards/models",
+    "month": "2026-08",
+    "status": "ingested",
+    "timestamp": "20260801032331",
+    "snapshot_id": 288,
+    "rows": 0,
+    "raw_path": "data/archive/raw/wayback/agentic_models_2026-08-01_ea80082c.html.gz"
+  },
+  {
+    "url": "https://artificialanalysis.ai/leaderboards/models",
+    "month": "2026-09",
+    "status": "ingested",
+    "timestamp": "20260901032805",
+    "snapshot_id": 289,
+    "rows": 0,
+    "raw_path": "data/archive/raw/wayback/agentic_models_2026-09-01_a6bc3ca3.html.gz"
+  },
+  {
+    "url": "https://artificialanalysis.ai/leaderboards/models",
+    "month": "2026-10",
+    "status": "error",
+    "timestamp": "20261002174155",
+    "note": "field larger than field limit (131072)"
+  },
+  {
+    "url": "https://artificialanalysis.ai/leaderboards/models",
+    "month": "2026-11",
+    "status": "ingested",
+    "timestamp": "20261101010321",
+    "snapshot_id": 290,
+    "rows": 0,
+    "raw_path": "data/archive/raw/wayback/agentic_models_2026-11-01_c44a530c.html.gz"
+  },
+  {
+    "url": "https://artificialanalysis.ai/leaderboards/models",
+    "month": "2026-12",
+    "status": "error",
+    "timestamp": "20261201005033",
+    "note": "field larger than field limit (131072)"
+  }
+]

@@ -252,3 +252,33 @@ models): cost measured/est median 34.4x (IQR 23.5-55.6), time 13.0x (IQR
 for agentic-task spend; ranking models by est cost is reliable. Rerun
 `calibrate_estimates.py` after any fresh scrape (new models, price or suite
 changes) to confirm the factors still hold.
+
+## Historical archive
+
+The daily job also keeps a growing history of AA model data. The archive is a
+SQLite database at `data/archive/aa_archive.db` (not committed; rebuilt on
+every run), raw payloads under `data/archive/raw/`, and exports under
+`data/archive/exports/` (CSV + JSON, committed). See
+[`docs/specs/historical-archive.md`](docs/specs/historical-archive.md) for the
+provenance classes, reconstruction method and limitations.
+
+```bash
+python history_archive.py ingest-current   # snapshot the 4 CSVs in data/
+python history_archive.py import-git       # backfill from git history of data/*.csv
+python history_archive.py import-raw       # re-ingest stored raw payloads (no network)
+python history_archive.py import-wayback --from 2026-04 --to 2026-12 --sleep 3
+python history_archive.py recover          # fill gaps: history -> reconstruct -> unavailable
+python history_archive.py export           # write CSV + JSON exports
+python history_archive.py status           # counts by dataset, provenance, missing
+AA_API_KEY=... python aa_api_collect.py    # official Data API v2 (optional)
+```
+
+Exports:
+
+| File | Contents |
+|---|---|
+| `aa_models.csv` / `.json` | one row per model, current and retired, latest values with provenance and missing fields, plus newest measured cost/time ever seen and newest index score from any version (with date and version; index versions are not comparable) |
+| `aa_measurements_history.csv` / `.json.gz` | every stored observation with timestamp, source, provenance, methodology |
+| `aa_benchmark_scores.csv` / `.json.gz` | per-benchmark scores with `comparable_group` |
+| `aa_benchmark_versions.csv` / `.json` | benchmark versions and comparability notes |
+| `aa_missing_data.json` | missing cost/time per model with recovery status and reason |

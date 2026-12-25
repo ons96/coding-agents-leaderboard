@@ -30,29 +30,33 @@ def _extract_initial_models(html: str) -> list[dict]:
     pushes = re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', html)
     for block in pushes:
         decoded = block.encode().decode("unicode_escape")
-        # Check for 'initialModels' or 'models' as the primary data array key
-        for key in ["initialModels", "models"]:
-            for m in re.finditer(f'"{key}":\\s*\\[', decoded):
-                start = m.end() - 1
-                depth = 0
-                end = start
-                for i, ch in enumerate(decoded[start:], start):
-                    if ch == "[":
-                        depth += 1
-                    elif ch == "]":
-                        depth -= 1
-                        if depth == 0:
-                            end = i + 1
-                            break
-                try:
-                    arr = json.loads(decoded[start:end])
-                except json.JSONDecodeError:
-                    continue
-                if isinstance(arr, list) and arr and isinstance(arr[0], dict):
-                    # Accept arrays of model dicts carrying at least a slug.
-                    # Newer AA pages dropped the 'id' field; slug is enough.
-                    if "slug" in arr[0]:
-                        return arr
+        # Newer payloads keep the inner JSON escaped twice (\"initialModels\"),
+        # so try both the raw decoded text and the unescaped text.
+        for text in (decoded, decoded.replace('\\"', '"')):
+            # Check for 'initialModels' or 'models' as the primary data array key
+            for key in ["initialModels", "models"]:
+                for m in re.finditer(f'"{key}"\\s*:\\s*\\[', text):
+                    start = m.end() - 1
+                    depth = 0
+                    end = start
+                    for i, ch in enumerate(text[start:], start):
+                        if ch == "[":
+                            depth += 1
+                        elif ch == "]":
+                            depth -= 1
+                            if depth == 0:
+                                end = i + 1
+                                break
+                    try:
+                        arr = json.loads(text[start:end])
+                    except json.JSONDecodeError:
+                        continue
+                    if isinstance(arr, list) and arr and isinstance(arr[0], dict):
+                        # Accept arrays of model dicts carrying at least a slug
+                        # (or release.slug, as on /leaderboards/models).
+                        first = arr[0]
+                        if "slug" in first or isinstance(first.get("release"), dict):
+                            return arr
     return []
 
 
@@ -117,7 +121,8 @@ def parse_models(html: str) -> list[dict]:
     """Parse the raw HTML into a flat list of normalized model records.
 
     Handles both 'capabilities' pages (with cost/token metrics)
-    and 'intelligence-index' pages (which may have less detailed metrics).
+    and 'intelligence-index' / 'leaderboards' pages (which carry the index,
+    measured index cost/time, prices, speed and per-benchmark scores directly).
     """
     raw = _extract_initial_models(html)
     if not raw:
@@ -131,23 +136,33 @@ def parse_models(html: str) -> list[dict]:
         cost_total, cost_input, cost_output, cost_reasoning = _metric_parts(row.get("costPerTask"))
         tok_output, tok_answer, tok_reasoning = _token_parts(row.get("outputTokensPerTask"))
         eval_total, _, _, _ = _metric_parts(row.get("evalCost"))
+        release = row.get("release") if isinstance(row.get("release"), dict) else {}
 
-        # Intelligence index might use 'intelligenceIndex' directly or in a different field.
-        # We attempt to normalize.
+        if cost_total is None:
+            cost_total = _number(row.get("intelligenceIndexCostPerTask"))
+        avg_time = _number(row.get("timePerTaskSeconds"))
+        if avg_time is None:
+            avg_time = _number(row.get("intelligenceIndexTimePerTask"))
+        creator_name = _creator_field(row.get("creator"), "name") or row.get("modelCreatorName")
+        creator_slug = _creator_field(row.get("creator"), "slug")
+        scores = row.get("scores")
+
         models.append(
             {
                 "id": row.get("id"),
-                "slug": row.get("slug"),
+                "slug": row.get("slug") or (release.get("slug") if release else None),
                 "model": row.get("name"),
                 "short_name": row.get("shortName"),
-                "creator": _creator_field(row.get("creator"), "name"),
-                "creator_slug": _creator_field(row.get("creator"), "slug"),
+                "creator": creator_name,
+                "creator_slug": creator_slug,
                 "intelligence_index": row.get("intelligenceIndex"),
+                "intelligence_index_is_estimated": row.get("intelligenceIndexIsEstimated"),
                 "headline_value": row.get("headlineValue"),
                 "is_reasoning": row.get("isReasoning"),
                 "release_date": row.get("releaseDate"),
-                "size_class": row.get("sizeClass"),
+                "size_class": row.get("sizeClass") or row.get("paramClass"),
                 "is_open_weights": row.get("isOpenWeights"),
+                "deprecated": row.get("deprecated"),
                 "cost_per_task_usd": cost_total,
                 "cost_input_usd": cost_input,
                 "cost_output_usd": cost_output,
@@ -156,7 +171,12 @@ def parse_models(html: str) -> list[dict]:
                 "answer_tokens": tok_answer,
                 "reasoning_tokens": tok_reasoning,
                 "eval_cost_usd": eval_total,
-                "avg_execution_time_sec": row.get("timePerTaskSeconds"),
+                "avg_execution_time_sec": avg_time,
+                "input_price_per_1m": _number(row.get("price1mInputTokens")),
+                "output_price_per_1m": _number(row.get("price1mOutputTokens")),
+                "cache_hit_price_per_1m": _number(row.get("cacheHitPrice")),
+                "output_speed_tps": _number(row.get("outputSpeed")),
+                "scores": scores if isinstance(scores, dict) else None,
             }
         )
 

@@ -4,3 +4,9 @@ __pycache__/
 venv/
 *.log
 .DS_Store
+
+# Archive DB is rebuilt from git history + raw payloads (see history_archive.py)
+data/archive/aa_archive.db
+data/archive/aa_archive.db-journal
+data/archive/aa_archive.db-wal
+data/archive/aa_archive.db-shm
