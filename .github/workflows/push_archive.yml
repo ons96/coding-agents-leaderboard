@@ -37,30 +37,14 @@ jobs:
       - name: Run full test suite
         run: python -m pytest -q
 
-      - name: Commit archive and remove temporary files
+      - name: Commit archive and remove temporary helper
         run: |
-          set +e
-          {
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git rm -q .github/workflows/push_archive.yml .github/archive_push_gen.py
-            git add -A
-            git status --short | sed -n '1,80p'
-            git commit -m "Add historical AA archive with provenance, reconstruction, exports and latest-value columns"
-            git fetch origin main
-            git rebase origin/main
-            git push origin HEAD:main
-          } > /tmp/step.log 2>&1
-          code=$?
-          set -e
-          cat /tmp/step.log
-          if [ "$code" -ne 0 ]; then
-            python - <<'PY'
-          import base64
-          log = open("/tmp/step.log", "rb").read()
-          enc = base64.b64encode(log).decode()
-          for i in range(0, len(enc), 700):
-              print(f"::error::LOG{i // 700:03d}:{enc[i:i+700]}")
-          PY
-            exit "$code"
-          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/archive_push_gen.py
+          git add -A
+          git status --short | sed -n '1,80p'
+          git commit -m "Add historical AA archive with provenance, reconstruction, exports and latest-value columns"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
