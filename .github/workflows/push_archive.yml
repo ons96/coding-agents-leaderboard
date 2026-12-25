@@ -43,7 +43,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git rm -q .github/workflows/push_archive.yml .github/archive_push_gen.py
           git add -A
-          git status --short | head -80
+          git status --short | sed -n '1,80p'
           git commit -m "Add historical AA archive with provenance, reconstruction, exports and latest-value columns"
           git fetch origin main
           git rebase origin/main
