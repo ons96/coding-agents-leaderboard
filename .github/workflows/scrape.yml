@@ -81,6 +81,30 @@ jobs:
       - name: Build GitHub Pages site
         run: python build_site.py
 
+      - name: Collect official AA Data API data (optional)
+        # Needs the repository secret AA_API_KEY. Without it the script prints
+        # a skip message and exits 0; the website snapshot path still runs.
+        continue-on-error: true
+        env:
+          AA_API_KEY: ${{ secrets.AA_API_KEY }}
+        run: python aa_api_collect.py
+
+      - name: Backfill archive from git history and stored raw payloads
+        # The SQLite DB is not committed (data/archive/aa_archive.db is
+        # gitignored): it is rebuilt every run from the CSVs in git history
+        # plus the committed raw payloads under data/archive/raw/.
+        run: |
+          python history_archive.py import-git
+          python history_archive.py import-raw
+
+      - name: Snapshot current AA data and recover missing values
+        run: |
+          python history_archive.py ingest-current
+          python history_archive.py recover
+
+      - name: Export unified archive data (CSV + JSON)
+        run: python history_archive.py export
+
       - name: Record new AA source baseline
         run: python check_aa_change.py --mode record
 
