@@ -56,6 +56,123 @@ def models_from_payload(data):
     return []
 
 
+def _rsc_text(html: str) -> str:
+    """Join the decoded Next.js RSC flight chunks."""
+    pushes = re.findall(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)', html)
+    parts = []
+    for raw in pushes:
+        try:
+            parts.append(json.loads(raw))
+        except json.JSONDecodeError:
+            continue
+    return "".join(parts)
+
+
+def models_from_rsc(html: str) -> list:
+    """Extract `initialModels` from the RSC payload of /leaderboards/models.
+
+    2026-12-26: AA dropped the encrypted-dataset manifest from that page and
+    renders the leaderboard from the flight payload instead. The array carries
+    intelligenceIndex plus cost and time per task for every model.
+    """
+    text = _rsc_text(html)
+    if not text:
+        return []
+    key = '"initialModels":'
+    start = text.find(key)
+    while start != -1:
+        i = text.find("[", start + len(key))
+        if i == -1:
+            return []
+        depth = 0
+        instr = False
+        esc = False
+        j = i
+        while j < len(text):
+            ch = text[j]
+            if instr:
+                if esc:
+                    esc = False
+                elif ch == "\\":
+                    esc = True
+                elif ch == '"':
+                    instr = False
+            else:
+                if ch == '"':
+                    instr = True
+                elif ch == "[":
+                    depth += 1
+                elif ch == "]":
+                    depth -= 1
+                    if depth == 0:
+                        break
+            j += 1
+        if depth == 0:
+            try:
+                rows = json.loads(text[i:j + 1])
+            except json.JSONDecodeError:
+                rows = []
+            out = []
+            for r in rows:
+                if not isinstance(r, dict) or not (r.get("name") or (r.get("release") or {}).get("name")):
+                    continue
+                rel = r.get("release") or {}
+                row = {
+                    "id": r.get("id"),
+                    "name": r.get("name") or rel.get("name"),
+                    "shortName": r.get("shortName"),
+                    "creator": r.get("modelCreatorName"),
+                    "isReasoning": r.get("isReasoning"),
+                    "isOpenWeights": r.get("isOpenWeights"),
+                    "deprecated": r.get("deprecated"),
+                    "intelligenceIndex": r.get("intelligenceIndex"),
+                    "modelCreatorColor": r.get("modelCreatorColor"),
+                    "modelCreatorLogo": r.get("modelCreatorLogo"),
+                    "modelCreatorName": r.get("modelCreatorName"),
+                    "contextWindowTokens": r.get("contextWindowTokens"),
+                    "parameters": r.get("parameters"),
+                    "priceClass": r.get("priceClass"),
+                    "omniscience": r.get("omniscience"),
+                    "price1mInputTokens": r.get("price1mInputTokens"),
+                    "price1mOutputTokens": r.get("price1mOutputTokens"),
+                    "cacheHitPrice": r.get("cacheHitPrice"),
+                    "cacheWritePrice": r.get("cacheWritePrice"),
+                    "intelligenceIndexCostPerTask": r.get("intelligenceIndexCostPerTask"),
+                    "intelligenceIndexTimePerTask": r.get("intelligenceIndexTimePerTask"),
+                    "release": rel,
+                    "scores": r.get("scores"),
+                    "suffix": r.get("suffix"),
+                }
+                out.append({k: v for k, v in row.items() if v is not None})
+            if out:
+                return out
+        start = text.find(key, start + len(key))
+    return []
+
+
+def models_from_page(html: str) -> tuple:
+    """Return (models, source). Prefer the encrypted manifest, else RSC data."""
+    norm = html.replace('\\"', '"')
+    m = re.search(r'"manifest":\{"path":"([^"]+\.txt)","key":"([0-9a-f]{64})"\}', norm)
+    if m:
+        path, keyhex = m.group(1), m.group(2)
+        print(f"manifest: {path} key={keyhex[:12]}...", file=sys.stderr)
+        blob = get("https://artificialanalysis.ai" + path)
+        print(f"blob bytes: {len(blob)}", file=sys.stderr)
+        from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+        key = bytes.fromhex(keyhex)
+        iv = hashlib.sha256(key).digest()[:12]
+        raw = gzip.decompress(AESGCM(key).decrypt(iv, blob, None))
+        rows = models_from_payload(json.loads(raw))
+        if rows:
+            return rows, "manifest"
+        print("manifest payload carried no model rows; trying RSC initialModels", file=sys.stderr)
+    rows = models_from_rsc(html)
+    if rows:
+        return rows, "rsc-initialModels"
+    return [], "none"
+
+
 def assign_slugs(models, known=None):
     """Give every model a unique slug, reusing published ones where possible.
 
@@ -173,25 +290,12 @@ def est_metrics(m: dict) -> dict:
 def main() -> None:
     page_url = sys.argv[sys.argv.index("--page-url") + 1] if "--page-url" in sys.argv else DEFAULT_URL
     out = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else "/tmp/opencode/aa-intel-630.csv"
-    html = get(page_url).decode("utf-8", errors="replace").replace('\\"', '"')
-    m = re.search(r'"manifest":\{"path":"([^"]+\.txt)","key":"([0-9a-f]{64})"\}', html)
-    if not m:
-        sys.exit("ERROR: manifest not found in page HTML (site changed?)")
-    path, keyhex = m.group(1), m.group(2)
-    print(f"manifest: {path} key={keyhex[:12]}...", file=sys.stderr)
-    blob = get("https://artificialanalysis.ai" + path)
-    print(f"blob bytes: {len(blob)}", file=sys.stderr)
-
-    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
-    key = bytes.fromhex(keyhex)
-    iv = hashlib.sha256(key).digest()[:12]
-    raw = gzip.decompress(AESGCM(key).decrypt(iv, blob, None))
-    data = json.loads(raw)
-    models = models_from_payload(data)
+    html = get(page_url).decode("utf-8", errors="replace")
+    models, source = models_from_page(html)
     if not models:
-        sys.exit("ERROR: decrypted payload carried no model rows (shape changed again?)")
+        sys.exit("ERROR: no model rows in manifest or RSC initialModels (site changed?)")
     assign_slugs(models, load_known_slugs(out))
-    print(f"models: {len(models)} ({sum(1 for r in models if r.get('intelligenceIndex') is not None)} scored)", file=sys.stderr)
+    print(f"source: {source}; models: {len(models)} ({sum(1 for r in models if r.get('intelligenceIndex') is not None)} scored)", file=sys.stderr)
 
     cols = ["id", "slug", "name", "shortName", "creator", "releaseDate", "sizeClass",
             "isReasoning", "isOpenWeights", "deprecated",
