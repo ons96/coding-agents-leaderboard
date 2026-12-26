@@ -1,8 +1,8 @@
 model,creator,elo,ci_lower,ci_upper,appearances,release_date,price_per_1m_characters,voice_count,open_weights
 QwenAudio4-TTS-Preview,Alibaba,1264.96,1247.96,1281.96,2182,2026-12-11,19.31,,False
 MOSS-TTS-2.0-Pro-Preview,MOSS AI,1245.18,1228.18,1262.18,1923,2026-12-15,2.99,,False
+Seed TTS 3.0,ByteDance Seed,1234.55,1218.55,1250.55,2445,2026-12-01,,,False
 Qwen-Audio-3.1-TTS-Flash,Alibaba,1220.85,1203.85,1237.85,1768,2026-09-18,1.56,,False
-Seed TTS 3.0,ByteDance Seed,1214.58,1197.58,1231.58,1816,2026-12-01,20.0,,False
 Qwen-Audio-3.1-TTS-Plus,Alibaba,1214.3,1200.3,1228.3,2491,2026-10-21,19.31,,False
 HeyGen Voice,HeyGen,1190.45,1179.45,1201.45,4009,2026-10-09,30.0,,False
 HeyGen Voice Turbo,HeyGen,1188.42,1176.42,1200.42,3749,2026-10-21,4.0,,False
