@@ -5,6 +5,6 @@ const HIGHLIGHTS={"cyber_index": "higher", "intelligence_index": "higher", "cwe_
 const COL_GROUPS={"identity": ["model"], "quality": ["cyber_index", "intelligence_index", "cwe_bench", "deepsecbench", "cybergym", "refusal_rate"], "cost_speed": ["cost_per_task_usd", "eval_time", "score_per_cost"]};
 const GROUP_ORDER=["identity", "quality", "cost_speed"];
 const GROUP_LABELS={"identity": "Model", "quality": "Quality", "cost_speed": "Cost & Speed"};
-const META={"url": "https://artificialanalysis.ai/evaluations/artificial-analysis-cyber-index", "scrape_date": "2026-12-26T05:57:48.214233+00:00", "row_count": 27};
+const META={"url": "https://artificialanalysis.ai/evaluations/artificial-analysis-cyber-index", "scrape_date": "2026-12-26T12:49:11.733806+00:00", "row_count": 27};
 const FRONTIER=null;
 const COMBOS=null;
