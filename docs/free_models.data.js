@@ -5,6 +5,6 @@ const HIGHLIGHTS={"score_per_minute": "higher", "intelligenceIndex": "higher", "
 const COL_GROUPS={"identity": ["model", "free_access"], "derived": ["score_per_minute", "intelligenceIndex", "weak_task_pct", "weak_task_name", "est_time_per_task_min", "outputSpeed", "pareto"]};
 const GROUP_ORDER=["identity", "derived"];
 const GROUP_LABELS={"identity": "Identity & Access", "derived": "Quality & Speed"};
-const META={"row_count": 5, "scrape_date": "2026-12-27T04:54:15.600239+00:00"};
+const META={"row_count": 5, "scrape_date": "2026-12-27T12:59:56.050255+00:00"};
 const FRONTIER={"score": "intelligenceIndex", "time": "est_time_per_task_min", "complete": ["intelligenceIndex", "score_per_minute"], "cost": false, "filters": [{"value": "pareto_time", "col": "pareto", "label": "Pareto: fastest per Index", "sort": "est_time_per_task_min"}]};
 const COMBOS=null;

@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-27T04:54:39.866358+00:00",
+  "generated_at": "2026-12-27T13:00:19.035919+00:00",
   "versions": [
     {
       "benchmark": "aa-3d",
@@ -66,10 +66,10 @@
       "benchmark": "aa_coding_agent_index",
       "benchmark_family": "aa_coding_agent_index",
       "benchmark_version": "unversioned",
-      "observations": 1038,
+      "observations": 949,
       "models": 178,
       "first_seen": "2026-05-11T18:52:33+00:00",
-      "last_seen": "2026-12-27T04:54:10.515358+00:00",
+      "last_seen": "2026-12-27T04:54:48Z",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"

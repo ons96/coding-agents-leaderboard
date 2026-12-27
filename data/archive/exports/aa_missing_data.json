@@ -1,16 +1,176 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-27T04:54:39.866358+00:00",
+  "generated_at": "2026-12-27T13:00:19.035919+00:00",
   "missing": [
     {
       "id": 1,
+      "model_id": "gpt-6-2-astra-high",
+      "metric": "cost_per_task_usd",
+      "as_of_snapshot": 86,
+      "status": "recovered",
+      "recovered_from": "snapshot 283 at 2026-12-18T12:27:49Z (git_history)",
+      "note": "measured value exists in archive history but not in the latest catalogue; see observations history",
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
+    },
+    {
+      "id": 2,
+      "model_id": "gpt-6-2-astra-high",
+      "metric": "time_per_task_sec",
+      "as_of_snapshot": 86,
+      "status": "recovered",
+      "recovered_from": "snapshot 283 at 2026-12-18T12:27:49Z (git_history)",
+      "note": "measured value exists in archive history but not in the latest catalogue; see observations history",
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
+    },
+    {
+      "id": 3,
+      "model_id": "gpt-6-2-astra-low",
+      "metric": "cost_per_task_usd",
+      "as_of_snapshot": 86,
+      "status": "recovered",
+      "recovered_from": "snapshot 84 at 2026-12-24T13:40:00Z (git_history)",
+      "note": "measured value exists in archive history but not in the latest catalogue; see observations history",
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
+    },
+    {
+      "id": 4,
+      "model_id": "gpt-6-2-astra-low",
+      "metric": "time_per_task_sec",
+      "as_of_snapshot": 86,
+      "status": "recovered",
+      "recovered_from": "snapshot 84 at 2026-12-24T13:40:00Z (git_history)",
+      "note": "measured value exists in archive history but not in the latest catalogue; see observations history",
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
+    },
+    {
+      "id": 5,
+      "model_id": "gpt-6-2-astra-medium",
+      "metric": "cost_per_task_usd",
+      "as_of_snapshot": 86,
+      "status": "recovered",
+      "recovered_from": "snapshot 283 at 2026-12-18T12:27:49Z (git_history)",
+      "note": "measured value exists in archive history but not in the latest catalogue; see observations history",
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
+    },
+    {
+      "id": 6,
+      "model_id": "gpt-6-2-astra-medium",
+      "metric": "time_per_task_sec",
+      "as_of_snapshot": 86,
+      "status": "recovered",
+      "recovered_from": "snapshot 283 at 2026-12-18T12:27:49Z (git_history)",
+      "note": "measured value exists in archive history but not in the latest catalogue; see observations history",
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
+    },
+    {
+      "id": 7,
+      "model_id": "gpt-6-2-astra-xhigh",
+      "metric": "cost_per_task_usd",
+      "as_of_snapshot": 86,
+      "status": "recovered",
+      "recovered_from": "snapshot 283 at 2026-12-18T12:27:49Z (git_history)",
+      "note": "measured value exists in archive history but not in the latest catalogue; see observations history",
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
+    },
+    {
+      "id": 8,
+      "model_id": "gpt-6-2-astra-xhigh",
+      "metric": "time_per_task_sec",
+      "as_of_snapshot": 86,
+      "status": "recovered",
+      "recovered_from": "snapshot 283 at 2026-12-18T12:27:49Z (git_history)",
+      "note": "measured value exists in archive history but not in the latest catalogue; see observations history",
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
+    },
+    {
+      "id": 9,
+      "model_id": "kimi-k3-1-pro-high",
+      "metric": "cost_per_task_usd",
+      "as_of_snapshot": 86,
+      "status": "recovered",
+      "recovered_from": "snapshot 79 at 2026-12-19T11:50:19Z (git_history)",
+      "note": "measured value exists in archive history but not in the latest catalogue; see observations history",
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
+    },
+    {
+      "id": 10,
+      "model_id": "kimi-k3-1-pro-high",
+      "metric": "time_per_task_sec",
+      "as_of_snapshot": 86,
+      "status": "recovered",
+      "recovered_from": "snapshot 79 at 2026-12-19T11:50:19Z (git_history)",
+      "note": "measured value exists in archive history but not in the latest catalogue; see observations history",
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
+    },
+    {
+      "id": 11,
+      "model_id": "mistral-large-4-medium",
+      "metric": "cost_per_task_usd",
+      "as_of_snapshot": 86,
+      "status": "recovered",
+      "recovered_from": "snapshot 283 at 2026-12-18T12:27:49Z (git_history)",
+      "note": "measured value exists in archive history but not in the latest catalogue; see observations history",
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
+    },
+    {
+      "id": 12,
+      "model_id": "mistral-large-4-medium",
+      "metric": "time_per_task_sec",
+      "as_of_snapshot": 86,
+      "status": "recovered",
+      "recovered_from": "snapshot 283 at 2026-12-18T12:27:49Z (git_history)",
+      "note": "measured value exists in archive history but not in the latest catalogue; see observations history",
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
+    },
+    {
+      "id": 13,
       "model_id": "muse-wonder-full-max",
       "metric": "cost_per_task_usd",
-      "as_of_snapshot": 312,
+      "as_of_snapshot": 86,
       "status": "unavailable",
       "recovered_from": null,
       "note": "no measured history and insufficient inputs to reconstruct: missing input_price_per_1m, output_price_per_1m",
-      "updated_at": "2026-12-27T04:54:39.725115+00:00"
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
+    },
+    {
+      "id": 14,
+      "model_id": "qwen3-8-max",
+      "metric": "cost_per_task_usd",
+      "as_of_snapshot": 86,
+      "status": "recovered",
+      "recovered_from": "snapshot 283 at 2026-12-18T12:27:49Z (git_history)",
+      "note": "measured value exists in archive history but not in the latest catalogue; see observations history",
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
+    },
+    {
+      "id": 15,
+      "model_id": "qwen3-8-max",
+      "metric": "time_per_task_sec",
+      "as_of_snapshot": 86,
+      "status": "recovered",
+      "recovered_from": "snapshot 283 at 2026-12-18T12:27:49Z (git_history)",
+      "note": "measured value exists in archive history but not in the latest catalogue; see observations history",
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
+    },
+    {
+      "id": 16,
+      "model_id": "step-5-preview",
+      "metric": "cost_per_task_usd",
+      "as_of_snapshot": 86,
+      "status": "recovered",
+      "recovered_from": "snapshot 283 at 2026-12-18T12:27:49Z (git_history)",
+      "note": "measured value exists in archive history but not in the latest catalogue; see observations history",
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
+    },
+    {
+      "id": 17,
+      "model_id": "step-5-preview",
+      "metric": "time_per_task_sec",
+      "as_of_snapshot": 86,
+      "status": "recovered",
+      "recovered_from": "snapshot 283 at 2026-12-18T12:27:49Z (git_history)",
+      "note": "measured value exists in archive history but not in the latest catalogue; see observations history",
+      "updated_at": "2026-12-27T13:00:18.902054+00:00"
     }
   ]
 }
