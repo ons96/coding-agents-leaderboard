@@ -110,7 +110,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/agents/coding-agents?agents=claude-code-fable-5-1-max-with-fallback%2Ccodex-gpt-5-5-xhigh%2Ckimi-code-cli-kimi-k3%2Cclaude-code-opus-4-8-xhigh%2Ccodex-gpt-5-5-medium%2Cclaude-code-opus-5-low%2Cclaude-code-glm-5-2%2Cmuse-code-muse-spark-1-3-max%2Ccodex-gpt-5-6-terra-low%2Ccodex-deepseek-v4-flash-0731-max%2Ccodex-gpt-5-6-terra-none%2Ccodex-gpt-5-6-luna-high%2Cclaude-code-opus-5-xhigh%2Cclaude-code-qwen3-7-plus-thinking%2Ccodex-gpt-5-6-luna-none%2Cclaude-code-opus-4-8-high%2Cdevin-cli-swe-1-7-lightning-max%2Ccursor-cli-opus-4-7-medium%2Copencode-gemini-3-6-flash-high%2Cclaude-code-fable-5-low-with-fallback%2Copencode-muse-spark-1-2-xhigh%2Cantigravity-sdk-gemini-3-8-flash-high%2Copencode-opus-4-7-medium%2Cclaude-code-opus-4-8-low%2Copencode-gemini-3-8-flash-high%2Cclaude-code-fable-5-xhigh-with-fallback%2Cgrok-build-grok-4-5-high%2Ccodex-gpt-5-6-sol-none%2Ccodex-gpt-5-6-sol-xhigh%2Cclaude-code-qwen3-8-max%2Ccodex-gpt-5-6-luna-low%2Ccodex-gpt-5-6-terra-medium%2Cclaude-code-fable-5-medium-with-fallback%2Ccodex-gpt-5-6-terra-xhigh%2Ccodex-gpt-5-6-sol-high%2Ccodex-gpt-6-astra-max%2Cclaude-code-opus-4-8-max%2Cclaude-code-opus-4-8-medium%2Cclaude-code-opus-5-none%2Ccodex-gpt-5-6-sol-low%2Cclaude-code-opus-4-7-medium%2Cclaude-code-fable-5-max-with-fallback%2Ccodex-gpt-5-6-terra-max%2Ccodex-gpt-5-6-sol-max%2Cclaude-code-kimi-k2-6%2Cmuse-code-muse-spark-1-3-xhigh%2Ccodex-gpt-5-6-luna-max%2Ccodex-gpt-5-6-luna-xhigh%2Ccodex-gpt-5-6-terra-max%2Ccursor-cli-composer-2-5-fast%2Cclaude-code-deepseek-v4-pro-high%2Cclaude-code-opus-5-high%2Ccursor-cli-composer-2-5%2Cgemini-cli-gemini-3-1-pro-high%2Cclaude-code-fable-5-high-with-fallback%2Ccodex-deepseek-v4-pro-0813-max%2Ccodex-gpt-5-6-terra-high%2Cclaude-code-opus-4-7-max%2Cclaude-code-opus-5-medium%2Cmuse-code-muse-spark-1-2-xhigh",
-          "scrape_date": "2026-12-26T12:49:09.303645+00:00",
+          "scrape_date": "2026-12-27T04:54:10.515358+00:00",
           "row_count": 107,
           "column_count": 16
         },
@@ -286,17 +286,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.376344086021506,
-            "cost_per_task_usd": 0.37187672512526615,
+            "cost_per_task_usd": 0.29118985194799446,
             "avg_execution_time_sec": 2427.05924027913,
             "mean_steps": 97.6126859997828,
             "total_tokens": 5566504.12094059,
             "input_tokens": 5526766.75114044,
             "output_tokens": 39737.3698001521,
             "cache_hit_rate": 0.923013453925517,
-            "score_per_cost": 0.4161869792843956,
+            "score_per_cost": 0.5315097688352802,
             "score_per_1000_tokens": 2.780385095087399e-05,
             "score_per_sec": 6.376863338459685e-05,
-            "cost_per_score": 2.4027661838903036,
+            "cost_per_score": 1.8814329644238565,
             "token_efficiency": 2293.5180273145706
           },
           {
@@ -332,17 +332,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.545698924731183,
-            "cost_per_task_usd": 0.5474760528192402,
+            "cost_per_task_usd": 0.8328085824849132,
             "avg_execution_time_sec": 2733.91591805148,
             "mean_steps": 105.104974475942,
             "total_tokens": 15223140.0042088,
             "input_tokens": 15117071.5116216,
             "output_tokens": 106068.492587162,
             "cache_hit_rate": 0.963070104238401,
-            "score_per_cost": 0.6725675449107127,
+            "score_per_cost": 0.44213596315659304,
             "score_per_1000_tokens": 2.4187823579119837e-05,
             "score_per_sec": 0.00013468396094803035,
-            "cost_per_score": 1.486839511610326,
+            "cost_per_score": 2.261747705073758,
             "token_efficiency": 5568.254642980628
           },
           {
@@ -1390,17 +1390,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.190860215053763,
-            "cost_per_task_usd": 0.2235714534443355,
+            "cost_per_task_usd": 0.29902112200337105,
             "avg_execution_time_sec": 231.754305990008,
             "mean_steps": 47.1406538503313,
             "total_tokens": 654207.281036168,
             "input_tokens": 642631.589035516,
             "output_tokens": 11575.6920006517,
             "cache_hit_rate": 0.830076633274381,
-            "score_per_cost": 0.6158906900400692,
+            "score_per_cost": 0.46048779368014237,
             "score_per_1000_tokens": 0.00021047698600511368,
             "score_per_sec": 0.0005941446315177837,
-            "cost_per_score": 1.6236647446886086,
+            "cost_per_score": 2.17161022229963,
             "token_efficiency": 2822.848439607305
           },
           {
@@ -1850,17 +1850,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.67741935483871,
-            "cost_per_task_usd": 6.864887618650215,
+            "cost_per_task_usd": 9.958996318481217,
             "avg_execution_time_sec": 1828.75852370479,
             "mean_steps": 177.215786901271,
             "total_tokens": 13871537.3572825,
             "input_tokens": 13746022.5348648,
             "output_tokens": 125514.822417726,
             "cache_hit_rate": 0.952671349767217,
-            "score_per_cost": 0.08566478103922348,
+            "score_per_cost": 0.05905003635951049,
             "score_per_1000_tokens": 4.239465890215895e-05,
             "score_per_sec": 0.00032157285234093514,
-            "cost_per_score": 11.67340869688476,
+            "cost_per_score": 16.934790588641896,
             "token_efficiency": 7585.220890279626
           },
           {
@@ -2264,17 +2264,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.559139784946237,
-            "cost_per_task_usd": 0.5555915282249497,
+            "cost_per_task_usd": 0.8270663790447305,
             "avg_execution_time_sec": 4469.18676346801,
             "mean_steps": 264.755702183122,
             "total_tokens": 14561688.6903171,
             "input_tokens": 14394995.8640437,
             "output_tokens": 166692.826273488,
             "cache_hit_rate": 0.950000000000002,
-            "score_per_cost": 0.6741534008105886,
+            "score_per_cost": 0.4528704439019941,
             "score_per_1000_tokens": 2.572187375928894e-05,
             "score_per_sec": 8.380807024581688e-05,
-            "cost_per_score": 1.4833419200995204,
+            "cost_per_score": 2.208137036685067,
             "token_efficiency": 3258.2412552876813
           },
           {
@@ -2287,17 +2287,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.556451612903226,
-            "cost_per_task_usd": 0.5847214803437868,
+            "cost_per_task_usd": 0.8582770529299598,
             "avg_execution_time_sec": 4068.26429382535,
             "mean_steps": 170.329124579125,
             "total_tokens": 14759466.2536114,
             "input_tokens": 14557363.7729445,
             "output_tokens": 202102.480666884,
             "cache_hit_rate": 0.950000000000002,
-            "score_per_cost": 0.6660828125859316,
+            "score_per_cost": 0.4537846222000557,
             "score_per_1000_tokens": 2.6388008991280518e-05,
             "score_per_sec": 9.573442138405943e-05,
-            "cost_per_score": 1.5013148231789717,
+            "cost_per_score": 2.203688602649782,
             "token_efficiency": 3627.9516736443925
           },
           {
@@ -2310,17 +2310,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.510752688172043,
-            "cost_per_task_usd": 0.8023375555863086,
+            "cost_per_task_usd": 1.212285785855783,
             "avg_execution_time_sec": 5142.71121622135,
             "mean_steps": 246.344352846792,
             "total_tokens": 22019472.5660639,
             "input_tokens": 21885401.4634246,
             "output_tokens": 134071.102639296,
             "cache_hit_rate": 0.907780865037332,
-            "score_per_cost": 0.40435581012934974,
+            "score_per_cost": 0.26761829270915755,
             "score_per_1000_tokens": 1.4733770362252489e-05,
             "score_per_sec": 6.30853724127021e-05,
-            "cost_per_score": 2.473069447623639,
+            "cost_per_score": 3.736665344796818,
             "token_efficiency": 4281.685601285403
           },
           {
@@ -2333,17 +2333,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.545698924731183,
-            "cost_per_task_usd": 0.4690539285249199,
+            "cost_per_task_usd": 0.7179763917179763,
             "avg_execution_time_sec": 4762.47210902031,
             "mean_steps": 229.245166720973,
             "total_tokens": 13206329.5936516,
             "input_tokens": 13106434.5337786,
             "output_tokens": 99895.0598729228,
             "cache_hit_rate": 0.950000000000002,
-            "score_per_cost": 0.7503013514159674,
+            "score_per_cost": 0.4901718225262427,
             "score_per_1000_tokens": 2.6648721278953444e-05,
             "score_per_sec": 7.389687296911269e-05,
-            "cost_per_score": 1.3327978126559437,
+            "cost_per_score": 2.04010094836992,
             "token_efficiency": 2772.99883156025
           },
           {
@@ -2356,17 +2356,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.46505376344086,
-            "cost_per_task_usd": 0.5920991393153732,
+            "cost_per_task_usd": 0.9339501304931105,
             "avg_execution_time_sec": 5505.00950279678,
             "mean_steps": 133.907570326925,
             "total_tokens": 17987497.5855871,
             "input_tokens": 17935178.9070001,
             "output_tokens": 52318.6785869447,
             "cache_hit_rate": 0.893878325686598,
-            "score_per_cost": 0.46921712493675743,
+            "score_per_cost": 0.29747097490141355,
             "score_per_1000_tokens": 1.5445342216457068e-05,
             "score_per_sec": 5.0467316302713374e-05,
-            "cost_per_score": 2.1312095123015453,
+            "cost_per_score": 3.3616725138693457,
             "token_efficiency": 3267.478026413702
           },
           {
@@ -2379,17 +2379,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.57258064516129,
-            "cost_per_task_usd": 0.38297020689672784,
+            "cost_per_task_usd": 0.56910920829336,
             "avg_execution_time_sec": 6029.1832016129,
             "mean_steps": 103.581867057674,
             "total_tokens": 9976236.20731509,
             "input_tokens": 9852683.76268057,
             "output_tokens": 123552.444634517,
             "cache_hit_rate": 0.842252093071138,
-            "score_per_cost": 0.9610118806362209,
+            "score_per_cost": 0.6466929604972288,
             "score_per_1000_tokens": 3.6891560214623026e-05,
             "score_per_sec": 6.104291517614043e-05,
-            "cost_per_score": 1.0405698619854395,
+            "cost_per_score": 1.546328877974983,
             "token_efficiency": 1654.6579982254132
           },
           {
@@ -2402,17 +2402,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.545698924731183,
-            "cost_per_task_usd": 0.9114130264453151,
+            "cost_per_task_usd": 1.3976599894884851,
             "avg_execution_time_sec": 2690.54669251656,
             "mean_steps": 145.779053980667,
             "total_tokens": 25887695.9549799,
             "input_tokens": 25745113.3601064,
             "output_tokens": 142582.594873466,
             "cache_hit_rate": 0.865437796622986,
-            "score_per_cost": 0.3989644082299007,
+            "score_per_cost": 0.26016439011168657,
             "score_per_1000_tokens": 1.4046107439655316e-05,
             "score_per_sec": 0.0001351477600296431,
-            "cost_per_score": 2.506489249095514,
+            "cost_per_score": 3.843723576353811,
             "token_efficiency": 9621.723357183686
           },
           {
@@ -2425,17 +2425,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.567204301075269,
-            "cost_per_task_usd": 0.6504319648421307,
+            "cost_per_task_usd": 0.9952423877243005,
             "avg_execution_time_sec": 5733.67672404944,
             "mean_steps": 136.014371355835,
             "total_tokens": 18378082.7079125,
             "input_tokens": 18273947.9868399,
             "output_tokens": 104134.721072514,
             "cache_hit_rate": 0.906450299915061,
-            "score_per_cost": 0.5824787492110347,
+            "score_per_cost": 0.3806738961293835,
             "score_per_1000_tokens": 2.0614925035950806e-05,
             "score_per_sec": 6.607676288044124e-05,
-            "cost_per_score": 1.7168008298233992,
+            "cost_per_score": 2.6269203382942754,
             "token_efficiency": 3205.2875654511754
           },
           {
@@ -2448,17 +2448,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.553763440860215,
-            "cost_per_task_usd": 0.6006969859793404,
+            "cost_per_task_usd": 0.924818246981784,
             "avg_execution_time_sec": 4355.29985024981,
             "mean_steps": 116.899587270555,
             "total_tokens": 17161207.4010264,
             "input_tokens": 17044988.8868795,
             "output_tokens": 116218.514146845,
             "cache_hit_rate": 0.950000000000002,
-            "score_per_cost": 0.6414256589893554,
+            "score_per_cost": 0.4166250626457495,
             "score_per_1000_tokens": 2.2451943565560157e-05,
             "score_per_sec": 8.846749324564138e-05,
-            "cost_per_score": 1.559027123385775,
+            "cost_per_score": 2.4002396630907588,
             "token_efficiency": 3940.3044545927355
           },
           {
@@ -2471,17 +2471,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.545698924731183,
-            "cost_per_task_usd": 0.5425005568270269,
+            "cost_per_task_usd": 0.8320180674483164,
             "avg_execution_time_sec": 5269.1225171337,
             "mean_steps": 107.757820136852,
             "total_tokens": 15351990.2110894,
             "input_tokens": 15241054.9684751,
             "output_tokens": 110935.242614315,
             "cache_hit_rate": 0.878414829454403,
-            "score_per_cost": 0.640551522074797,
+            "score_per_cost": 0.41765866751873526,
             "score_per_1000_tokens": 2.263547283602117e-05,
             "score_per_sec": 6.595017600596806e-05,
-            "cost_per_score": 1.5611546699021508,
+            "cost_per_score": 2.394299646505342,
             "token_efficiency": 2913.5762475002352
           },
           {
@@ -2494,17 +2494,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.473118279569893,
-            "cost_per_task_usd": 0.41095167960326157,
+            "cost_per_task_usd": 0.6258799902857769,
             "avg_execution_time_sec": 3450.30283441946,
             "mean_steps": 105.974611708483,
             "total_tokens": 11417700.1797817,
             "input_tokens": 11320819.2809004,
             "output_tokens": 96880.898881286,
             "cache_hit_rate": 0.950000000000002,
-            "score_per_cost": 0.726198779938291,
+            "score_per_cost": 0.4768208170470758,
             "score_per_1000_tokens": 2.6137716321360427e-05,
             "score_per_sec": 8.649461298422333e-05,
-            "cost_per_score": 1.3770334344061765,
+            "cost_per_score": 2.0972238716273823,
             "token_efficiency": 3309.1878387836687
           },
           {
@@ -2517,17 +2517,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.564516129032258,
-            "cost_per_task_usd": 0.5929092254918792,
+            "cost_per_task_usd": 0.90123518463278,
             "avg_execution_time_sec": 7134.62292731074,
             "mean_steps": 142.597453024872,
             "total_tokens": 16455398.4154448,
             "input_tokens": 16338893.7389486,
             "output_tokens": 116160.597371565,
             "cache_hit_rate": 0.909529769091543,
-            "score_per_cost": 0.5975412159972564,
+            "score_per_cost": 0.3931134798302045,
             "score_per_1000_tokens": 2.15301805906978e-05,
             "score_per_sec": 4.965752264499155e-05,
-            "cost_per_score": 1.6735247263756807,
+            "cost_per_score": 2.5437947343650613,
             "token_efficiency": 2306.4145902448345
           },
           {
@@ -2540,17 +2540,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.575268817204301,
-            "cost_per_task_usd": 0.6702069657882441,
+            "cost_per_task_usd": 1.0200599812093933,
             "avg_execution_time_sec": 2541.9812408222,
             "mean_steps": 114.694715976974,
             "total_tokens": 18662995.0477354,
             "input_tokens": 18534934.8238568,
             "output_tokens": 128060.223878571,
             "cache_hit_rate": 0.971119742134452,
-            "score_per_cost": 0.5538996448820163,
+            "score_per_cost": 0.3639270309452108,
             "score_per_1000_tokens": 1.989109461788168e-05,
             "score_per_sec": 0.0001460386073610398,
-            "cost_per_score": 1.8053811899680956,
+            "cost_per_score": 2.7478035841491257,
             "token_efficiency": 7341.909038517878
           },
           {
@@ -2563,17 +2563,17 @@
             "deepswe": null,
             "terminal_bench_v2_1": null,
             "swe_atlas_qna": 0.57258064516129,
-            "cost_per_task_usd": 0.7039496275106516,
+            "cost_per_task_usd": 1.0757433969933667,
             "avg_execution_time_sec": 3849.70183808515,
             "mean_steps": 135.110350820028,
             "total_tokens": 19811965.763468,
             "input_tokens": 19690357.790214,
             "output_tokens": 121607.973254046,
             "cache_hit_rate": 0.94797593558968,
-            "score_per_cost": 0.5310218821382199,
+            "score_per_cost": 0.3474924012324753,
             "score_per_1000_tokens": 1.88680245359848e-05,
             "score_per_sec": 9.710171640646856e-05,
-            "cost_per_score": 1.8831615676050608,
+            "cost_per_score": 2.877760769597352,
             "token_efficiency": 5146.363691719698
           }
         ]
@@ -2708,7 +2708,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index?models=claude-fable-5-1%2Cclaude-opus-5%2Cclaude-fable-5-1-xhigh%2Cclaude-opus-5-xhigh%2Cclaude-fable-5%2Cclaude-opus-5-high%2Cclaude-fable-5-1-high%2Cclaude-fable-5-1-medium%2Cclaude-opus-5-medium%2Cclaude-fable-5-1-low%2Cclaude-opus-4-8%2Cclaude-sonnet-5%2Cclaude-opus-4-7%2Cclaude-opus-5-low%2Cclaude-sonnet-4-6-adaptive%2Cclaude-opus-4-6-adaptive%2Cclaude-opus-4-7-non-reasoning%2Cclaude-opus-4-5-thinking%2Cclaude-sonnet-5-non-reasoning%2Cclaude-opus-4-6%2Cclaude-4-5-sonnet-thinking%2Cclaude-sonnet-4-6%2Cclaude-opus-4-5%2Cclaude-sonnet-4-6-non-reasoning-low-effort%2Cclaude-4-1-opus-thinking%2Cclaude-4-opus-thinking%2Cclaude-4-5-sonnet%2Cclaude-4-5-haiku-reasoning%2Cclaude-4-sonnet-thinking%2Cclaude-4-1-opus%2Cclaude-3-7-sonnet-thinking%2Cclaude-4-opus%2Cclaude-4-sonnet%2Cclaude-4-5-haiku%2Cclaude-3-7-sonnet%2Cclaude-3-5-haiku%2Cclaude-3-opus%2Cclaude-35-sonnet%2Cclaude-35-sonnet-june-24%2Cclaude-3-haiku%2Cclaude-instant%2Cclaude-21%2Cclaude-3-sonnet%2Cclaude-2%2Cgpt-6-astra%2Cgpt-6-astra-xhigh%2Cgpt-6-astra-high%2Cgpt-6-astra-medium%2Cgpt-5-6-sol%2Cgpt-5-6-sol-xhigh%2Cgpt-6-astra-low%2Cgpt-5-6-sol-high%2Cgpt-6-astra-non-reasoning%2Cgpt-5-6-terra%2Cgpt-5-6-sol-medium%2Cgpt-5-5%2Cgpt-5-6-terra-xhigh%2Cgpt-5-5-high%2Cgpt-5-6-luna%2Cgpt-5-4%2Cgpt-5-5-medium%2Cgpt-5-6-luna-xhigh%2Cgpt-5-6-terra-high%2Cgpt-5-6-sol-low%2Cgpt-5-6-luna-high%2Cgpt-5-6-terra-medium%2Cgpt-5-3-codex%2Cgpt-5-5-low%2Cgpt-5-2%2Cgpt-5-2-codex%2Cgpt-5-6-sol-non-reasoning%2Cgpt-5-6-terra-low%2Cgpt-5-4-low%2Cgpt-5-4-mini%2Cgpt-5-4-nano%2Cgpt-5-2-medium%2Cgpt-5-6-luna-medium%2Cgpt-5-codex%2Cgpt-5-1%2Cgpt-5-1-codex%2Cgpt-5-5-non-reasoning%2Cgpt-5%2Cgpt-5-medium%2Cgpt-5-5-instant-05-26%2Cgpt-5-6-terra-non-reasoning%2Cgpt-5-6-luna-low%2Co3-pro%2Cgpt-5-low%2Cgpt-5-mini-medium%2Cgpt-5-1-codex-mini%2Co3%2Cgpt-5-4-nano-medium%2Cgpt-5-4-mini-medium%2Cgpt-5-5-instant-06-26%2Cgpt-5-4-non-reasoning%2Cgpt-5-2-non-reasoning%2Cgpt-5-6-luna-non-reasoning%2Co4-mini%2Cgpt-5-mini%2Co1%2Cgpt-oss-120b%2Cgpt-5-1-non-reasoning%2Cgpt-5-nano%2Cgpt-4-1%2Cgpt-5-nano-medium%2Co3-mini%2Co1-pro%2Cgpt-5-4-nano-non-reasoning%2Cgpt-5-minimal%2Co1-preview%2Cgpt-5-4-mini-non-reasoning%2Co3-mini-high%2Cgpt-5-chatgpt%2Cgpt-oss-20b%2Cgpt-oss-120b-low%2Cgpt-4-1-mini%2Cgpt-oss-20b-low%2Cgpt-5-mini-minimal%2Co1-mini%2Cgpt-4-5%2Cgpt-4o-chatgpt-03-25%2Cgpt-4o%2Cgpt-4-1-nano%2Cgpt-4o-2024-08-06%2Cgpt-4o-2024-05-13%2Cgpt-4o-chatgpt%2Cgpt-5-nano-minimal%2Cgpt-4-turbo%2Cgpt-4%2Cgpt-4o-mini%2Cgpt-35-turbo%2Cmuse-spark-1-3%2Cmuse-spark-1-3-xhigh%2Cmuse-spark-1-2%2Cmuse-spark-1-1%2Cmuse-spark%2Cmuse-glimmer%2Cllama-4-maverick%2Cllama-4-scout%2Cllama-3-3-instruct-70b%2Cllama-3-1-instruct-405b%2Cllama-3-1-instruct-8b%2Cllama-3-1-instruct-70b%2Cllama-2-chat-70b%2Cllama-3-2-instruct-11b-vision%2Cllama-2-chat-13b%2Cllama-3-2-instruct-3b%2Cllama-3-2-instruct-1b%2Cllama-3-instruct-8b%2Cllama-3-2-instruct-90b-vision%2Cllama-3-instruct-70b%2Cllama-65b%2Cllama-2-chat-7b%2Cgrok-4-6%2Cgrok-4-6-xhigh%2Cgrok-4-6-medium%2Cgrok-4-5%2Cgrok-4-6-low%2Cgrok-build-0-1-06-16%2Cgrok-4-20%2Cgrok-4-20-0309%2Cgrok-4-3%2Cgrok-4-3-medium%2Cgrok-4-3-low%2Cgrok-4%2Cgrok-4-1-fast-reasoning%2Cgrok-4-fast-reasoning%2Cgrok-4-3-non-reasoning%2Cgrok-3-mini-reasoning%2Cgrok-4-20-0309-non-reasoning%2Cgrok-4-20-non-reasoning%2Cgrok-code-fast-1%2Cgrok-3%2Cgrok-4-1-fast%2Cgrok-4-fast%2Cgrok-3-reasoning%2Cgrok-2-1212%2Cgrok-beta%2Cgrok-1%2Ckimi-k3%2Ckimi-k3-low%2Ckimi-k2-6%2Ckimi-k2-7-code%2Ckimi-k2-6-non-reasoning%2Ckimi-k2-5%2Ckimi-k2-thinking%2Ckimi-k2-5-non-reasoning%2Ckimi-k2-0905%2Ckimi-k2%2Ckimi-linear-48b-a3b-instruct%2Cglm-5-3%2Cglm-5-3-flash%2Cglm-5-2%2Cglm-5%2Cglm-5-1%2Cglm-5-turbo%2Cglm-5-1-non-reasoning%2Cglm-5v-turbo%2Cglm-5-2-non-reasoning%2Cglm-4-7%2Cglm-5-non-reasoning%2Cglm-4-6-reasoning%2Cglm-4-7-non-reasoning%2Cglm-4-6%2Cglm-4-7-flash%2Cglm-4.5%2Cglm-4-6v-reasoning%2Cglm-4-5-air%2Cglm-4-7-flash-non-reasoning%2Cglm-4-6v%2Cglm-4-5v-reasoning%2Cglm-4-5v%2Cgemini-3-8-flash%2Cgemini-3-8-flash-medium%2Cgemini-3-7-flash%2Cgemini-3-7-flash-medium%2Cgemini-3-8-flash-low%2Cgemini-3-7-flash-low%2Cgemini-3-6-flash%2Cgemini-3-5-flash%2Cgemini-3-5-flash-medium%2Cgemini-3-1-pro-preview%2Cgemini-3-pro%2Cgemini-3-flash-reasoning%2Cgemini-3-5-flash-minimal%2Cgemini-3-5-flash-lite%2Cgemini-3-pro-low%2Cgemma-4-31b%2Cgemini-3-flash%2Cgemma-4-26b-a4b%2Cgemini-2-5-pro%2Cgemini-3-1-flash-lite-preview%2Cgemini-2-5-flash-preview-09-2025-reasoning%2Cgemini-2-5-pro-03-25%2Cgemini-2-5-pro-05-06%2Cgemma-4-12b%2Cgemma-4-31b-non-reasoning%2Cgemma-4-26b-a4b-non-reasoning%2Cgemini-2-5-flash-reasoning%2Cgemini-2-5-flash-preview-09-2025%2Cgemini-2-5-flash-reasoning-04-2025%2Cgemini-2-5-flash-lite-preview-09-2025-reasoning%2Cgemini-2-5-flash%2Cdiffusiongemma-26b-a4b%2Cgemini-2-0-flash-thinking-exp-0121%2Cgemma-4-12b-non-reasoning%2Cgemini-2-5-flash-lite-preview-09-2025%2Cgemini-2-0-flash%2Cgemma-4-e4b%2Cgemini-2-0-pro-experimental-02-05%2Cgemini-2-5-flash-04-2025%2Cgemini-2-5-flash-lite-reasoning%2Cgemini-2-0-flash-experimental%2Cgemini-1-5-pro%2Cgemma-4-e2b%2Cgemma-4-e4b-non-reasoning%2Cgemini-2-0-flash-lite-001%2Cgemini-2-0-flash-lite-preview%2Cgemini-1-5-flash%2Cgemma-3-27b%2Cgemini-2-5-flash-lite%2Cgemini-2-0-flash-thinking-exp-1219%2Cgemma-3-270m%2Cgemini-1-5-pro-may-2024%2Cgemma-3-4b%2Cgemini-1-0-ultra%2Cgemma-3-12b%2Cpalm-2%2Cgemma-4-e2b-non-reasoning%2Cgemini-1-0-pro%2Cgemini-1-5-flash-8b%2Cgemma-3n-e4b%2Cgemma-3n-e2b%2Cgemini-1-5-flash-may-2024%2Cgemma-3n-e4b-preview-0520%2Cgemma-3-1b%2Cqwen3-8-max%2Cqwen3-8-2-4t-a95b%2Cqwen3-8-flash-next%2Cqwen3-8-27b%2Cqwen3-7-max%2Cqwen3-8-27b-medium%2Cqwen3-8-27b-low%2Cqwen3-6-max%2Cqwen3-6-plus%2Cqwen3-7-plus%2Cqwen3-6-27b%2Cqwen3-5-27b%2Cqwen3-8-27b-non-reasoning%2Cqwen3-6-35b-a3b%2Cqwen3-5-397b-a17b%2Cqwen3-5-397b-a17b-non-reasoning%2Cqwen3-max-thinking%2Cqwen3-5-122b-a10b%2Cqwen3-5-omni-plus%2Cqwen3-6-27b-non-reasoning%2Cqwen3-5-27b-non-reasoning%2Cqwen3-5-35b-a3b%2Cqwen3-5-122b-a10b-non-reasoning%2Cqwen3-max-thinking-preview%2Cqwen3-max%2Cqwen3-6-35b-a3b-non-reasoning%2Cqwen3-5-35b-a3b-non-reasoning%2Cqwen3-5-9b%2Cqwen3-vl-235b-a22b-reasoning%2Cqwen3-coder-next%2Cqwen3-5-9b-non-reasoning%2Cqwen3-5-4b%2Cqwen3-235b-a22b-instruct-2507-reasoning%2Cqwen3-max-preview%2Cqwen3-5-omni-flash%2Cqwen3-235b-a22b-instruct-2507%2Cqwen3-coder-480b-a35b-instruct%2Cqwen3-vl-32b-reasoning%2Cqwen3-next-80b-a3b-reasoning%2Cqwen3-5-4b-non-reasoning%2Cqwen3-30b-a3b-2507-reasoning%2Cqwen3-vl-235b-a22b-instruct%2Cqwen3-next-80b-a3b-instruct%2Cqwen3-coder-30b-a3b-instruct%2Cqwen3-235b-a22b-instruct-reasoning%2Cqwq-32b%2Cqwen3-vl-30b-a3b-reasoning%2Cqwen3-4b-2507-instruct-reasoning%2Cqwen3-32b-instruct%2Cqwen3-vl-32b-instruct%2Cqwen3-235b-a22b-instruct%2Cqwen3-vl-8b-reasoning%2Cqwen3-14b-instruct-reasoning%2Cqwen-2-5-max%2Cqwen3-vl-30b-a3b-instruct%2Cqwen3-omni-30b-a3b-reasoning%2Cqwen2-5-72b-instruct%2Cqwen3-30b-a3b-instruct-reasoning%2CQwQ-32B-Preview%2Cqwen3-30b-a3b-2507%2Cqwen3-32b-instruct%2Cqwen3-8b-instruct-reasoning%2Cqwen3-vl-8b-instruct%2Cqwen3-4b-instruct-reasoning%2Cqwen3-vl-4b-reasoning%2Cqwen3-5-2b%2Cqwen2-5-32b-instruct%2Cqwen3-4b-2507-instruct%2Cqwen2-5-coder-32b-instruct%2Cqwen3-14b-instruct%2Cqwen3-30b-a3b-instruct%2Cqwen3-4b-instruct%2Cqwen3-5-2b-non-reasoning%2Cqwen3-omni-30b-a3b-instruct%2Cqwen3-0.6b-instruct%2Cqwen3-1.7b-instruct%2Cqwen-turbo%2Cqwen3-5-0-8b-non-reasoning%2Cqwen-chat-72b%2Cqwen3-0.6b-instruct-reasoning%2Cqwen3-1.7b-instruct-reasoning%2Cqwen2-72b-instruct%2Cqwen3-5-0-8b%2Cqwen3-8b-instruct%2Cqwen-chat-14b%2Cqwen1.5-110b-chat%2Cqwen2-5-coder-7b-instruct%2Cqwen3-vl-4b-instruct%2Cdeepseek-v4-pro%2Cdeepseek-v4-flash-vision%2Cdeepseek-v4-flash%2Cdeepseek-v4-pro-0424%2Cdeepseek-v4-flash-0420%2Cdeepseek-v4-pro-0424-high%2Cdeepseek-v4-flash-0420-high%2Cdeepseek-v3-2-reasoning%2Cdeepseek-v4-pro-0424-non-reasoning%2Cdeepseek-v3-1-terminus-reasoning%2Cdeepseek-v4-flash-non-reasoning%2Cdeepseek-v3-2-reasoning-0925%2Cdeepseek-v3-2%2Cdeepseek-v3-2-speciale%2Cdeepseek-v3-1-terminus%2Cdeepseek-v3-2-0925%2Cdeepseek-v3-1%2Cdeepseek-v3-1-reasoning%2Cdeepseek-r1%2Cdeepseek-r1-0120%2Cdeepseek-v3-0324%2Cdeepseek-v3%2Cdeepseek-r1-distill-qwen-32b%2Cdeepseek-r1-qwen3-8b%2Cdeepseek-r1-distill-llama-70b%2Cdeepseek-r1-distill-qwen-14b%2Cdeepseek-v2-5%2Cdeepseek-v2-5-sep-2024%2Cdeepseek-r1-distill-llama-8b%2Cdeepseek-v2%2Cdeepseek-r1-distill-qwen-1-5b%2Cdeepseek-llm-67b-chat%2Cdeepseek-coder-v2%2Cdeepseek-coder-v2-lite%2Cagnes-2-5-pro-beta%2Cagnes-2-5-pro-alpha%2Cmotif-3%2Cmotif-0714%2Cmotif-2-12-7b%2Ck2-horizon-375b-a23b%2Ck2-think-v2%2Ck2-v2%2Ck2-v2-medium%2Ck2-v2-low%2Cminimax-m3%2Cminimax-m2-7%2Cminimax-m2-5%2Cminimax-m2-1%2Cminimax-m2%2Cminimax-m1-80k%2Cminimax-m1-40k%2Capodex-1-1%2Cquasar-438b%2Chypernova-60b%2Chy3%2Chy3-preview%2Chy3-non-reasoning%2Cmimo-v2-pro%2Cmimo-v2-5-pro%2Cmimo-v2-5-0424%2Cmimo-v2-omni-0327%2Cmimo-v2-0206%2Cmimo-v2-flash-reasoning%2Cmimo-v2-5-pro-non-reasoning%2Cmimo-v2-flash%2Cnex-n2-pro%2Csolar-pro4%2Csolar-open2-250b%2Csolar-open-100b-reasoning%2Csolar-pro-3%2Csolar-pro-2-preview-reasoning%2Csolar-pro-2-preview%2Csolar-pro-2-reasoning%2Csolar-pro-2%2Csolar-mini%2Cinkling-small%2Cinkling%2Cjt-4-1-flash-236b-a21b%2Cjt-35b-flash%2Cjt-mini%2Cnvidia-nemotron-3-ultra-550b-a55b%2Cnvidia-nemotron-3-super-120b-a12b%2Cnemotron-3-5-lightning%2Cnemotron-cascade-2-30b-a3b%2Cnemotron-3-nano-omni-30b-a3b%2Cnvidia-nemotron-3-nano-30b-a3b-reasoning%2Cllama-nemotron-super-49b-v1-5-reasoning%2Cllama-3-3-nemotron-super-49b-reasoning%2Cllama-3-1-nemotron-ultra-253b-v1-reasoning%2Cnvidia-nemotron-nano-12b-v2-vl-reasoning%2Cnvidia-nemotron-nano-9b-v2-reasoning%2Cnvidia-nemotron-3-nano-4b%2Cllama-nemotron-super-49b-v1-5%2Cllama-3-1-nemotron-nano-4b-reasoning%2Cllama-3-3-nemotron-super-49b%2Cllama-3-1-nemotron-instruct-70b%2Cnvidia-nemotron-3-nano-30b-a3b%2Cnvidia-nemotron-nano-9b-v2%2Cnvidia-nemotron-nano-12b-v2-vl%2Cling-3-0-flash%2Cring-2-6-1t%2Cling-2-6-1t%2Cling-3-0-tiny%2Cring-1t%2Cling-2-6-flash%2Cling-1t%2Cling-flash-2-0%2Cling-flash-2-0%2Cling-mini-2-0%2Ca-x-k2%2Clongcat-2-0%2Clongcat-flash-lite%2Cg9v3-39a5b%2Cg9v3-3b%2Ckat-coder-pro-v2%2Ckat-coder-pro-v1%2Ck-exaone-2-0-0803%2Ck-exaone%2Cexaone-4-5-33b%2Ck-exaone-non-reasoning%2Cexaone-4-0-32b-reasoning%2Cexaone-4-0-32b%2Cexaone-4-0-1-2b%2Cexaone-4-0-1-2b-reasoning%2Cstep-3-7-flash%2Cstep-3-5-flash%2Cstep-3-5-flash-0202%2Cstep-3-vl-10b%2Cmistral-medium-3-5%2Cmistral-small-4%2Cdevstral-2%2Cmagistral-medium-2509%2Cdevstral-small-2%2Cmistral-large-3%2Cmistral-small-3-1%2Cmistral-medium-3-1%2Cmagistral-medium%2Cmistral-medium-3%2Cdevstral-medium%2Cmistral-small-4-non-reasoning%2Cdevstral-small-2505%2Cmagistral-small-2509%2Cministral-3-14b%2Cmistral-small-3-2%2Cmagistral-small%2Cdevstral-small%2Cmistral-large-2%2Cministral-3-8b%2Cpixtral-large-2411%2Cministral-3-3b%2Cmistral-large-2407%2Cmistral-small-3%2Cmistral-medium%2Cmistral-7b-instruct%2Cmistral-small-2402%2Cmixtral-8x7b-instruct%2Cmistral-large%2Cmistral-saba%2Cmistral-small%2Cmistral-8x22b-instruct%2Cdoubao-seed-code%2Cseed-oss-36b-instruct%2Cgranite-4-2-30b%2Cgranite-4-2-8b%2Cgranite-4-2-3b%2Cgranite-4-1-30b%2Cgranite-4-1-8b%2Cgranite-4-0-micro%2Cgranite-3-3-8b-instruct%2Cgranite-4-0-350m%2Cgranite-4-0-h-small%2Cgranite-4-1-3b%2Cgranite-4-0-nano-1b%2Cgranite-4-0-h-350m%2Cgranite-4-0-h-nano-1b%2Cernie-5-0-thinking-preview%2Cernie-4-5-300b-a47b%2Ccommand-a-plus%2Cnorth-mini-code%2Ccommand-a%2Ccommand-r-plus-04-2024%2Ctiny-aya-global%2Ccommand-r-03-2024%2Cnova-2-0-pro-reasoning-medium%2Cnova-2-0-omni-reasoning-medium%2Cnova-2-0-lite-reasoning%2Cnova-2-0-pro-reasoning-low%2Cnova-2-0-lite-reasoning-medium%2Cnova-2-0-lite-reasoning-low%2Cnova-2-0-omni-reasoning-low%2Cnova-2-0-pro%2Cnova-premier%2Cnova-2-0-lite%2Cnova-2-0-omni%2Cnova-pro%2Cnova-lite%2Cnova-micro%2Capriel-v1-5-15b-thinker%2Capriel-v1-6-15b-thinker%2Cmercury-2%2Ctrinity-large-thinking%2Csonar-reasoning-pro%2Csonar-reasoning%2Csonar%2Csonar-pro%2Cr1-1776%2Chyperclova-x-seed-think-32b%2Cmi-dm-k-2-5-pro-dec28%2Cintellect-3%2Ctri-21b-think-preview%2Ctri-21b-think-v0-5%2Cceleris-1%2Cminicpm5-1b%2Cminicpm5-1b-non-reasoning%2Cminicpm-v4-6-1-3b%2Csarvam-105b%2Csarvam-30b%2Csarvam-m-reasoning%2Cnanbeige4-1-3b%2Clfm2-5-2-6b%2Clfm2-5-8b-a1b%2Clfm2-1-2b%2Clfm-40b%2Clfm2-5-vl-1-6b%2Clfm2-5-1-2b-instruct%2Clfm2-5-1-2b-thinking%2Clfm2-8b-a1b%2Clfm2-2-6b%2Clfm2-24b-a2b%2Chermes-4-llama-3-1-70b-reasoning%2Chermes-4-llama-3-1-405b-reasoning%2Chermes-4-llama-3-1-405b%2Chermes-4-llama-3-1-70b%2Chermes-3-llama-3-1-70b%2Cdeephermes-3-mistral-24b-preview%2Cdeephermes-3-llama-3-1-8b-preview%2Cfalcon-h1r-7b%2Ctulu3-405b%2Colmo-3-1-32b-think%2Colmo-3-7b-think%2Cmolmo2-8b%2Colmo-2-32b%2Colmo-3-7b-instruct%2Colmo-3-1-32b-instruct%2Cmolmo-7b-d%2Colmo-3-32b-think%2Colmo-2-7b%2Cdbrx%2Cphi-4-multimodal%2Cphi-4-mini%2Cphi-3-mini%2Cphi-4%2Capertus-70b-instruct%2Capertus-8b-instruct%2Cjamba-1-5-mini%2Cjamba-1-7-large%2Cjamba-1-6-large%2Cjamba-1-5-large%2Cjamba-1-7-mini%2Cjamba-1-6-mini%2Cjamba-reasoning-3b%2Creka-flash%2Creka-flash-3%2Carctic-instruct%2Copenchat-35",
-          "scrape_date": "2026-12-26T12:49:09.303645+00:00",
+          "scrape_date": "2026-12-27T04:54:10.515358+00:00",
           "row_count": 29,
           "column_count": 28
         },
@@ -3597,11 +3597,11 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/agents/search-api?search-api-providers=octen-premier-dynamic-gpt-5-6-luna-medium-search-api%2Cepochal-snippets-no-entity-gpt-5-6-luna-medium-search-api%2Cperplexity-web-gpt-5-6-luna-medium-search-api%2Cparallel-advanced-objective-gpt-5-6-luna-medium-search-api%2Cperplexity-fast-gpt-5-6-luna-medium-search-api%2Ckeenable-pro-disable-cards-gpt-5-6-luna-medium-search-api%2Cocten-web-dynamic-gpt-5-6-luna-medium-search-api%2Cexa-auto-objective-gpt-5-6-luna-medium-search-api%2Ctencent-yuanbao-flagship-summary-gpt-5-6-luna-medium-search-api%2Cexa-lite-objective-gpt-5-6-luna-medium-search-api%2Ckeenable-realtime-disable-cards-gpt-5-6-luna-medium-search-api%2Cparallel-fast-objective-gpt-5-6-luna-medium-search-api%2Ctencent-yuanbao-general-gpt-5-6-luna-medium-search-api%2Cbrave-llm-context-gpt-5-6-luna-medium-search-api%2Copenai-native-medium-gpt-5-6-luna-medium-search-api%2Cyou-com-highlights-gpt-5-6-luna-medium-search-api%2Cnimble-standard-gpt-5-6-luna-medium-search-api%2Cfirecrawl_serp-gpt-5-6-luna-medium-search-api%2Cparallel_basic-gpt-5-6-luna-medium-search-api%2Ctinyfish-web-gpt-5-6-luna-medium-search-api%2Cdeepseek-summary-gpt-5-6-luna-medium-search-api%2Clinkup-standard-gpt-5-6-luna-medium-search-api%2Clinkup-fast-gpt-5-6-luna-medium-search-api%2Cyou_com-gpt-5-6-luna-medium-search-api%2Cparallel_turbo-gpt-5-6-luna-medium-search-api%2Cnimble-lite-gpt-5-6-luna-medium-search-api%2Ctavily_basic-gpt-5-6-luna-medium-search-api%2Cbrave-gpt-5-6-luna-medium-search-api%2Clinkup-flash-gpt-5-6-luna-medium-search-api",
-          "scrape_date": "2026-12-26T12:49:09.977676+00:00",
+          "scrape_date": "2026-12-27T04:54:11.349252+00:00",
           "row_count": 29,
           "provider_row_count": 29,
           "evidence_url": "https://artificialanalysis.ai/methodology/search-api",
-          "pricing_checked_date": "2026-12-26",
+          "pricing_checked_date": "2026-12-27",
           "pricing_evidence": "data/search_api_pricing.json"
         },
         "rows": [
@@ -4048,7 +4048,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index",
-          "scrape_date": "2026-12-26T12:49:10.173353+00:00",
+          "scrape_date": "2026-12-27T04:54:11.594407+00:00",
           "row_count": 42
         },
         "rows": [
@@ -4924,7 +4924,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/speech-to-text/non-streaming",
-          "scrape_date": "2026-12-26T12:49:10.462962+00:00",
+          "scrape_date": "2026-12-27T04:54:11.879226+00:00",
           "row_count": 26
         },
         "rows": [
@@ -5336,7 +5336,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
-          "scrape_date": "2026-12-26T12:49:10.854856+00:00",
+          "scrape_date": "2026-12-27T04:54:12.285198+00:00",
           "row_count": 113
         },
         "rows": [
@@ -6766,7 +6766,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-          "scrape_date": "2026-12-26T12:49:11.221002+00:00",
+          "scrape_date": "2026-12-27T04:54:12.685397+00:00",
           "row_count": 87
         },
         "rows": [
@@ -7884,7 +7884,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-          "scrape_date": "2026-12-26T12:49:11.600371+00:00",
+          "scrape_date": "2026-12-27T04:54:13.109941+00:00",
           "row_count": 46
         },
         "rows": [
@@ -8514,7 +8514,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-cyber-index",
-          "scrape_date": "2026-12-26T12:49:11.733806+00:00",
+          "scrape_date": "2026-12-27T04:54:13.265740+00:00",
           "row_count": 27
         },
         "rows": [
@@ -8939,7 +8939,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/speech-to-text/streaming",
-          "scrape_date": "2026-12-26T12:49:11.853120+00:00",
+          "scrape_date": "2026-12-27T04:54:13.410018+00:00",
           "row_count": 36
         },
         "rows": [
@@ -9440,7 +9440,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/speech-to-text/non-streaming",
-          "scrape_date": "2026-12-26T12:49:12.182687+00:00",
+          "scrape_date": "2026-12-27T04:54:13.691212+00:00",
           "row_count": 24
         },
         "rows": [
@@ -9778,7 +9778,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice",
-          "scrape_date": "2026-12-26T12:49:12.785961+00:00",
+          "scrape_date": "2026-12-27T04:54:14.234669+00:00",
           "row_count": 59
         },
         "rows": [
@@ -10560,7 +10560,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/image/leaderboard/editing",
-          "scrape_date": "2026-12-26T12:49:13.215653+00:00",
+          "scrape_date": "2026-12-27T04:54:14.553124+00:00",
           "row_count": 62
         },
         "rows": [
@@ -11378,7 +11378,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
-          "scrape_date": "2026-12-26T12:49:13.985371+00:00",
+          "scrape_date": "2026-12-27T04:54:14.986446+00:00",
           "row_count": 47
         },
         "rows": [
@@ -12016,7 +12016,7 @@
         },
         "meta": {
           "url": "https://artificialanalysis.ai/video/leaderboard/video-editing",
-          "scrape_date": "2026-12-26T12:49:14.211375+00:00",
+          "scrape_date": "2026-12-27T04:54:15.146493+00:00",
           "row_count": 17
         },
         "rows": [
@@ -12323,7 +12323,7 @@
         "meta": {
           "row_count": 828,
           "scored": 112,
-          "scrape_date": "2026-12-26T12:49:14.620880+00:00",
+          "scrape_date": "2026-12-27T04:54:15.600239+00:00",
           "estimates_note": "est_* follow AA Intelligence Index v4.3.2 weighted minutes-per-task (see docs/specs/est-time-task-fix.md); score_per_* ratios derive from them, not AA-measured values"
         },
         "rows": [
