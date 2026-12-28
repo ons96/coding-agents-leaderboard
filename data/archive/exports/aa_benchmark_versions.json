@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-27T13:00:19.035919+00:00",
+  "generated_at": "2026-12-28T16:14:25.991622+00:00",
   "versions": [
     {
       "benchmark": "aa-3d",
@@ -30,10 +30,10 @@
       "benchmark": "aa-briefcase",
       "benchmark_family": "aa-briefcase",
       "benchmark_version": "unversioned",
-      "observations": 1485,
+      "observations": 1486,
       "models": 354,
       "first_seen": "2026-11-01T01:03:21+00:00",
-      "last_seen": "2026-12-26T05:58:18Z",
+      "last_seen": "2026-12-28T16:14:01.066384+00:00",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"
@@ -126,10 +126,10 @@
       "benchmark": "artificial_analysis_intelligence_index",
       "benchmark_family": "artificial_analysis_intelligence_index",
       "benchmark_version": "unversioned",
-      "observations": 23821,
+      "observations": 23962,
       "models": 827,
       "first_seen": "2026-08-26T22:51:14Z",
-      "last_seen": "2026-12-26T05:58:18Z",
+      "last_seen": "2026-12-28T16:14:01.066384+00:00",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"
@@ -546,10 +546,10 @@
       "benchmark": "tinkerbench-aa",
       "benchmark_family": "tinkerbench-aa",
       "benchmark_version": "unversioned",
-      "observations": 15,
-      "models": 15,
+      "observations": 16,
+      "models": 16,
       "first_seen": "2026-12-19T11:50:19Z",
-      "last_seen": "2026-12-22T13:50:58Z",
+      "last_seen": "2026-12-28T16:14:01.066384+00:00",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"

@@ -1651,6 +1651,7 @@ aa-briefcase,aa-briefcase,unversioned,tencent-hy4-flash,1323.57,2026-12-22T13:50
 aa-briefcase,aa-briefcase,unversioned,trinity-large-thinking,266.3,2026-12-22T13:50:58Z,289,git_history,historical_aa_archive,aa-briefcase@unversioned
 aa-briefcase,aa-briefcase,unversioned,kimi-k3-2-flash-max,1746.6,2026-12-23T13:32:54Z,290,git_history,historical_aa_archive,aa-briefcase@unversioned
 aa-briefcase,aa-briefcase,unversioned,ling-3-3-flash,1632.93,2026-12-26T05:58:18Z,293,git_history,historical_aa_archive,aa-briefcase@unversioned
+aa-briefcase,aa-briefcase,unversioned,claude-opus-5-6-max-default-fallback,1755.55,2026-12-28T16:14:01.066384+00:00,314,aa_website,official_aa_website,aa-briefcase@unversioned
 aa-calendarbench,aa-calendarbench,unversioned,claude-fable-5-2,0.846153846153846,2026-12-11T22:38:34-05:00,275,git_history,historical_aa_archive,aa-calendarbench@unversioned
 aa-calendarbench,aa-calendarbench,unversioned,claude-fable-5-2-high,0.846153846153846,2026-12-11T22:38:34-05:00,275,git_history,historical_aa_archive,aa-calendarbench@unversioned
 aa-calendarbench,aa-calendarbench,unversioned,claude-haiku-5-5,0.0769230769230769,2026-12-11T22:38:34-05:00,275,git_history,historical_aa_archive,aa-calendarbench@unversioned
@@ -15733,6 +15734,7 @@ tinkerbench-aa,tinkerbench-aa,unversioned,minimax-m4,18.2546340797137,2026-12-19
 tinkerbench-aa,tinkerbench-aa,unversioned,muse-wonder,16.7840650954585,2026-12-19T11:50:19Z,284,git_history,historical_aa_archive,tinkerbench-aa@unversioned
 tinkerbench-aa,tinkerbench-aa,unversioned,muse-wonder-full,18.0477283797895,2026-12-19T11:50:19Z,284,git_history,historical_aa_archive,tinkerbench-aa@unversioned
 tinkerbench-aa,tinkerbench-aa,unversioned,kimi-k3-1-pro-max,13.3951753600507,2026-12-22T13:50:58Z,289,git_history,historical_aa_archive,tinkerbench-aa@unversioned
+tinkerbench-aa,tinkerbench-aa,unversioned,claude-opus-5-6-max-default-fallback,29.3434996179324,2026-12-28T16:14:01.066384+00:00,314,aa_website,official_aa_website,tinkerbench-aa@unversioned
 vials-aa,vials-aa,unversioned,claude-fable-5-2,0.6708074534161491,2026-12-11T22:38:34-05:00,275,git_history,historical_aa_archive,vials-aa@unversioned
 vials-aa,vials-aa,unversioned,claude-haiku-5-5,0.4906832298136646,2026-12-11T22:38:34-05:00,275,git_history,historical_aa_archive,vials-aa@unversioned
 vials-aa,vials-aa,unversioned,claude-opus-5-5,0.6149068322981367,2026-12-11T22:38:34-05:00,275,git_history,historical_aa_archive,vials-aa@unversioned

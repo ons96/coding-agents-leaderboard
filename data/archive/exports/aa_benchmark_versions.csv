@@ -1,7 +1,7 @@
 benchmark_family,benchmark,benchmark_version,observations,models,first_seen,last_seen,other_versions_in_family,directly_comparable,comparability_note
 aa-3d,aa-3d,unversioned,75,40,2026-11-01T01:03:21+00:00,2026-12-24T13:40:00Z,,single_version_observed,only one version observed so far
 aa-analyst-agent,aa-analyst-agent,unversioned,92,67,2026-11-01T01:03:21+00:00,2026-12-22T13:50:58Z,,single_version_observed,only one version observed so far
-aa-briefcase,aa-briefcase,unversioned,1485,354,2026-11-01T01:03:21+00:00,2026-12-26T05:58:18Z,,single_version_observed,only one version observed so far
+aa-briefcase,aa-briefcase,unversioned,1486,354,2026-11-01T01:03:21+00:00,2026-12-28T16:14:01.066384+00:00,,single_version_observed,only one version observed so far
 aa-calendarbench,aa-calendarbench,unversioned,46,46,2026-12-11T22:38:34-05:00,2026-12-22T13:50:58Z,,single_version_observed,only one version observed so far
 aa-inboxbench,aa-inboxbench,unversioned,45,45,2026-12-22T13:50:58Z,2026-12-25T13:31:16Z,,single_version_observed,only one version observed so far
 aa_coding_agent_index,aa_coding_agent_index,unversioned,949,178,2026-05-11T18:52:33+00:00,2026-12-27T04:54:48Z,,single_version_observed,only one version observed so far
@@ -9,7 +9,7 @@ aime,aime-2025,2025,348,270,2026-11-01T01:03:21+00:00,2026-12-11T22:38:34-05:00,
 apex-agents-aa,apex-agents-aa,unversioned,43,35,2026-11-01T01:03:21+00:00,2026-12-11T22:38:34-05:00,,single_version_observed,only one version observed so far
 artificial-analysis-long-context-reasoning,artificial-analysis-long-context-reasoning,unversioned,855,604,2026-11-01T01:03:21+00:00,2026-12-22T13:50:58Z,,single_version_observed,only one version observed so far
 artificial_analysis_decision_index,artificial_analysis_decision_index,unversioned,42,42,2026-12-15T22:23:53-05:00,2026-12-25T13:31:16Z,,single_version_observed,only one version observed so far
-artificial_analysis_intelligence_index,artificial_analysis_intelligence_index,unversioned,23821,827,2026-08-26T22:51:14Z,2026-12-26T05:58:18Z,,single_version_observed,only one version observed so far
+artificial_analysis_intelligence_index,artificial_analysis_intelligence_index,unversioned,23962,827,2026-08-26T22:51:14Z,2026-12-28T16:14:01.066384+00:00,,single_version_observed,only one version observed so far
 atlas-finance-aa,atlas-finance-aa,unversioned,28,28,2026-12-15T01:21:08Z,2026-12-22T13:50:58Z,,single_version_observed,only one version observed so far
 automationbench-aa,automationbench-aa,unversioned,620,347,2026-11-01T01:03:21+00:00,2026-12-26T05:58:18Z,,single_version_observed,only one version observed so far
 code2video-aa,code2video-aa,unversioned,52,30,2026-11-01T01:03:21+00:00,2026-12-11T22:38:34-05:00,,single_version_observed,only one version observed so far
@@ -44,5 +44,5 @@ terminalbench,terminalbench-2-1,2.1,361,245,2026-11-01T01:03:21+00:00,2026-12-11
 terminalbench,terminalbench-4-0,4.0,426,292,2026-11-01T01:03:21+00:00,2026-12-22T13:50:58Z,2.1;4.1,same_version_only,"scores are NOT directly comparable with versions 2.1, 4.1 of terminalbench"
 terminalbench,terminalbench-4-1,4.1,375,342,2026-12-11T22:38:34-05:00,2026-12-26T05:58:18Z,2.1;4.0,same_version_only,"scores are NOT directly comparable with versions 2.1, 4.0 of terminalbench"
 terminalbench-hard,terminalbench-hard,unversioned,579,432,2026-11-01T01:03:21+00:00,2026-12-11T22:38:34-05:00,,single_version_observed,only one version observed so far
-tinkerbench-aa,tinkerbench-aa,unversioned,15,15,2026-12-19T11:50:19Z,2026-12-22T13:50:58Z,,single_version_observed,only one version observed so far
+tinkerbench-aa,tinkerbench-aa,unversioned,16,16,2026-12-19T11:50:19Z,2026-12-28T16:14:01.066384+00:00,,single_version_observed,only one version observed so far
 vials-aa,vials-aa,unversioned,52,35,2026-12-11T22:38:34-05:00,2026-12-23T13:32:54Z,,single_version_observed,only one version observed so far
