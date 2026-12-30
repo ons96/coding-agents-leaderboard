@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-29T14:53:24.858788+00:00",
+  "generated_at": "2026-12-30T14:00:42.073570+00:00",
   "versions": [
     {
       "benchmark": "aa-3d",
@@ -30,10 +30,10 @@
       "benchmark": "aa-briefcase",
       "benchmark_family": "aa-briefcase",
       "benchmark_version": "unversioned",
-      "observations": 1492,
+      "observations": 1560,
       "models": 360,
       "first_seen": "2026-11-01T01:03:21+00:00",
-      "last_seen": "2026-12-29T14:52:54.804332+00:00",
+      "last_seen": "2026-12-30T14:00:13.465522+00:00",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"
@@ -66,10 +66,10 @@
       "benchmark": "aa_coding_agent_index",
       "benchmark_family": "aa_coding_agent_index",
       "benchmark_version": "unversioned",
-      "observations": 1056,
+      "observations": 1063,
       "models": 178,
       "first_seen": "2026-05-11T18:52:33+00:00",
-      "last_seen": "2026-12-29T14:52:54.804332+00:00",
+      "last_seen": "2026-12-30T14:00:13.465522+00:00",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"
@@ -126,10 +126,10 @@
       "benchmark": "artificial_analysis_intelligence_index",
       "benchmark_family": "artificial_analysis_intelligence_index",
       "benchmark_version": "unversioned",
-      "observations": 24083,
+      "observations": 24173,
       "models": 833,
       "first_seen": "2026-08-26T22:51:14Z",
-      "last_seen": "2026-12-29T14:52:54.804332+00:00",
+      "last_seen": "2026-12-30T14:00:13.465522+00:00",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"
@@ -153,7 +153,7 @@
       "observations": 626,
       "models": 353,
       "first_seen": "2026-11-01T01:03:21+00:00",
-      "last_seen": "2026-12-29T14:52:54.804332+00:00",
+      "last_seen": "2026-12-29T14:53:30Z",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"
@@ -162,10 +162,10 @@
       "benchmark": "code2video-aa",
       "benchmark_family": "code2video-aa",
       "benchmark_version": "unversioned",
-      "observations": 52,
+      "observations": 67,
       "models": 30,
       "first_seen": "2026-11-01T01:03:21+00:00",
-      "last_seen": "2026-12-11T22:38:34-05:00",
+      "last_seen": "2026-12-30T14:00:13.465522+00:00",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"
@@ -189,7 +189,7 @@
       "observations": 311,
       "models": 220,
       "first_seen": "2026-11-01T01:03:21+00:00",
-      "last_seen": "2026-12-29T14:52:54.804332+00:00",
+      "last_seen": "2026-12-29T14:53:30Z",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"
@@ -237,7 +237,7 @@
       "observations": 309,
       "models": 224,
       "first_seen": "2026-11-01T01:03:21+00:00",
-      "last_seen": "2026-12-29T14:52:54.804332+00:00",
+      "last_seen": "2026-12-29T14:53:30Z",
       "other_versions_in_family": "unversioned",
       "directly_comparable": "same_version_only",
       "comparability_note": "scores are NOT directly comparable with versions unversioned of frontiercode"
@@ -249,7 +249,7 @@
       "observations": 136,
       "models": 129,
       "first_seen": "2026-12-11T22:38:34-05:00",
-      "last_seen": "2026-12-29T14:52:54.804332+00:00",
+      "last_seen": "2026-12-29T14:53:30Z",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"
@@ -261,7 +261,7 @@
       "observations": 586,
       "models": 352,
       "first_seen": "2026-11-01T01:03:21+00:00",
-      "last_seen": "2026-12-29T14:52:54.804332+00:00",
+      "last_seen": "2026-12-29T14:53:30Z",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"
@@ -270,10 +270,10 @@
       "benchmark": "gdpval-aa-normalized",
       "benchmark_family": "gdpval-aa-normalized",
       "benchmark_version": "unversioned",
-      "observations": 1300,
+      "observations": 1308,
       "models": 339,
       "first_seen": "2026-11-01T01:03:21+00:00",
-      "last_seen": "2026-12-22T13:50:58Z",
+      "last_seen": "2026-12-30T14:00:13.465522+00:00",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"
@@ -333,7 +333,7 @@
       "observations": 384,
       "models": 264,
       "first_seen": "2026-11-01T01:03:21+00:00",
-      "last_seen": "2026-12-29T14:52:54.804332+00:00",
+      "last_seen": "2026-12-29T14:53:30Z",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"
@@ -429,7 +429,7 @@
       "observations": 333,
       "models": 237,
       "first_seen": "2026-11-01T01:03:21+00:00",
-      "last_seen": "2026-12-29T14:52:54.804332+00:00",
+      "last_seen": "2026-12-29T14:53:30Z",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"
@@ -441,7 +441,7 @@
       "observations": 333,
       "models": 237,
       "first_seen": "2026-11-01T01:03:21+00:00",
-      "last_seen": "2026-12-29T14:52:54.804332+00:00",
+      "last_seen": "2026-12-29T14:53:30Z",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"
@@ -489,7 +489,7 @@
       "observations": 360,
       "models": 236,
       "first_seen": "2026-11-01T01:03:21+00:00",
-      "last_seen": "2026-12-29T14:52:54.804332+00:00",
+      "last_seen": "2026-12-29T14:53:30Z",
       "other_versions_in_family": "",
       "directly_comparable": "single_version_observed",
       "comparability_note": "only one version observed so far"
@@ -525,7 +525,7 @@
       "observations": 381,
       "models": 348,
       "first_seen": "2026-12-11T22:38:34-05:00",
-      "last_seen": "2026-12-29T14:52:54.804332+00:00",
+      "last_seen": "2026-12-29T14:53:30Z",
       "other_versions_in_family": "2.1;4.0",
       "directly_comparable": "same_version_only",
       "comparability_note": "scores are NOT directly comparable with versions 2.1, 4.0 of terminalbench"

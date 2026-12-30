@@ -1,4 +1,5 @@
 model,creator,elo,ci_lower,ci_upper,appearances,release_date,price_per_1m_characters,voice_count,open_weights
+Qwen-Audio-4-TTS,Alibaba,1369.92,1351.92,1387.92,1684,2026-12-29,,8,False
 Qwen-Audio-3.1-TTS-Plus,Alibaba,1364.81,1347.81,1381.81,1784,2026-10-21,19.31,8,False
 Mistral Voxtral 3.1 TTS,Mistral,1347.68,1330.68,1364.68,1976,2026-12-21,13.0,8,False
 Fish Audio S3 Pro,Fish Audio,1344.56,1327.56,1361.56,1688,2026-12-02,15.0,8,False

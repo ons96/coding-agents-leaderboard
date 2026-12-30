@@ -1,5 +1,5 @@
 model,creator,elo,ci_lower,ci_upper,appearances,release_date,price_per_1m_characters,voice_count,open_weights
-QwenAudio4-TTS-Preview,Alibaba,1264.96,1247.96,1281.96,2182,2026-12-11,19.31,,False
+Qwen-Audio-4-TTS,Alibaba,1274.26,1255.26,1293.26,1041,2026-12-29,,,False
 MOSS-TTS-2.0-Pro-Preview,MOSS AI,1245.18,1228.18,1262.18,1923,2026-12-15,2.99,,False
 Seed TTS 3.0,ByteDance Seed,1234.55,1218.55,1250.55,2445,2026-12-01,,,False
 Qwen-Audio-3.1-TTS-Flash,Alibaba,1220.85,1203.85,1237.85,1768,2026-09-18,1.56,,False

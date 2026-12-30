@@ -1,47 +1,47 @@
 model,creator,elo,ci_lower,ci_upper,appearances,release_date,price_per_minute,is_current,open_weights_url
-Kling 4.5 Preview,KlingAI,1269.37,1254.37,1284.37,4842,2026-12-14,14.76,True,
-Muse Video 2 (720p),Meta,1261.5,1248.5,1274.5,6289,2026-12-16,4.8,True,
-Dreamina Seedance 2.6,ByteDance Seed,1237.69,1223.69,1251.69,4481,2026-12-16,37.32,True,
-PixVerse V7,PixVerse,1208.04,1195.04,1221.04,5956,2026-12-15,8.448,True,
-HappyWan,Alibaba,1197.46,1183.46,1211.46,4350,2026-12-07,12.0,True,
-Agnes Video 3.0 Preview,Sapiens AI,1174.12,1162.12,1186.12,7464,2026-12-08,4.8,True,
-Utopai X,Utopai Studios,1172.37,1161.37,1183.37,10391,2026-09-30,,True,
-Wan 3.0,Alibaba,1168.24,1157.24,1179.24,10999,2026-08-19,12.0,True,
-MiniMax H3 (768p),MiniMax,1161.63,1150.63,1172.63,11139,2026-07-30,4.8,True,https://huggingface.co/MiniMaxAI/MiniMax-H3
-Hyperflow H3,Video Rebirth,1156.51,1144.51,1168.51,7734,2026-09-17,9.0,True,https://huggingface.co/videorebirth/hyperflow
-Dreamina Seedance 2.5,ByteDance Seed,1151.6,1140.6,1162.6,11037,2026-07-31,34.12,True,
-FLUX 3 Max,Fal,1149.9,1137.9,1161.9,7465,2026-10-19,8.7,True,
-Gemini Omni Flash 1.2,Google,1149.07,1138.07,1160.07,8553,2026-11-05,6.26,True,
-MAGI-2,Sand.ai,1148.73,1136.73,1160.73,7265,2026-11-24,4.8,True,https://huggingface.co/sand-ai/MAGI-2
-MiniMax H3 Max,Fal,1148.59,1136.59,1160.59,7420,2026-08-26,9.6,True,
-HeyGen Video 1,HeyGen,1146.1,1135.1,1157.1,10097,2026-10-13,2.4,True,
-Kling 4.0,KlingAI,1143.37,1130.37,1156.37,5722,2026-10-15,12.6,True,
-Dreamina Seedance 2.0,ByteDance Seed,1135.86,1124.86,1146.86,10115,2026-03-18,22.45,True,
-FLUX 3,Black Forest Labs,1135.29,1124.29,1146.29,10089,2026-07-23,14.4,True,
-SkyReels V4,Skywork AI,1134.41,1123.41,1145.41,8423,2026-03-18,21.0,True,
-P-Video-2-Pro,Pruna AI,1123.71,1111.71,1135.71,6960,2026-09-17,5.7,True,
-Gemini Omni Flash 1.1,Google,1119.35,1108.35,1130.35,11441,2026-08-28,9.12,True,
-Pika H3 Flex,Pika Art,1118.92,1107.92,1129.92,8034,2026-10-29,2.1,True,https://huggingface.co/Pika-Labs/Pika-H3-Flex
-Dreamina Seedance 2.5 Flash (720p),ByteDance Seed,1117.38,1104.38,1130.38,5074,2026-11-12,9.0,True,
-Vivix W1.2,Vivix,1109.44,1095.44,1123.44,4444,2026-11-28,0.9,False,
-FLUX 3.1 (Quality),Black Forest Labs,1097.13,1083.13,1111.13,3878,2026-12-09,13.2,True,
-Agnes-Video-2.5,Sapiens AI,1067.89,1056.89,1078.89,8920,2026-08-22,2.4,True,
-Grok Imagine Video 1.5,SpaceXAI,1048.6,1037.6,1059.6,8976,2026-05-30,15.0,True,
-HappyHorse-1.1,Alibaba-ATH,1044.43,1033.43,1055.43,10433,2026-06-22,10.8,True,
-PixVerse V6 Max,PixVerse,1043.03,1030.03,1056.03,5283,2026-10-22,7.47,True,
-Wan2.7-260612,Alibaba,1030.65,1019.6500000000001,1041.65,9650,2026-06-12,9.0,True,
-HappyHorse-1.0,Alibaba-ATH,1029.39,1018.3900000000001,1040.39,8802,2026-04-07,14.4,True,
-Kling 3.0 Omni 1080p (Pro),KlingAI,1011.92,1000.92,1022.92,8553,2026-02-04,8.4,True,
-Kling 3.0 1080p (Pro),KlingAI,1000.0,1000.0,1000.0,9739,2026-02-04,10.08,True,
-Grok Imagine Video 1.5 Lite,SpaceXAI,987.05,976.05,998.05,11214,2026-08-26,8.4,True,
-PixVerse V6,PixVerse,973.06,960.06,986.06,5456,2026-03-23,6.13,True,
-Veo 3.1,Google,961.94,949.94,973.94,8248,2026-01-30,24.0,True,
-Veo 3.1 Fast,Google,950.47,938.47,962.47,9171,2026-01-30,7.2,True,
-Veo 3.1 Lite,Google,949.9,937.9,961.9,8138,2026-03-31,4.8,True,
-LTX-2.5 Fast,Lightricks,932.82,920.82,944.82,8066,2026-08-11,7.8,True,https://huggingface.co/Lightricks/LTX-2.5
-LTX-2.5 Pro,Lightricks,931.39,919.39,943.39,7915,2026-08-11,10.2,True,https://huggingface.co/Lightricks/LTX-2.5
-Vidu Q3 Pro,Vidu,927.91,915.91,939.91,8871,2026-01-30,7.2,True,
-Vidu Q3 Turbo,Vidu,900.19,888.19,912.19,8453,2026-02-09,3.9,True,
-LTX-2.3 Pro,Lightricks,877.67,865.67,889.67,8507,2026-03-05,4.8,True,https://huggingface.co/Lightricks/LTX-2.3
-LTX-2.3 Fast,Lightricks,828.29,815.29,841.29,8241,2026-03-05,3.6,True,https://huggingface.co/Lightricks/LTX-2.3
-Boreal,Creatify,824.48,810.48,838.48,7972,2026-09-15,2.69,True,
+Kling 4.5 Preview,KlingAI,1270.34,1256.34,1284.34,4963,2026-12-14,14.76,True,
+Muse Video 2 (720p),Meta,1261.58,1248.58,1274.58,6425,2026-12-16,4.8,True,
+Dreamina Seedance 2.6,ByteDance Seed,1236.22,1222.22,1250.22,4603,2026-12-16,37.32,True,
+PixVerse V7,PixVerse,1207.4,1194.4,1220.4,6080,2026-12-15,8.448,True,
+HappyWan,Alibaba,1195.37,1181.37,1209.37,4485,2026-12-07,12.0,True,
+Agnes Video 3.0 Preview,Sapiens AI,1174.89,1162.89,1186.89,7571,2026-12-08,4.8,True,
+Utopai X,Utopai Studios,1172.85,1161.85,1183.85,10521,2026-09-30,,True,
+Wan 3.0,Alibaba,1169.46,1158.46,1180.46,11122,2026-08-19,12.0,True,
+MiniMax H3 (768p),MiniMax,1160.94,1149.94,1171.94,11276,2026-07-30,4.8,True,https://huggingface.co/MiniMaxAI/MiniMax-H3
+Hyperflow H3,Video Rebirth,1155.28,1144.28,1166.28,7877,2026-09-17,9.0,True,https://huggingface.co/videorebirth/hyperflow
+Dreamina Seedance 2.5,ByteDance Seed,1151.8,1140.8,1162.8,11157,2026-07-31,34.12,True,
+FLUX 3 Max,Fal,1150.51,1138.51,1162.51,7582,2026-10-19,8.7,True,
+MiniMax H3 Max,Fal,1149.71,1137.71,1161.71,7527,2026-08-26,9.6,True,
+MAGI-2,Sand.ai,1148.67,1136.67,1160.67,7405,2026-11-24,4.8,True,https://huggingface.co/sand-ai/MAGI-2
+Gemini Omni Flash 1.2,Google,1148.16,1137.16,1159.16,8686,2026-11-05,6.26,True,
+HeyGen Video 1,HeyGen,1145.6,1134.6,1156.6,10199,2026-10-13,2.4,True,
+Kling 4.0,KlingAI,1144.05,1132.05,1156.05,5841,2026-10-15,12.6,True,
+Dreamina Seedance 2.0,ByteDance Seed,1135.18,1124.18,1146.18,10245,2026-03-18,22.45,True,
+SkyReels V4,Skywork AI,1135.17,1124.17,1146.17,8546,2026-03-18,21.0,True,
+FLUX 3,Black Forest Labs,1134.73,1123.73,1145.73,10197,2026-07-23,14.4,True,
+P-Video-2-Pro,Pruna AI,1123.52,1111.52,1135.52,7098,2026-09-17,5.7,True,
+Gemini Omni Flash 1.1,Google,1119.72,1109.72,1129.72,11570,2026-08-28,9.12,True,
+Pika H3 Flex,Pika Art,1118.74,1107.74,1129.74,8141,2026-10-29,2.1,True,https://huggingface.co/Pika-Labs/Pika-H3-Flex
+Dreamina Seedance 2.5 Flash (720p),ByteDance Seed,1118.19,1105.19,1131.19,5195,2026-11-12,9.0,True,
+Vivix W1.2,Vivix,1109.18,1096.18,1122.18,4565,2026-11-28,0.9,False,
+FLUX 3.1 (Quality),Black Forest Labs,1097.18,1083.18,1111.18,4015,2026-12-09,13.2,True,
+Agnes-Video-2.5,Sapiens AI,1066.46,1055.46,1077.46,9051,2026-08-22,2.4,True,
+Grok Imagine Video 1.5,SpaceXAI,1048.67,1037.67,1059.67,9096,2026-05-30,15.0,True,
+HappyHorse-1.1,Alibaba-ATH,1043.86,1032.86,1054.86,10536,2026-06-22,10.8,True,
+PixVerse V6 Max,PixVerse,1043.23,1030.23,1056.23,5411,2026-10-22,7.47,True,
+HappyHorse-1.0,Alibaba-ATH,1029.63,1018.6300000000001,1040.63,8928,2026-04-07,14.4,True,
+Wan2.7-260612,Alibaba,1029.43,1018.4300000000001,1040.43,9774,2026-06-12,9.0,True,
+Kling 3.0 Omni 1080p (Pro),KlingAI,1012.56,1001.56,1023.56,8662,2026-02-04,8.4,True,
+Kling 3.0 1080p (Pro),KlingAI,1000.0,1000.0,1000.0,9871,2026-02-04,10.08,True,
+Grok Imagine Video 1.5 Lite,SpaceXAI,986.9,975.9,997.9,11347,2026-08-26,8.4,True,
+PixVerse V6,PixVerse,972.62,959.62,985.62,5590,2026-03-23,6.13,True,
+Veo 3.1,Google,960.01,948.01,972.01,8394,2026-01-30,24.0,True,
+Veo 3.1 Fast,Google,950.09,938.09,962.09,9309,2026-01-30,7.2,True,
+Veo 3.1 Lite,Google,948.66,936.66,960.66,8259,2026-03-31,4.8,True,
+LTX-2.5 Fast,Lightricks,933.96,921.96,945.96,8193,2026-08-11,7.8,True,https://huggingface.co/Lightricks/LTX-2.5
+LTX-2.5 Pro,Lightricks,931.51,919.51,943.51,8051,2026-08-11,10.2,True,https://huggingface.co/Lightricks/LTX-2.5
+Vidu Q3 Pro,Vidu,926.71,914.71,938.71,9001,2026-01-30,7.2,True,
+Vidu Q3 Turbo,Vidu,899.45,887.45,911.45,8584,2026-02-09,3.9,True,
+LTX-2.3 Pro,Lightricks,876.77,864.77,888.77,8631,2026-03-05,4.8,True,https://huggingface.co/Lightricks/LTX-2.3
+LTX-2.3 Fast,Lightricks,828.87,815.87,841.87,8357,2026-03-05,3.6,True,https://huggingface.co/Lightricks/LTX-2.3
+Boreal,Creatify,824.18,810.18,838.18,8104,2026-09-15,2.69,True,
