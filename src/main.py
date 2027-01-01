@@ -61,29 +61,59 @@ def _backfill_models_from_index(df: pd.DataFrame) -> pd.DataFrame:
         "answer_tokens": "est_answer_tokens_per_task",
         "reasoning_tokens": "est_reasoning_tokens_per_task",
     }
+
+    def _num(value):
+        if value is None or value == "":
+            return None
+        try:
+            f = float(value)
+        except (TypeError, ValueError):
+            return None
+        return f if pd.notna(f) else None
+
+    def _missing(row, col):
+        return col not in filled.columns or pd.isna(row.get(col)) or row.get(col) == ""
+
+    # The agentic page uses short slugs, while the index also carries effort
+    # variants (e.g. gpt-6-3-astra-max). Match the exact display name second.
+    by_slug = {str(s): s for s in idx["slug"].dropna().tolist()}
+    by_name = {str(n): n for n in idx["name"].dropna().tolist()} if "name" in idx.columns else {}
+    idx_by_slug = idx.set_index(idx["slug"].astype(str)).to_dict("index") if len(by_slug) else {}
+    idx_by_name = idx.set_index(idx["name"].astype(str)).to_dict("index") if by_name else {}
+
     filled = df.copy()
     matched = 0
+    values = 0
     for i, row in filled.iterrows():
-        # Only treat a row as already having measured cost/time if the
-        # cost-or-time columns are populated; intelligence_index alone does
-        # not imply cost/time data.
-        if any(pd.notna(row.get(c)) for c in ("cost_per_task_usd", "avg_execution_time_sec")):
-            continue  # real measured values win over estimates
-        src = idx.loc[idx["slug"] == row.get("slug")]
-        if src.empty:
+        s = idx_by_slug.get(str(row.get("slug"))) if row.get("slug") in by_slug else None
+        if s is None and row.get("model") in by_name:
+            s = idx_by_name.get(str(row.get("model")))
+        if s is None:
             continue
-        s = src.iloc[0]
-        for col, est_col in est_cols.items():
-            v = s.get(est_col)
-            if col in filled.columns and pd.notna(v) and v != "":
-                f = float(v)
-                if col == "avg_execution_time_sec":
-                    f = f * 60
-                elif col == "intelligence_index":
-                    pass
-                filled.at[i, col] = f
         matched += 1
-    logger.info(f"Backfilled {matched}/{len(filled)} model rows from intelligence-index estimates")
+        # Fill each missing column on its own. A measured cost must not stop
+        # time (or any other field) from being filled; real values always win.
+        for col, est_col in est_cols.items():
+            if not _missing(row, col):
+                continue
+            if col == "avg_execution_time_sec":
+                # Measured AA time is in seconds; est_time_per_task_min is
+                # either that value / 60 or a token-speed estimate in minutes.
+                v = _num(s.get("intelligenceIndexTimePerTask"))
+                if v is None:
+                    est_min = _num(s.get(est_col))
+                    v = est_min * 60 if est_min is not None else None
+                if v is None:
+                    speed = _num(s.get("outputSpeed")) or _num(row.get("output_speed_tps"))
+                    tokens = _num(row.get("output_tokens")) or _num(s.get("est_output_tokens_per_task"))
+                    if speed and speed > 0 and tokens and tokens > 0:
+                        v = tokens / speed
+            else:
+                v = _num(s.get(est_col))
+            if v is not None:
+                filled.at[i, col] = v
+                values += 1
+    logger.info(f"Backfilled {values} values on {matched}/{len(filled)} model rows from intelligence-index data")
     return filled
 
 
